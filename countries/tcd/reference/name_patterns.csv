@@ -1,0 +1,4 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^STAR LIFE TCD$,star_life_tcd,,,ids are resolved in tools/build_figures.py
+20,^SAAR NL TCD$,saar_nl_tcd,,,ids are resolved in tools/build_figures.py
+30,^STAR NL TCD$,star_nl_tcd,,,ids are resolved in tools/build_figures.py

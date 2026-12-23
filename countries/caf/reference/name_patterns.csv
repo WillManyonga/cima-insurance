@@ -1,0 +1,4 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^SUNU LIFE CAF$,sunu_life_caf,,,ids are resolved in tools/build_figures.py
+20,^ALLIANZ NL CAF$,allianz_nl_caf,,,ids are resolved in tools/build_figures.py
+30,^SUNU NL CAF$,sunu_nl_caf,,,ids are resolved in tools/build_figures.py

@@ -1,0 +1,3 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2020,merger,allianz_nl_mli,sunu_nl_mli,sunu_nl_mli,Inferred: Allianz last appears for 2018 (CFAF 4.4bn) and Sunu rises from 2.2bn to 6.3bn,FANAF yearbooks
+2022,rename,afg_nl_mli,afg_nl_mli,afg_nl_mli,"Inferred: Atlantique last appears for 2021 and AFG first for 2022, as in Benin",FANAF yearbooks

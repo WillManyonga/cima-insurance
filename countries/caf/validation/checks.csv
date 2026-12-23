@@ -1,0 +1,642 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2008Q4,_market: non-life lines,2754000000.0,2753000000.0,-1000000.0,1
+splits,annual,2009Q4,_market: non-life lines,2956000000.0,2956000000.0,0.0,1
+splits,annual,2010Q4,_market: non-life lines,3183000000.0,3183000000.0,0.0,1
+splits,annual,2011Q4,_market: non-life lines,3591000000.0,3590000000.0,-1000000.0,1
+splits,annual,2012Q4,_market: non-life lines,4026000000.0,4026000000.0,0.0,1
+splits,annual,2013Q4,_market: non-life lines,2618000000.0,2618000000.0,0.0,1
+splits,annual,2014Q4,_market: non-life lines,2338000000.0,2339000000.0,1000000.0,1
+splits,annual,2015Q4,_market: life lines,2570000.0,0.0,-2570000.0,0
+splits,annual,2015Q4,_market: non-life lines,3157000000.0,3156000000.0,-1000000.0,1
+splits,annual,2016Q4,_market: non-life lines,4432000000.0,4434000000.0,2000000.0,1
+splits,annual,2017Q4,_market: non-life lines,4639000000.0,4639000000.0,0.0,1
+splits,annual,2018Q4,_market: non-life lines,5084000000.0,5084000000.0,0.0,1
+splits,annual,2019Q4,_market: non-life lines,5435000000.0,5434000000.0,-1000000.0,1
+splits,annual,2020Q4,_market: non-life lines,5778000000.0,5778000000.0,0.0,1
+splits,annual,2021Q4,_market: life lines,700000000.0,0.0,-700000000.0,0
+splits,annual,2021Q4,_market: non-life lines,5778000000.0,5778000000.0,0.0,1
+splits,annual,2022Q4,_market: life lines,1100000000.0,0.0,-1100000000.0,0
+splits,annual,2022Q4,_market: non-life lines,5015000000.0,5015000000.0,0.0,1
+splits,annual,2023Q4,_market: non-life lines,5061085000.0,5080000000.0,18915000.0,1
+splits,annual,2024Q4,_market: non-life lines,4283866000.0,4270000000.0,-13866000.0,1
+splits,annual,2006Q4,allianz_nl_caf: non-life lines,970643000.0,970643000.0,0.0,1
+splits,annual,2007Q4,allianz_nl_caf: non-life lines,1092940000.0,1092940000.0,0.0,1
+splits,annual,2008Q4,allianz_nl_caf: non-life lines,1172527000.0,1172526000.0,-1000.0,1
+splits,annual,2009Q4,allianz_nl_caf: non-life lines,1267992000.0,1267992000.0,0.0,1
+splits,annual,2010Q4,allianz_nl_caf: non-life lines,1444780000.0,1444781000.0,1000.0,1
+splits,annual,2011Q4,allianz_nl_caf: non-life lines,1808674000.0,1808674000.0,0.0,1
+splits,annual,2012Q4,allianz_nl_caf: non-life lines,2070946000.0,2070946000.0,0.0,1
+splits,annual,2013Q4,allianz_nl_caf: non-life lines,1425690000.0,1425690000.0,0.0,1
+splits,annual,2014Q4,allianz_nl_caf: non-life lines,1117106000.0,1117106000.0,0.0,1
+splits,annual,2015Q4,allianz_nl_caf: non-life lines,1450316000.0,1450318000.0,2000.0,1
+splits,annual,2016Q4,allianz_nl_caf: non-life lines,2140934000.0,2140934000.0,0.0,1
+splits,annual,2017Q4,allianz_nl_caf: non-life lines,2355637000.0,2355637000.0,0.0,1
+splits,annual,2006Q4,sunu_nl_caf: non-life lines,872846000.0,872846000.0,0.0,1
+splits,annual,2007Q4,sunu_nl_caf: non-life lines,1280266000.0,1280266000.0,0.0,1
+splits,annual,2008Q4,sunu_nl_caf: non-life lines,1581480000.0,1581479000.0,-1000.0,1
+splits,annual,2009Q4,sunu_nl_caf: non-life lines,1687559000.0,1687560000.0,1000.0,1
+splits,annual,2010Q4,sunu_nl_caf: non-life lines,1738084000.0,1738084000.0,0.0,1
+splits,annual,2011Q4,sunu_nl_caf: non-life lines,1781879000.0,1781881000.0,2000.0,1
+splits,annual,2012Q4,sunu_nl_caf: non-life lines,1955476000.0,1955476000.0,0.0,1
+splits,annual,2013Q4,sunu_nl_caf: non-life lines,1192574000.0,1192573000.0,-1000.0,1
+splits,annual,2014Q4,sunu_nl_caf: non-life lines,1221004000.0,1221005000.0,1000.0,1
+splits,annual,2015Q4,sunu_nl_caf: non-life lines,1706195000.0,1706195000.0,0.0,1
+splits,annual,2016Q4,sunu_nl_caf: non-life lines,2291308000.0,2291307000.0,-1000.0,1
+splits,annual,2017Q4,sunu_nl_caf: non-life lines,2283473000.0,2283472000.0,-1000.0,1
+splits,annual,2018Q4,sunu_nl_caf: non-life lines,2728860000.0,2728859000.0,-1000.0,1
+splits,annual,2020Q4,sunu_nl_caf: non-life lines,5777522000.0,5777522000.0,0.0,1
+splits,annual,2021Q4,sunu_nl_caf: non-life lines,6001137000.0,6001137000.0,0.0,1
+splits,annual,2023Q4,sunu_nl_caf: non-life lines,5061085000.0,5061086000.0,1000.0,1
+splits,annual,2024Q4,sunu_nl_caf: non-life lines,4283866000.0,4283867000.0,1000.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2009Q4 annual,nl_motor gross_premium,1483000000.0,1483000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total admitted_assets,5207000000.0,5207000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total regulated_liabilities,4470000000.0,4470000000.0,0.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2010Q4 annual,nl_motor gross_premium,1713000000.0,1713000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total admitted_assets,6126000000.0,6126000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total regulated_liabilities,4584000000.0,4584000000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_accident_health gross_claims,15711000.0,15711000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_accident_health gross_claims,13468000.0,13468000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_accident_health gross_claims,35758000.0,35758000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_accident_health gross_claims,4728000.0,4728000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_accident_health gross_claims,15552000.0,15552000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_accident_health gross_claims,-2415000.0,-2415000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_accident_health gross_earned_premium,48962000.0,48962000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_accident_health gross_earned_premium,57834000.0,57834000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_accident_health gross_earned_premium,53616000.0,53616000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_accident_health gross_earned_premium,42612000.0,42612000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_accident_health gross_earned_premium,58411000.0,58411000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_accident_health gross_earned_premium,46920000.0,46920000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_accident_health gross_premium,40220000.0,40220000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_accident_health gross_premium,62757000.0,62757000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_accident_health gross_premium,47305000.0,47305000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_accident_health gross_premium,53199000.0,53199000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_accident_health gross_premium,50511000.0,50511000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_accident_health gross_premium,50499000.0,50499000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_liability gross_claims,51761000.0,51761000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_liability gross_claims,7540000.0,7540000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_liability gross_claims,-21895000.0,-21895000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_liability gross_claims,51454000.0,51454000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_liability gross_claims,-11082000.0,-11082000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_liability gross_claims,-17788000.0,-17788000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_liability gross_earned_premium,74063000.0,74063000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_liability gross_earned_premium,21499000.0,21499000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_liability gross_earned_premium,74028000.0,74028000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_liability gross_earned_premium,72951000.0,72951000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_liability gross_earned_premium,66816000.0,66816000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_liability gross_earned_premium,68883000.0,68883000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_liability gross_premium,60142000.0,60142000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_liability gross_premium,49799000.0,49799000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_liability gross_premium,84399000.0,84399000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_liability gross_premium,53519000.0,53519000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_liability gross_premium,59922000.0,59922000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_liability gross_premium,61130000.0,61130000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_marine_aviation gross_claims,57055000.0,57055000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_marine_aviation gross_claims,-31001000.0,-31001000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_marine_aviation gross_claims,1035619000.0,1035619000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_marine_aviation gross_claims,67733000.0,67733000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_marine_aviation gross_claims,81145000.0,81145000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_marine_aviation gross_claims,-57796000.0,-57796000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,239427000.0,239427000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,289661000.0,289661000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,211425000.0,211425000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,466759000.0,466759000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,195817000.0,195817000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_marine_aviation gross_earned_premium,106442000.0,106442000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_marine_aviation gross_premium,220183000.0,220183000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_marine_aviation gross_premium,290674000.0,290674000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_marine_aviation gross_premium,225766000.0,225766000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_marine_aviation gross_premium,471318000.0,471318000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_marine_aviation gross_premium,202429000.0,202429000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_marine_aviation gross_premium,120157000.0,120157000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_motor gross_claims,176732000.0,176732000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_motor gross_claims,174012000.0,174012000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_motor gross_claims,341701000.0,341701000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_motor gross_claims,465779000.0,465779000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_motor gross_claims,325551000.0,325551000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_motor gross_claims,192466000.0,192466000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_motor gross_earned_premium,453993000.0,453993000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_motor gross_earned_premium,658485000.0,658485000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_motor gross_earned_premium,985972000.0,985972000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_motor gross_earned_premium,1111371000.0,1111371000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_motor gross_earned_premium,810956000.0,810956000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_motor gross_earned_premium,673632000.0,673632000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_motor gross_premium,574075000.0,574075000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_motor gross_premium,662813000.0,662813000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_motor gross_premium,1067020000.0,1067020000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_motor gross_premium,1080716000.0,1080716000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_motor gross_premium,753824000.0,753824000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_motor gross_premium,590906000.0,590906000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_other gross_claims,158115000.0,158115000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_other gross_claims,139737000.0,139737000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_other gross_claims,58655000.0,58655000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_other gross_claims,153430000.0,153430000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_other gross_claims,130883000.0,130883000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_other gross_claims,82719000.0,82719000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_other gross_earned_premium,55057000.0,55057000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_other gross_earned_premium,-5024000.0,-5024000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_other gross_earned_premium,68140000.0,68140000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_other gross_earned_premium,59099000.0,59099000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_other gross_earned_premium,46684000.0,46684000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_other gross_earned_premium,49596000.0,49596000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_other gross_premium,53552000.0,53552000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_other gross_premium,25607000.0,25607000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_other gross_premium,49156000.0,49156000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_other gross_premium,60395000.0,60395000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_other gross_premium,44466000.0,44466000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_other gross_premium,51397000.0,51397000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_property gross_claims,146950000.0,146950000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_property gross_claims,90951000.0,90951000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_property gross_claims,166470000.0,166470000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_property gross_claims,108891000.0,108891000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_property gross_claims,47444000.0,47444000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_property gross_claims,103342000.0,103342000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_property gross_earned_premium,380076000.0,380076000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_property gross_earned_premium,316916000.0,316916000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_property gross_earned_premium,311588000.0,311588000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_property gross_earned_premium,362819000.0,362819000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_property gross_earned_premium,260516000.0,260516000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_property gross_earned_premium,280931000.0,280931000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_property gross_premium,319820000.0,319820000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_property gross_premium,353131000.0,353131000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_property gross_premium,335028000.0,335028000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_property gross_premium,351799000.0,351799000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_property gross_premium,314538000.0,314538000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_property gross_premium,243017000.0,243017000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total admitted_assets,3053030000.0,3053030000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total admitted_assets,4056238000.0,4056238000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total admitted_assets,4083426000.0,4083426000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total admitted_assets,5032112000.0,5032112000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total admitted_assets,4830161000.0,4830161000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total admitted_assets,5252676000.0,5252676000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total commission,106327000.0,106327000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total commission,174087000.0,174087000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total commission,250661000.0,250661000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total commission,254259000.0,254259000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total commission,191212000.0,191212000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total commission,131811000.0,131811000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total gross_claims,606324000.0,606324000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total gross_claims,394707000.0,394707000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total gross_claims,1616308000.0,1616308000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total gross_claims,852015000.0,852015000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total gross_claims,589493000.0,589493000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total gross_claims,300528000.0,300528000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total gross_earned_premium,1251578000.0,1251578000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total gross_earned_premium,1339371000.0,1339371000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total gross_earned_premium,1704769000.0,1704769000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total gross_earned_premium,2115611000.0,2115611000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total gross_earned_premium,1439200000.0,1439200000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total gross_earned_premium,1226404000.0,1226404000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total gross_premium,1267992000.0,1267992000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total gross_premium,1444780000.0,1444780000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total gross_premium,1808674000.0,1808674000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total gross_premium,2070946000.0,2070946000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total gross_premium,1425690000.0,1425690000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total gross_premium,1117106000.0,1117106000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total investment_income,114076000.0,114076000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total investment_income,121331000.0,121331000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total investment_income,145046000.0,145046000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total investment_income,188453000.0,188453000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total investment_income,181618000.0,181618000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total investment_income,216983000.0,216983000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total management_expenses,589361000.0,589361000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total management_expenses,598345000.0,598345000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total management_expenses,645801000.0,645801000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total management_expenses,721988000.0,721988000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total management_expenses,679227000.0,679227000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total management_expenses,555223000.0,555223000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total regulated_liabilities,3093486000.0,3093486000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total regulated_liabilities,3252968000.0,3252968000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total regulated_liabilities,3388572000.0,3388572000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total regulated_liabilities,3669671000.0,3669671000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total regulated_liabilities,3656275000.0,3656275000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total regulated_liabilities,3588429000.0,3588429000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total solvency_available,471775000.0,471775000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total solvency_available,978862000.0,978862000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total solvency_available,1166463000.0,1166463000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total solvency_available,1354646000.0,1354646000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total solvency_available,1253848000.0,1253848000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total solvency_available,1368201000.0,1368201000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total solvency_required,184034000.0,184034000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total solvency_required,239981000.0,239981000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total solvency_required,310854000.0,310854000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total solvency_required,282346000.0,282346000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total solvency_required,240011000.0,240011000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total solvency_required,169438000.0,169438000.0,0.0,1
+next_report,,2009,ALLIANZ NL CAF nl_total underwriting_result,29959000.0,29959000.0,0.0,1
+next_report,,2010,ALLIANZ NL CAF nl_total underwriting_result,91115000.0,91115000.0,0.0,1
+next_report,,2011,ALLIANZ NL CAF nl_total underwriting_result,176735000.0,176735000.0,0.0,1
+next_report,,2012,ALLIANZ NL CAF nl_total underwriting_result,462445000.0,462445000.0,0.0,1
+next_report,,2013,ALLIANZ NL CAF nl_total underwriting_result,25040000.0,25040000.0,0.0,1
+next_report,,2014,ALLIANZ NL CAF nl_total underwriting_result,304099000.0,304099000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_accident_health gross_claims,121564000.0,121564000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_accident_health gross_claims,219526000.0,219526000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_accident_health gross_claims,240849000.0,240849000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_accident_health gross_claims,288709000.0,288709000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_accident_health gross_claims,261307000.0,261307000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_accident_health gross_claims,291616000.0,291616000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_accident_health gross_claims,122592000.0,122592000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_accident_health gross_earned_premium,351525000.0,351525000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_accident_health gross_earned_premium,240299000.0,240299000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_accident_health gross_earned_premium,1024554000.0,1024554000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_accident_health gross_earned_premium,518966000.0,518966000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_accident_health gross_earned_premium,498085000.0,498085000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_accident_health gross_earned_premium,525959000.0,525959000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_accident_health gross_earned_premium,936155000.0,936155000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_accident_health gross_premium,387847000.0,387847000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_accident_health gross_premium,282021000.0,282021000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_accident_health gross_premium,293028000.0,293028000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_accident_health gross_premium,506748000.0,506748000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_accident_health gross_premium,497010000.0,497010000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_accident_health gross_premium,517007000.0,517007000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_accident_health gross_premium,939375000.0,939375000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_liability gross_claims,4355000.0,4355000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_liability gross_claims,-8806000.0,-8806000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_liability gross_claims,-8001000.0,-8001000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_liability gross_claims,23879000.0,23879000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_liability gross_claims,-11234000.0,-11234000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_liability gross_claims,-20475000.0,-20475000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_liability gross_claims,-3146000.0,-3146000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_liability gross_earned_premium,31724000.0,31724000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_liability gross_earned_premium,40592000.0,40592000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_liability gross_earned_premium,82149000.0,82149000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_liability gross_earned_premium,76889000.0,76889000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_liability gross_earned_premium,37989000.0,37989000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_liability gross_earned_premium,19036000.0,19036000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_liability gross_earned_premium,37023000.0,37023000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_liability gross_premium,31786000.0,31786000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_liability gross_premium,53432000.0,53432000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_liability gross_premium,44684000.0,44684000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_liability gross_premium,78399000.0,78399000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_liability gross_premium,31326000.0,31326000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_liability gross_premium,13950000.0,13950000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_liability gross_premium,36974000.0,36974000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_marine_aviation gross_claims,89010000.0,89010000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_marine_aviation gross_claims,41334000.0,41334000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_marine_aviation gross_claims,122029000.0,122029000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_marine_aviation gross_claims,51478000.0,51478000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_marine_aviation gross_claims,27181000.0,27181000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_marine_aviation gross_claims,3421000.0,3421000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_marine_aviation gross_claims,-10517000.0,-10517000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_marine_aviation gross_earned_premium,117432000.0,117432000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_marine_aviation gross_earned_premium,221471000.0,221471000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_marine_aviation gross_earned_premium,186780000.0,186780000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_marine_aviation gross_earned_premium,203837000.0,203837000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_marine_aviation gross_earned_premium,46434000.0,46434000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_marine_aviation gross_earned_premium,57420000.0,57420000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_marine_aviation gross_earned_premium,28285000.0,28285000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_marine_aviation gross_premium,181805000.0,181805000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_marine_aviation gross_premium,185101000.0,185101000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_marine_aviation gross_premium,214397000.0,214397000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_marine_aviation gross_premium,195841000.0,195841000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_marine_aviation gross_premium,25383000.0,25383000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_marine_aviation gross_premium,56382000.0,56382000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_marine_aviation gross_premium,25562000.0,25562000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_motor gross_claims,268980000.0,268980000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_motor gross_claims,339570000.0,339570000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_motor gross_claims,424145000.0,424145000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_motor gross_claims,654994000.0,654994000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_motor gross_claims,287528000.0,287528000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_motor gross_claims,163001000.0,163001000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_motor gross_claims,955393000.0,955393000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_motor gross_earned_premium,917073000.0,917073000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_motor gross_earned_premium,970872000.0,970872000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_motor gross_earned_premium,229197000.0,229197000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_motor gross_earned_premium,1068414000.0,1068414000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_motor gross_earned_premium,628461000.0,628461000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_motor gross_earned_premium,474703000.0,474703000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_motor gross_earned_premium,830803000.0,830803000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_motor gross_premium,909106000.0,909106000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_motor gross_premium,1050436000.0,1050436000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_motor gross_premium,1079605000.0,1079605000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_motor gross_premium,1018960000.0,1018960000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_motor gross_premium,467671000.0,467671000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_motor gross_premium,490232000.0,490232000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_motor gross_premium,976127000.0,976127000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_other gross_claims,318000.0,318000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_other gross_claims,16696000.0,16696000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_other gross_earned_premium,51204000.0,51204000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_other gross_earned_premium,43677000.0,43677000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_other gross_earned_premium,562251000.0,562251000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_other gross_premium,51204000.0,51204000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_other gross_premium,43677000.0,43677000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_other gross_premium,56251000.0,56251000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_property gross_claims,30175000.0,30175000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_property gross_claims,25294000.0,25294000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_property gross_claims,63838000.0,63838000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_property gross_claims,12350000.0,12350000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_property gross_claims,28879000.0,28879000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_property gross_claims,57469000.0,57469000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_property gross_claims,-104168000.0,-104168000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_property gross_earned_premium,163320000.0,163320000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_property gross_earned_premium,162898000.0,162898000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_property gross_earned_premium,51291000.0,51291000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_property gross_earned_premium,158251000.0,158251000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_property gross_earned_premium,117404000.0,117404000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_property gross_earned_premium,76424000.0,76424000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_property gross_earned_premium,269448000.0,269448000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_property gross_premium,177016000.0,177016000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_property gross_premium,167094000.0,167094000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_property gross_premium,150167000.0,150167000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_property gross_premium,155528000.0,155528000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_property gross_premium,119979000.0,119979000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_property gross_premium,99757000.0,99757000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_property gross_premium,249183000.0,249183000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total admitted_assets,2154326000.0,2154326000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total admitted_assets,2069381000.0,2069381000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total admitted_assets,2051188000.0,2051188000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total admitted_assets,1961784000.0,1961784000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total admitted_assets,1744907000.0,1744907000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total admitted_assets,1814485000.0,1814485000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total admitted_assets,1733012000.0,1733012000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total ceded_premium,249468000.0,249468000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total claims,787007000.0,787007000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total commission,366735000.0,366735000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total commission,335143000.0,335143000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total commission,353659000.0,353659000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total commission,355500000.0,355500000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total commission,220310000.0,220310000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total commission,218705000.0,218705000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total commission,436348000.0,436348000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total gross_claims,514085000.0,514085000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total gross_claims,616918000.0,616918000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total gross_claims,842859000.0,842859000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total gross_claims,1031411000.0,1031411000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total gross_claims,593978000.0,593978000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total gross_claims,511727000.0,511727000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total gross_claims,960154000.0,960154000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total gross_earned_premium,1581073000.0,1581073000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total gross_earned_premium,1636133000.0,1636133000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total gross_earned_premium,1573971000.0,1573971000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total gross_earned_premium,2026356000.0,2026356000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total gross_earned_premium,1379579000.0,1379579000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total gross_earned_premium,1197220000.0,1197220000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total gross_earned_premium,2663965000.0,2663965000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total gross_premium,1687559000.0,1687559000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total gross_premium,1738084000.0,1738084000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total gross_premium,1781879000.0,1781879000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total gross_premium,1955476000.0,1955476000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total gross_premium,1192574000.0,1192574000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total gross_premium,1221004000.0,1221004000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total gross_premium,2283473000.0,2283473000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total investment_income,107276000.0,107276000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total investment_income,131861000.0,131861000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total investment_income,121961000.0,121961000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total investment_income,150017000.0,150017000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total investment_income,69656000.0,69656000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total investment_income,132376000.0,132376000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total investment_income,185070000.0,185070000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total management_expenses,433408000.0,433408000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total management_expenses,477820000.0,477820000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total management_expenses,539691000.0,539691000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total management_expenses,601847000.0,601847000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total management_expenses,444257000.0,444257000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total management_expenses,397839000.0,397839000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total management_expenses,853499000.0,853499000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total net_earned_premium,2456663000.0,2456663000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total net_premium,2034005000.0,2034005000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total regulated_liabilities,1376636000.0,1376636000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total regulated_liabilities,1331266000.0,1331266000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total regulated_liabilities,1298562000.0,1298562000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total regulated_liabilities,1261520000.0,1261520000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total regulated_liabilities,1044803000.0,1044803000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total regulated_liabilities,1004481000.0,1004481000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total regulated_liabilities,1727279000.0,1727279000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total solvency_available,1262630000.0,762630000.0,-500000000.0,0
+next_report,,2010,SUNU NL CAF nl_total solvency_available,1293973000.0,1293973000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total solvency_available,1378562000.0,1378562000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total solvency_available,1385116000.0,1385116000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total solvency_available,1351941000.0,1351941000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total solvency_available,1385259000.0,1385259000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total solvency_available,1336089000.0,1336089000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total solvency_required,287259000.0,287259000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total solvency_required,255172000.0,255172000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total solvency_required,286009000.0,286009000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total solvency_required,331956000.0,331956000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total solvency_required,201981000.0,201981000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total solvency_required,236460000.0,236460000.0,0.0,1
+next_report,,2017,SUNU NL CAF nl_total solvency_required,381336000.0,381336000.0,0.0,1
+next_report,,2009,SUNU NL CAF nl_total underwriting_result,275746000.0,275746000.0,0.0,1
+next_report,,2010,SUNU NL CAF nl_total underwriting_result,264206000.0,264206000.0,0.0,1
+next_report,,2011,SUNU NL CAF nl_total underwriting_result,206640000.0,206640000.0,0.0,1
+next_report,,2012,SUNU NL CAF nl_total underwriting_result,123531000.0,123531000.0,0.0,1
+next_report,,2013,SUNU NL CAF nl_total underwriting_result,158834000.0,158834000.0,0.0,1
+next_report,,2014,SUNU NL CAF nl_total underwriting_result,112525000.0,213164000.0,100639000.0,0
+next_report,,2017,SUNU NL CAF nl_total underwriting_result,55879000.0,55879000.0,0.0,1
+next_report,,2011,_MARKET group_death gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET group_death gross_premium,0.0,0.0,0.0,1
+next_report,,2011,_MARKET group_life gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET group_life gross_premium,0.0,0.0,0.0,1
+next_report,,2011,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2015,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2010,_MARKET nl_accident_health gross_premium,345000000.0,345000000.0,0.0,1
+next_report,,2011,_MARKET nl_accident_health gross_premium,340000000.0,340000000.0,0.0,1
+next_report,,2012,_MARKET nl_accident_health gross_premium,560000000.0,560000000.0,0.0,1
+next_report,,2013,_MARKET nl_accident_health gross_premium,548000000.0,548000000.0,0.0,1
+next_report,,2014,_MARKET nl_accident_health gross_premium,568000000.0,568000000.0,0.0,1
+next_report,,2015,_MARKET nl_accident_health gross_premium,655000000.0,655000000.0,0.0,1
+next_report,,2016,_MARKET nl_accident_health gross_premium,1021000000.0,1021000000.0,0.0,1
+next_report,,2017,_MARKET nl_accident_health gross_premium,1041000000.0,1041000000.0,0.0,1
+next_report,,2018,_MARKET nl_accident_health gross_premium,1056000000.0,1056000000.0,0.0,1
+next_report,,2019,_MARKET nl_accident_health gross_premium,1337000000.0,1337000000.0,0.0,1
+next_report,,2020,_MARKET nl_accident_health gross_premium,1344000000.0,1344000000.0,0.0,1
+next_report,,2021,_MARKET nl_accident_health gross_premium,1344000000.0,1344000000.0,0.0,1
+next_report,,2010,_MARKET nl_liability gross_premium,103000000.0,103000000.0,0.0,1
+next_report,,2011,_MARKET nl_liability gross_premium,129000000.0,129000000.0,0.0,1
+next_report,,2012,_MARKET nl_liability gross_premium,132000000.0,132000000.0,0.0,1
+next_report,,2013,_MARKET nl_liability gross_premium,91000000.0,91000000.0,0.0,1
+next_report,,2014,_MARKET nl_liability gross_premium,75000000.0,75000000.0,0.0,1
+next_report,,2015,_MARKET nl_liability gross_premium,58000000.0,58000000.0,0.0,1
+next_report,,2016,_MARKET nl_liability gross_premium,67000000.0,67000000.0,0.0,1
+next_report,,2017,_MARKET nl_liability gross_premium,77000000.0,77000000.0,0.0,1
+next_report,,2018,_MARKET nl_liability gross_premium,70000000.0,70000000.0,0.0,1
+next_report,,2019,_MARKET nl_liability gross_premium,109000000.0,109000000.0,0.0,1
+next_report,,2020,_MARKET nl_liability gross_premium,80000000.0,80000000.0,0.0,1
+next_report,,2021,_MARKET nl_liability gross_premium,80000000.0,80000000.0,0.0,1
+next_report,,2010,_MARKET nl_marine_aviation gross_premium,476000000.0,476000000.0,0.0,1
+next_report,,2011,_MARKET nl_marine_aviation gross_premium,440000000.0,440000000.0,0.0,1
+next_report,,2012,_MARKET nl_marine_aviation gross_premium,667000000.0,667000000.0,0.0,1
+next_report,,2013,_MARKET nl_marine_aviation gross_premium,228000000.0,228000000.0,0.0,1
+next_report,,2014,_MARKET nl_marine_aviation gross_premium,177000000.0,177000000.0,0.0,1
+next_report,,2015,_MARKET nl_marine_aviation gross_premium,296000000.0,296000000.0,0.0,1
+next_report,,2016,_MARKET nl_marine_aviation gross_premium,431000000.0,431000000.0,0.0,1
+next_report,,2017,_MARKET nl_marine_aviation gross_premium,413000000.0,413000000.0,0.0,1
+next_report,,2018,_MARKET nl_marine_aviation gross_premium,452000000.0,452000000.0,0.0,1
+next_report,,2019,_MARKET nl_marine_aviation gross_premium,544000000.0,544000000.0,0.0,1
+next_report,,2020,_MARKET nl_marine_aviation gross_premium,348000000.0,348000000.0,0.0,1
+next_report,,2021,_MARKET nl_marine_aviation gross_premium,348000000.0,348000000.0,0.0,1
+next_report,,2010,_MARKET nl_motor gross_premium,1713000000.0,1713000000.0,0.0,1
+next_report,,2011,_MARKET nl_motor gross_premium,2147000000.0,2147000000.0,0.0,1
+next_report,,2012,_MARKET nl_motor gross_premium,2100000000.0,2100000000.0,0.0,1
+next_report,,2013,_MARKET nl_motor gross_premium,1221000000.0,1221000000.0,0.0,1
+next_report,,2014,_MARKET nl_motor gross_premium,1081000000.0,1081000000.0,0.0,1
+next_report,,2015,_MARKET nl_motor gross_premium,1712000000.0,1712000000.0,0.0,1
+next_report,,2016,_MARKET nl_motor gross_premium,2380000000.0,2380000000.0,0.0,1
+next_report,,2017,_MARKET nl_motor gross_premium,2456000000.0,2456000000.0,0.0,1
+next_report,,2018,_MARKET nl_motor gross_premium,2639000000.0,2639000000.0,0.0,1
+next_report,,2019,_MARKET nl_motor gross_premium,2721000000.0,2721000000.0,0.0,1
+next_report,,2020,_MARKET nl_motor gross_premium,3058000000.0,3058000000.0,0.0,1
+next_report,,2021,_MARKET nl_motor gross_premium,3058000000.0,3058000000.0,0.0,1
+next_report,,2010,_MARKET nl_other gross_premium,26000000.0,26000000.0,0.0,1
+next_report,,2011,_MARKET nl_other gross_premium,49000000.0,49000000.0,0.0,1
+next_report,,2012,_MARKET nl_other gross_premium,60000000.0,60000000.0,0.0,1
+next_report,,2013,_MARKET nl_other gross_premium,95000000.0,95000000.0,0.0,1
+next_report,,2014,_MARKET nl_other gross_premium,95000000.0,95000000.0,0.0,1
+next_report,,2015,_MARKET nl_other gross_premium,107000000.0,107000000.0,0.0,1
+next_report,,2016,_MARKET nl_other gross_premium,112000000.0,112000000.0,0.0,1
+next_report,,2017,_MARKET nl_other gross_premium,106000000.0,106000000.0,0.0,1
+next_report,,2018,_MARKET nl_other gross_premium,432000000.0,432000000.0,0.0,1
+next_report,,2019,_MARKET nl_other gross_premium,247000000.0,247000000.0,0.0,1
+next_report,,2020,_MARKET nl_other gross_premium,471000000.0,471000000.0,0.0,1
+next_report,,2021,_MARKET nl_other gross_premium,471000000.0,471000000.0,0.0,1
+next_report,,2010,_MARKET nl_property gross_premium,520000000.0,520000000.0,0.0,1
+next_report,,2011,_MARKET nl_property gross_premium,485000000.0,485000000.0,0.0,1
+next_report,,2012,_MARKET nl_property gross_premium,507000000.0,507000000.0,0.0,1
+next_report,,2013,_MARKET nl_property gross_premium,435000000.0,435000000.0,0.0,1
+next_report,,2014,_MARKET nl_property gross_premium,343000000.0,343000000.0,0.0,1
+next_report,,2015,_MARKET nl_property gross_premium,328000000.0,328000000.0,0.0,1
+next_report,,2016,_MARKET nl_property gross_premium,423000000.0,423000000.0,0.0,1
+next_report,,2017,_MARKET nl_property gross_premium,546000000.0,546000000.0,0.0,1
+next_report,,2018,_MARKET nl_property gross_premium,435000000.0,435000000.0,0.0,1
+next_report,,2019,_MARKET nl_property gross_premium,476000000.0,476000000.0,0.0,1
+next_report,,2020,_MARKET nl_property gross_premium,477000000.0,477000000.0,0.0,1
+next_report,,2021,_MARKET nl_property gross_premium,477000000.0,477000000.0,0.0,1
+next_report,,2010,_MARKET nl_total admitted_assets,6126000000.0,6126000000.0,0.0,1
+next_report,,2011,_MARKET nl_total admitted_assets,6135000000.0,6135000000.0,0.0,1
+next_report,,2012,_MARKET nl_total admitted_assets,6994000000.0,6994000000.0,0.0,1
+next_report,,2013,_MARKET nl_total admitted_assets,6575000000.0,6575000000.0,0.0,1
+next_report,,2014,_MARKET nl_total admitted_assets,7067000000.0,7067000000.0,0.0,1
+next_report,,2015,_MARKET nl_total admitted_assets,7876000000.0,7876000000.0,0.0,1
+next_report,,2016,_MARKET nl_total admitted_assets,8032000000.0,8032000000.0,0.0,1
+next_report,,2017,_MARKET nl_total admitted_assets,8023000000.0,8023000000.0,0.0,1
+next_report,,2018,_MARKET nl_total admitted_assets,8192000000.0,8192000000.0,0.0,1
+next_report,,2019,_MARKET nl_total admitted_assets,7894000000.0,7894000000.0,0.0,1
+next_report,,2020,_MARKET nl_total admitted_assets,8248000000.0,8248000000.0,0.0,1
+next_report,,2021,_MARKET nl_total admitted_assets,8248000000.0,8248000000.0,0.0,1
+next_report,,2023,_MARKET nl_total admitted_assets,8067805000.0,8067805000.0,0.0,1
+next_report,,2010,_MARKET nl_total ceded_premium,587453000.0,587453000.0,0.0,1
+next_report,,2011,_MARKET nl_total ceded_premium,644647000.0,644647000.0,0.0,1
+next_report,,2012,_MARKET nl_total ceded_premium,649246000.0,649246000.0,0.0,1
+next_report,,2013,_MARKET nl_total ceded_premium,397452000.0,397452000.0,0.0,1
+next_report,,2014,_MARKET nl_total ceded_premium,430805000.0,430805000.0,0.0,1
+next_report,,2017,_MARKET nl_total ceded_premium,618584000.0,618584000.0,0.0,1
+next_report,,2023,_MARKET nl_total ceded_premium,1349169000.0,1349169000.0,0.0,1
+next_report,,2017,_MARKET nl_total claims,1409287000.0,1409287000.0,0.0,1
+next_report,,2023,_MARKET nl_total claims,445010000.0,445010000.0,0.0,1
+next_report,,2010,_MARKET nl_total commission,509000000.0,509000000.0,0.0,1
+next_report,,2011,_MARKET nl_total commission,622000000.0,622000000.0,0.0,1
+next_report,,2012,_MARKET nl_total commission,610000000.0,610000000.0,0.0,1
+next_report,,2013,_MARKET nl_total commission,412000000.0,412000000.0,0.0,1
+next_report,,2014,_MARKET nl_total commission,351000000.0,351000000.0,0.0,1
+next_report,,2015,_MARKET nl_total commission,463000000.0,463000000.0,0.0,1
+next_report,,2016,_MARKET nl_total commission,554000000.0,554000000.0,0.0,1
+next_report,,2017,_MARKET nl_total commission,758000000.0,758000000.0,0.0,1
+next_report,,2018,_MARKET nl_total commission,825000000.0,825000000.0,0.0,1
+next_report,,2019,_MARKET nl_total commission,723000000.0,723000000.0,0.0,1
+next_report,,2020,_MARKET nl_total commission,670000000.0,670000000.0,0.0,1
+next_report,,2021,_MARKET nl_total commission,670000000.0,670000000.0,0.0,1
+next_report,,2023,_MARKET nl_total commission,869237000.0,869237000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_claims,952000000.0,952000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_claims,1468000000.0,1468000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_claims,1725000000.0,1725000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_claims,1158000000.0,1158000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_claims,812000000.0,812000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_claims,1566000000.0,1566000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_claims,2086000000.0,2086000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_claims,1689000000.0,1689000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_claims,1723000000.0,1723000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_claims,2103000000.0,2103000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_claims,2050000000.0,2050000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_claims,2050000000.0,2050000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_claims,2118991000.0,2118991000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_earned_premium,2976000000.0,2976000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_earned_premium,3632000000.0,3632000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_earned_premium,4142000000.0,4142000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_earned_premium,2819000000.0,2819000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_earned_premium,2424000000.0,2424000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_earned_premium,3277000000.0,3277000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_earned_premium,4232000000.0,4232000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_earned_premium,4546000000.0,4546000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_earned_premium,5133000000.0,5133000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_earned_premium,5479000000.0,5479000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_earned_premium,5771000000.0,5771000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_earned_premium,5771000000.0,5771000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_earned_premium,5148179000.0,5148179000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_premium,3183000000.0,3183000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_premium,3591000000.0,3591000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_premium,4026000000.0,4026000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_premium,2618000000.0,2618000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_premium,2338000000.0,2338000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_premium,3157000000.0,3157000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_premium,4432000000.0,4432000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_premium,4639000000.0,4639000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_premium,5084000000.0,5084000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_premium,5435000000.0,5435000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_premium,5778000000.0,5778000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_premium,5778000000.0,5778000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_premium,5061085000.0,5061085000.0,0.0,1
+next_report,,2010,_MARKET nl_total investment_income,246000000.0,246000000.0,0.0,1
+next_report,,2011,_MARKET nl_total investment_income,261000000.0,261000000.0,0.0,1
+next_report,,2012,_MARKET nl_total investment_income,331000000.0,331000000.0,0.0,1
+next_report,,2013,_MARKET nl_total investment_income,245000000.0,245000000.0,0.0,1
+next_report,,2014,_MARKET nl_total investment_income,338000000.0,338000000.0,0.0,1
+next_report,,2015,_MARKET nl_total investment_income,423000000.0,423000000.0,0.0,1
+next_report,,2016,_MARKET nl_total investment_income,473000000.0,473000000.0,0.0,1
+next_report,,2017,_MARKET nl_total investment_income,473000000.0,473000000.0,0.0,1
+next_report,,2018,_MARKET nl_total investment_income,472000000.0,472000000.0,0.0,1
+next_report,,2019,_MARKET nl_total investment_income,451000000.0,451000000.0,0.0,1
+next_report,,2020,_MARKET nl_total investment_income,496000000.0,496000000.0,0.0,1
+next_report,,2021,_MARKET nl_total investment_income,496000000.0,496000000.0,0.0,1
+next_report,,2023,_MARKET nl_total investment_income,180583000.0,180583000.0,0.0,1
+next_report,,2011,_MARKET nl_total management_expenses,1174000000.0,1174000000.0,0.0,1
+next_report,,2012,_MARKET nl_total management_expenses,1311000000.0,1311000000.0,0.0,1
+next_report,,2013,_MARKET nl_total management_expenses,1117000000.0,1117000000.0,0.0,1
+next_report,,2014,_MARKET nl_total management_expenses,951000000.0,951000000.0,0.0,1
+next_report,,2015,_MARKET nl_total management_expenses,1116000000.0,1116000000.0,0.0,1
+next_report,,2016,_MARKET nl_total management_expenses,1394000000.0,1394000000.0,0.0,1
+next_report,,2017,_MARKET nl_total management_expenses,1636000000.0,1636000000.0,0.0,1
+next_report,,2018,_MARKET nl_total management_expenses,1687000000.0,1687000000.0,0.0,1
+next_report,,2019,_MARKET nl_total management_expenses,2202000000.0,2202000000.0,0.0,1
+next_report,,2020,_MARKET nl_total management_expenses,2034000000.0,2034000000.0,0.0,1
+next_report,,2021,_MARKET nl_total management_expenses,2034000000.0,2034000000.0,0.0,1
+next_report,,2023,_MARKET nl_total management_expenses,1853153000.0,1853153000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_earned_premium,3969583000.0,3969583000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_earned_premium,3842319000.0,3842319000.0,0.0,1
+next_report,,2010,_MARKET nl_total net_premium,2595411000.0,2595411000.0,0.0,1
+next_report,,2011,_MARKET nl_total net_premium,2945906000.0,2945906000.0,0.0,1
+next_report,,2012,_MARKET nl_total net_premium,3377176000.0,3377176000.0,0.0,1
+next_report,,2013,_MARKET nl_total net_premium,2220812000.0,2220812000.0,0.0,1
+next_report,,2014,_MARKET nl_total net_premium,1907305000.0,1907305000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_premium,4020526000.0,4020526000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_premium,3711916000.0,3711916000.0,0.0,1
+next_report,,2023,_MARKET nl_total profit_after_tax,730282000.0,730282000.0,0.0,1
+next_report,,2010,_MARKET nl_total regulated_liabilities,4584000000.0,4584000000.0,0.0,1
+next_report,,2011,_MARKET nl_total regulated_liabilities,4687000000.0,4687000000.0,0.0,1
+next_report,,2012,_MARKET nl_total regulated_liabilities,4931000000.0,4931000000.0,0.0,1
+next_report,,2013,_MARKET nl_total regulated_liabilities,4701000000.0,4701000000.0,0.0,1
+next_report,,2014,_MARKET nl_total regulated_liabilities,4593000000.0,4593000000.0,0.0,1
+next_report,,2015,_MARKET nl_total regulated_liabilities,4909000000.0,4909000000.0,0.0,1
+next_report,,2016,_MARKET nl_total regulated_liabilities,5180000000.0,5180000000.0,0.0,1
+next_report,,2017,_MARKET nl_total regulated_liabilities,5508000000.0,5508000000.0,0.0,1
+next_report,,2018,_MARKET nl_total regulated_liabilities,5494000000.0,5494000000.0,0.0,1
+next_report,,2019,_MARKET nl_total regulated_liabilities,5021000000.0,5021000000.0,0.0,1
+next_report,,2020,_MARKET nl_total regulated_liabilities,6219000000.0,6219000000.0,0.0,1
+next_report,,2021,_MARKET nl_total regulated_liabilities,6219000000.0,6219000000.0,0.0,1
+next_report,,2023,_MARKET nl_total regulated_liabilities,7612707000.0,7612707000.0,0.0,1
+next_report,,2009,_MARKET nl_total solvency_available,1734405000.0,1234405000.0,-500000000.0,0
+next_report,,2010,_MARKET nl_total solvency_available,2272834000.0,2272834000.0,0.0,1
+next_report,,2011,_MARKET nl_total solvency_available,2545025000.0,2545025000.0,0.0,1
+next_report,,2012,_MARKET nl_total solvency_available,2739762000.0,2739762000.0,0.0,1
+next_report,,2013,_MARKET nl_total solvency_available,2605789000.0,2605789000.0,0.0,1
+next_report,,2014,_MARKET nl_total solvency_available,2753460000.0,2753460000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_available,3184195000.0,3184195000.0,0.0,1
+next_report,,2023,_MARKET nl_total solvency_available,3866820000.0,4599859000.0,733039000.0,0
+next_report,,2009,_MARKET nl_total solvency_required,471293000.0,471293000.0,0.0,1
+next_report,,2010,_MARKET nl_total solvency_required,495152000.0,495152000.0,0.0,1
+next_report,,2011,_MARKET nl_total solvency_required,596863000.0,596863000.0,0.0,1
+next_report,,2012,_MARKET nl_total solvency_required,614302000.0,614302000.0,0.0,1
+next_report,,2013,_MARKET nl_total solvency_required,441992000.0,441992000.0,0.0,1
+next_report,,2014,_MARKET nl_total solvency_required,405898000.0,405898000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_required,780688000.0,780688000.0,0.0,1
+next_report,,2023,_MARKET nl_total solvency_required,506109000.0,506109000.0,0.0,1
+next_report,,2014,_MARKET total management_expenses,0.0,0.0,0.0,1

@@ -1,0 +1,43 @@
+{
+  "name": "Guinea-Bissau",
+  "iso3": "GNB",
+  "regulator": "CIMA",
+  "regulator_url": "https://cima-afrique.org",
+  "currency": "XOF",
+  "unit_multiplier": 1,
+  "strict": true,
+  "partial_insurers": true,
+  "gross_base": [
+    "life"
+  ],
+  "detail_lines": [
+    "group_death"
+  ],
+  "highlight_company": "",
+  "line_labels": {
+    "individual_life": "Individual life: death, life, endowment and riders",
+    "group_life": "Group life: death, life, endowment and riders",
+    "group_death": "of which group death cover",
+    "investments": "Individual savings and capitalisation",
+    "pensions": "Group savings (retirement and end-of-service)",
+    "other_life": "Inward reinsurance and other",
+    "nl_accident_health": "Accident and health",
+    "nl_property": "Fire and other property damage",
+    "nl_marine_aviation": "Transport",
+    "nl_other": "Other risks and inward reinsurance"
+  },
+  "source_label": "the annual reports of CIMA, the regional regulator, and the yearbooks and market studies of FANAF, the insurers' federation",
+  "amounts_note": "In CFA francs (XOF).",
+  "notes": [
+    "Market figures only, from CIMA, for the years it reports (non-life; no life business). No insurer files with FANAF.",
+    "Market figures for 2008 to 2022 come from CIMA's annual reports: premium (total and by class), non-life claims and earned premium, commission, expenses, financial income, assets and commitments. FANAF supplies 2006, 2007, 2023 and 2024, claims by non-life class from 2019, reinsurance, and everything by insurer.",
+    "The two sources agree on market premium within 2% in most years. Where they differ, CIMA's figure is used and the gap is listed when tools/build_figures.py runs.",
+    "Group death cover ('contrats collectifs en cas de deces') is the closest line to group risk. It is part of group life and is also shown on its own. Credit life is not reported separately, so it is probably inside the group or individual death lines.",
+    "Loss ratio for life classes: benefits paid in the year divided by gross premium, for the insurers that filed with FANAF (shown when they make up at least half of the market). It is a paid ratio, gross of reinsurance.",
+    "Benefits and provisions ratio (CIMA): benefits plus the change in provisions, divided by premium. For death cover this is an incurred ratio. CIMA prints it by class for the zone only; by country it covers all life business, where savings push it to 70% to 85%.",
+    "Non-life claims are incurred claims (charges de sinistres). Net claims, net earned premium and the net ratios use FANAF's reinsurance figures.",
+    "Class premium for 2006, 2007, 2023 and 2024 that no source prints for the market is the sum of insurers, shown only when they make up at least 90% of the market."
+  ],
+  "coverage": [],
+  "known_exceptions": []
+}

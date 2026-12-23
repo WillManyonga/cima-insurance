@@ -1,0 +1,15 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^PRUDENTIAL LIFE TGO$,prudential_life_tgo,,,ids are resolved in tools/build_figures.py
+20,^CIF LIFE TGO$,cif_life_tgo,,,ids are resolved in tools/build_figures.py
+30,^GTA LIFE TGO$,gta_life_tgo,,,ids are resolved in tools/build_figures.py
+40,^CITOYENNE LIFE TGO$,citoyenne_life_tgo,,,ids are resolved in tools/build_figures.py
+50,^NSIA LIFE TGO$,nsia_life_tgo,,,ids are resolved in tools/build_figures.py
+60,^SANLAMALLIANZ LIFE TGO$,sanlamallianz_life_tgo,,,ids are resolved in tools/build_figures.py
+70,^SUNU LIFE TGO$,sunu_life_tgo,,,ids are resolved in tools/build_figures.py
+80,^ALLIANZ NL TGO$,allianz_nl_tgo,,,ids are resolved in tools/build_figures.py
+90,^SANLAMALLIANZ NL TGO$,sanlamallianz_nl_tgo,,,ids are resolved in tools/build_figures.py
+100,^FIDELIA NL TGO$,fidelia_nl_tgo,,,ids are resolved in tools/build_figures.py
+110,^GTA NL TGO$,gta_nl_tgo,,,ids are resolved in tools/build_figures.py
+120,^OGAR NL TGO$,ogar_nl_tgo,,,ids are resolved in tools/build_figures.py
+130,^NSIA NL TGO$,nsia_nl_tgo,,,ids are resolved in tools/build_figures.py
+140,^SUNU NL TGO$,sunu_nl_tgo,,,ids are resolved in tools/build_figures.py

@@ -1,0 +1,3 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2020,merger,allianz_nl_tgo,sunu_nl_tgo,sunu_nl_tgo,Inferred: Allianz last appears for 2018 (CFAF 1.8bn) and Sunu rises from 5.5bn to 8.2bn,FANAF yearbooks
+2016,rename,cif_life_tgo,cif_life_tgo,cif_life_tgo,Inferred: MAFUCECTO last appears for 2015 (CFAF 0.95bn) and CIF Vie first for 2016 (0.99bn),FANAF yearbooks

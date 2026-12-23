@@ -1,0 +1,9 @@
+raw_name,company_id,first_year,last_year,values
+CAREN NL NER,caren_nl_ner,2006,2024,795
+CNAV LIFE NER,cnav_life_ner,2014,2024,268
+MBA NL NER,mba_nl_ner,2014,2024,377
+NIA NL NER,nia_nl_ner,2006,2024,748
+SANLAMALLIANZ NL NER,sanlamallianz_nl_ner,2013,2024,465
+SNAR NL NER,snar_nl_ner,2006,2024,796
+SUNU LIFE NER,sunu_life_ner,2006,2024,564
+SUNU NL NER,sunu_nl_ner,2006,2024,763

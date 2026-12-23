@@ -1,0 +1,3 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^EGICO NL GNQ$,egico_nl_gnq,,,ids are resolved in tools/build_figures.py
+20,^AFRICAINE NL GNQ$,africaine_nl_gnq,,,ids are resolved in tools/build_figures.py

@@ -1,0 +1,18 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^AFG LIFE BEN$,afg_life_ben,,,ids are resolved in tools/build_figures.py
+20,^AVIE LIFE BEN$,avie_life_ben,,,ids are resolved in tools/build_figures.py
+30,^CIF LIFE BEN$,cif_life_ben,,,ids are resolved in tools/build_figures.py
+40,^SANLAMALLIANZ LIFE BEN$,sanlamallianz_life_ben,,,ids are resolved in tools/build_figures.py
+50,^AFRICAINE LIFE BEN$,africaine_life_ben,,,ids are resolved in tools/build_figures.py
+60,^NSIA LIFE BEN$,nsia_life_ben,,,ids are resolved in tools/build_figures.py
+70,^SUNU LIFE BEN$,sunu_life_ben,,,ids are resolved in tools/build_figures.py
+80,^AFG NL BEN$,afg_nl_ben,,,ids are resolved in tools/build_figures.py
+90,^SUNU NL BEN$,sunu_nl_ben,,,ids are resolved in tools/build_figures.py
+100,^AMAB NL BEN$,amab_nl_ben,,,ids are resolved in tools/build_figures.py
+110,^FEDAS NL BEN$,fedas_nl_ben,,,ids are resolved in tools/build_figures.py
+120,^AFRICAINE NL BEN$,africaine_nl_ben,,,ids are resolved in tools/build_figures.py
+130,^FEDERALE NL BEN$,federale_nl_ben,,,ids are resolved in tools/build_figures.py
+140,^GENERALE NL BEN$,generale_nl_ben,,,ids are resolved in tools/build_figures.py
+150,^NOBILA NL BEN$,nobila_nl_ben,,,ids are resolved in tools/build_figures.py
+160,^NSIA NL BEN$,nsia_nl_ben,,,ids are resolved in tools/build_figures.py
+170,^SANLAMALLIANZ NL BEN$,sanlamallianz_nl_ben,,,ids are resolved in tools/build_figures.py

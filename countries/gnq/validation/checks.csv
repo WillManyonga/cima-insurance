@@ -1,0 +1,342 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2008Q4,_market: non-life lines,5780000000.0,5780000000.0,0.0,1
+splits,annual,2009Q4,_market: non-life lines,6927000000.0,6927000000.0,0.0,1
+splits,annual,2010Q4,_market: non-life lines,10794000000.0,10795000000.0,1000000.0,1
+splits,annual,2011Q4,_market: non-life lines,11838000000.0,11839000000.0,1000000.0,1
+splits,annual,2012Q4,_market: non-life lines,14044000000.0,14044000000.0,0.0,1
+splits,annual,2013Q4,_market: non-life lines,17179000000.0,17179000000.0,0.0,1
+splits,annual,2014Q4,_market: non-life lines,16349000000.0,16348000000.0,-1000000.0,1
+splits,annual,2015Q4,_market: non-life lines,15570000000.0,15569000000.0,-1000000.0,1
+splits,annual,2016Q4,_market: non-life lines,11319000000.0,11318000000.0,-1000000.0,1
+splits,annual,2017Q4,_market: non-life lines,11894000000.0,11894000000.0,0.0,1
+splits,annual,2018Q4,_market: non-life lines,7398000000.0,7397000000.0,-1000000.0,1
+splits,annual,2019Q4,_market: non-life lines,18267000000.0,18267000000.0,0.0,1
+splits,annual,2020Q4,_market: non-life lines,19842000000.0,19842000000.0,0.0,1
+splits,annual,2021Q4,_market: non-life lines,17803000000.0,17802000000.0,-1000000.0,1
+splits,annual,2022Q4,_market: non-life lines,20662000000.0,20662000000.0,0.0,1
+splits,annual,2013Q4,africaine_nl_gnq: non-life lines,2725130000.0,2725130000.0,0.0,1
+splits,annual,2014Q4,africaine_nl_gnq: non-life lines,3026160000.0,3026160000.0,0.0,1
+splits,annual,2015Q4,africaine_nl_gnq: non-life lines,3351256000.0,3351256000.0,0.0,1
+splits,annual,2009Q4,egico_nl_gnq: non-life lines,4718210000.0,4718211000.0,1000.0,1
+splits,annual,2010Q4,egico_nl_gnq: non-life lines,7056440000.0,7056440000.0,0.0,1
+splits,annual,2011Q4,egico_nl_gnq: non-life lines,8086184000.0,8086183000.0,-1000.0,1
+splits,annual,2012Q4,egico_nl_gnq: non-life lines,9905877000.0,9905877000.0,0.0,1
+splits,annual,2013Q4,egico_nl_gnq: non-life lines,10769730000.0,10769729000.0,-1000.0,1
+splits,annual,2014Q4,egico_nl_gnq: non-life lines,9638986000.0,13286596000.0,3647610000.0,0
+splits,annual,2015Q4,egico_nl_gnq: non-life lines,8357444000.0,8357444000.0,0.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2009Q4 annual,nl_motor gross_premium,3037000000.0,3037000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total admitted_assets,3969000000.0,3969000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total regulated_liabilities,3333000000.0,3333000000.0,0.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2010Q4 annual,nl_motor gross_premium,3731000000.0,3731000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total admitted_assets,4365000000.0,4365000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total regulated_liabilities,4270000000.0,4270000000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_accident_health gross_claims,171239000.0,171239000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_accident_health gross_earned_premium,609292000.0,609292000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_accident_health gross_premium,564833000.0,564833000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_liability gross_claims,171244000.0,171244000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_liability gross_earned_premium,343566000.0,343566000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_liability gross_premium,306797000.0,306797000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_marine_aviation gross_claims,25825000.0,25825000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_marine_aviation gross_earned_premium,99485000.0,99485000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_marine_aviation gross_premium,99955000.0,99955000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_motor gross_claims,241310000.0,240900000.0,-410000.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_motor gross_earned_premium,776257000.0,776257000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_motor gross_premium,840253000.0,840253000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_other gross_claims,13861000.0,13861000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_other gross_earned_premium,903512000.0,903512000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_other gross_premium,818819000.0,818819000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_property gross_claims,66004000.0,66004000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_property gross_earned_premium,380951000.0,380951000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_property gross_premium,395503000.0,395503000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total admitted_assets,3074678000.0,3074238000.0,-440000.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total commission,505372000.0,505372000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total gross_claims,689483000.0,689073000.0,-410000.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total gross_earned_premium,3113064000.0,3113064000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total gross_premium,3026160000.0,3026160000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total investment_income,139195000.0,139195000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total management_expenses,610660000.0,610650000.0,-10000.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total regulated_liabilities,2686530000.0,2686530000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total solvency_available,1684142000.0,1572423000.0,-111719000.0,0
+next_report,,2014,AFRICAINE NL GNQ nl_total solvency_required,452360000.0,452360000.0,0.0,1
+next_report,,2014,AFRICAINE NL GNQ nl_total underwriting_result,731168000.0,731168000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_accident_health gross_claims,684976000.0,684976000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_accident_health gross_claims,545449000.0,545449000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_accident_health gross_claims,261067000.0,363593000.0,102526000.0,0
+next_report,,2013,EGICO NL GNQ nl_accident_health gross_claims,214691000.0,214691000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_accident_health gross_claims,269315000.0,269045000.0,-270000.0,1
+next_report,,2013,EGICO NL GNQ nl_accident_health gross_earned_premium,1552671000.0,1552671000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_accident_health gross_premium,1279361000.0,1279361000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_accident_health gross_premium,1155048000.0,1155048000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_accident_health gross_premium,1223225000.0,1223225000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_accident_health gross_premium,1792737000.0,1792737000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_accident_health gross_premium,1940292000.0,1940292000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_liability gross_claims,1625000.0,1625000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_liability gross_claims,10416000.0,85070000.0,74654000.0,0
+next_report,,2013,EGICO NL GNQ nl_liability gross_claims,31707000.0,31707000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_liability gross_claims,55102000.0,55102000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_liability gross_earned_premium,578105000.0,578105000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_liability gross_premium,220069000.0,220069000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_liability gross_premium,298578000.0,298578000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_liability gross_premium,357654000.0,357654000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_liability gross_premium,371048000.0,371048000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_liability gross_premium,745395000.0,745395000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_marine_aviation gross_claims,180291000.0,180291000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_marine_aviation gross_claims,123160000.0,123160000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_marine_aviation gross_claims,390639000.0,379639000.0,-11000000.0,0
+next_report,,2013,EGICO NL GNQ nl_marine_aviation gross_claims,34867000.0,34867000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_marine_aviation gross_claims,73183000.0,73183000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_marine_aviation gross_earned_premium,304879000.0,304879000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_marine_aviation gross_premium,1761579000.0,1761579000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_marine_aviation gross_premium,1875366000.0,1875366000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_marine_aviation gross_premium,784698000.0,784698000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_marine_aviation gross_premium,434021000.0,434021000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_marine_aviation gross_premium,288375000.0,288375000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_motor gross_claims,577256000.0,577256000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_motor gross_claims,738742000.0,738742000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_motor gross_claims,878094000.0,982711000.0,104617000.0,0
+next_report,,2013,EGICO NL GNQ nl_motor gross_claims,955274000.0,955274000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_motor gross_claims,1012274000.0,1012274000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_motor gross_earned_premium,3331381000.0,3331381000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_motor gross_premium,2858749000.0,2858749000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_motor gross_premium,3813936000.0,3813936000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_motor gross_premium,3784529000.0,3784529000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_motor gross_premium,3358566000.0,3358566000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_motor gross_premium,3017312000.0,3017312000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_other gross_claims,49837000.0,49837000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_other gross_claims,175775000.0,175775000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_other gross_claims,1102466000.0,376959000.0,-725507000.0,0
+next_report,,2013,EGICO NL GNQ nl_other gross_claims,83293000.0,83233000.0,-60000.0,1
+next_report,,2014,EGICO NL GNQ nl_other gross_claims,205354000.0,205354000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_other gross_earned_premium,3524935000.0,3524935000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_other gross_premium,648352000.0,648352000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_other gross_premium,573984000.0,573984000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_other gross_premium,3404260000.0,3404260000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_other gross_premium,3358930000.0,3358930000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_property gross_claims,5200000.0,5200000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_property gross_claims,3706000.0,3706000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_property gross_earned_premium,1772705000.0,1772705000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_property gross_premium,288330000.0,288330000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_property gross_premium,369271000.0,369271000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_property gross_premium,351511000.0,351511000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_property gross_premium,1454427000.0,1454427000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total admitted_assets,3560278000.0,3560278000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total admitted_assets,4438957000.0,4438957000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total admitted_assets,4438957000.0,6319847000.0,1880890000.0,0
+next_report,,2013,EGICO NL GNQ nl_total admitted_assets,8938411000.0,8938411000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total admitted_assets,6802348000.0,6802348000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total commission,472988000.0,472988000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total commission,935884000.0,935884000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total commission,1033568000.0,962566000.0,-71002000.0,0
+next_report,,2013,EGICO NL GNQ nl_total commission,870912000.0,870912000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total commission,933507000.0,293000000.0,-640507000.0,0
+next_report,,2010,EGICO NL GNQ nl_total gross_claims,1497560000.0,1497560000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total gross_claims,1588456000.0,1588456000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total gross_claims,2642682000.0,2187972000.0,-454710000.0,0
+next_report,,2013,EGICO NL GNQ nl_total gross_claims,1319832000.0,1319772000.0,-60000.0,1
+next_report,,2014,EGICO NL GNQ nl_total gross_claims,1615228000.0,1614958000.0,-270000.0,1
+next_report,,2013,EGICO NL GNQ nl_total gross_earned_premium,11064676000.0,11064676000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total gross_premium,7056440000.0,7056440000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total gross_premium,8086184000.0,8086184000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total gross_premium,9905877000.0,9905877000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_total gross_premium,10769730000.0,10769730000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total gross_premium,9638986000.0,9638986000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total investment_income,17561000.0,17561000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total investment_income,55210000.0,55210000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total investment_income,182848000.0,182848000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_total investment_income,235068000.0,235068000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total investment_income,121174000.0,121174000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total management_expenses,1428875000.0,1428875000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total management_expenses,1713120000.0,1713120000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total management_expenses,2308646000.0,2064746000.0,-243900000.0,0
+next_report,,2013,EGICO NL GNQ nl_total management_expenses,1894206000.0,1894206000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total management_expenses,2033745000.0,2033745000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total regulated_liabilities,3373428000.0,3373428000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total regulated_liabilities,4182734000.0,4182734000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total regulated_liabilities,4155281000.0,4155281000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_total regulated_liabilities,6663455000.0,6663455000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total regulated_liabilities,5895186000.0,5895186000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total solvency_available,1587017000.0,1587017000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total solvency_available,1879196000.0,1879196000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total solvency_available,1928057000.0,2163917000.0,235860000.0,0
+next_report,,2013,EGICO NL GNQ nl_total solvency_available,2404950000.0,2404950000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total solvency_available,2487607000.0,2487607000.0,0.0,1
+next_report,,2010,EGICO NL GNQ nl_total solvency_required,1314539000.0,1314539000.0,0.0,1
+next_report,,2011,EGICO NL GNQ nl_total solvency_required,1177974000.0,1177974000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total solvency_required,1113797000.0,1113797000.0,0.0,1
+next_report,,2013,EGICO NL GNQ nl_total solvency_required,1776326000.0,751736000.0,-1024590000.0,0
+next_report,,2014,EGICO NL GNQ nl_total solvency_required,2487607000.0,751736000.0,-1735871000.0,0
+next_report,,2010,EGICO NL GNQ nl_total underwriting_result,1523634000.0,1565885000.0,42251000.0,0
+next_report,,2011,EGICO NL GNQ nl_total underwriting_result,2218277000.0,2218277000.0,0.0,1
+next_report,,2012,EGICO NL GNQ nl_total underwriting_result,1835860000.0,2818174000.0,982314000.0,0
+next_report,,2013,EGICO NL GNQ nl_total underwriting_result,2927599000.0,2927599000.0,0.0,1
+next_report,,2014,EGICO NL GNQ nl_total underwriting_result,2620902000.0,2520902000.0,-100000000.0,0
+next_report,,2011,_MARKET group_death gross_premium,0.0,0.0,0.0,1
+next_report,,2011,_MARKET group_life gross_premium,0.0,0.0,0.0,1
+next_report,,2011,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2010,_MARKET nl_accident_health gross_premium,1588000000.0,1588000000.0,0.0,1
+next_report,,2011,_MARKET nl_accident_health gross_premium,1664000000.0,1664000000.0,0.0,1
+next_report,,2012,_MARKET nl_accident_health gross_premium,1767000000.0,1767000000.0,0.0,1
+next_report,,2013,_MARKET nl_accident_health gross_premium,2397000000.0,2397000000.0,0.0,1
+next_report,,2014,_MARKET nl_accident_health gross_premium,2636000000.0,2636000000.0,0.0,1
+next_report,,2015,_MARKET nl_accident_health gross_premium,3126000000.0,3126000000.0,0.0,1
+next_report,,2016,_MARKET nl_accident_health gross_premium,3404000000.0,3404000000.0,0.0,1
+next_report,,2017,_MARKET nl_accident_health gross_premium,3985000000.0,3985000000.0,0.0,1
+next_report,,2018,_MARKET nl_accident_health gross_premium,121000000.0,121000000.0,0.0,1
+next_report,,2019,_MARKET nl_accident_health gross_premium,1649000000.0,1649000000.0,0.0,1
+next_report,,2020,_MARKET nl_accident_health gross_premium,1222000000.0,1222000000.0,0.0,1
+next_report,,2021,_MARKET nl_accident_health gross_premium,1208000000.0,1208000000.0,0.0,1
+next_report,,2010,_MARKET nl_liability gross_premium,317000000.0,317000000.0,0.0,1
+next_report,,2011,_MARKET nl_liability gross_premium,441000000.0,441000000.0,0.0,1
+next_report,,2012,_MARKET nl_liability gross_premium,580000000.0,580000000.0,0.0,1
+next_report,,2013,_MARKET nl_liability gross_premium,639000000.0,639000000.0,0.0,1
+next_report,,2014,_MARKET nl_liability gross_premium,1063000000.0,1063000000.0,0.0,1
+next_report,,2015,_MARKET nl_liability gross_premium,2156000000.0,2156000000.0,0.0,1
+next_report,,2016,_MARKET nl_liability gross_premium,758000000.0,758000000.0,0.0,1
+next_report,,2017,_MARKET nl_liability gross_premium,609000000.0,609000000.0,0.0,1
+next_report,,2018,_MARKET nl_liability gross_premium,2827000000.0,2827000000.0,0.0,1
+next_report,,2019,_MARKET nl_liability gross_premium,3047000000.0,3047000000.0,0.0,1
+next_report,,2020,_MARKET nl_liability gross_premium,3020000000.0,3020000000.0,0.0,1
+next_report,,2021,_MARKET nl_liability gross_premium,1645000000.0,1645000000.0,0.0,1
+next_report,,2010,_MARKET nl_marine_aviation gross_premium,3431000000.0,3431000000.0,0.0,1
+next_report,,2011,_MARKET nl_marine_aviation gross_premium,2622000000.0,2622000000.0,0.0,1
+next_report,,2012,_MARKET nl_marine_aviation gross_premium,264000000.0,264000000.0,0.0,1
+next_report,,2013,_MARKET nl_marine_aviation gross_premium,3463000000.0,3463000000.0,0.0,1
+next_report,,2014,_MARKET nl_marine_aviation gross_premium,3341000000.0,3341000000.0,0.0,1
+next_report,,2015,_MARKET nl_marine_aviation gross_premium,3409000000.0,3409000000.0,0.0,1
+next_report,,2016,_MARKET nl_marine_aviation gross_premium,537000000.0,537000000.0,0.0,1
+next_report,,2017,_MARKET nl_marine_aviation gross_premium,331000000.0,331000000.0,0.0,1
+next_report,,2018,_MARKET nl_marine_aviation gross_premium,95000000.0,95000000.0,0.0,1
+next_report,,2019,_MARKET nl_marine_aviation gross_premium,1264000000.0,1264000000.0,0.0,1
+next_report,,2020,_MARKET nl_marine_aviation gross_premium,1251000000.0,1251000000.0,0.0,1
+next_report,,2021,_MARKET nl_marine_aviation gross_premium,166000000.0,166000000.0,0.0,1
+next_report,,2010,_MARKET nl_motor gross_premium,3731000000.0,3731000000.0,0.0,1
+next_report,,2011,_MARKET nl_motor gross_premium,4795000000.0,4795000000.0,0.0,1
+next_report,,2012,_MARKET nl_motor gross_premium,4710000000.0,4710000000.0,0.0,1
+next_report,,2013,_MARKET nl_motor gross_premium,4316000000.0,4316000000.0,0.0,1
+next_report,,2014,_MARKET nl_motor gross_premium,4072000000.0,4072000000.0,0.0,1
+next_report,,2015,_MARKET nl_motor gross_premium,3387000000.0,3387000000.0,0.0,1
+next_report,,2016,_MARKET nl_motor gross_premium,2755000000.0,2755000000.0,0.0,1
+next_report,,2017,_MARKET nl_motor gross_premium,1542000000.0,1542000000.0,0.0,1
+next_report,,2018,_MARKET nl_motor gross_premium,877000000.0,877000000.0,0.0,1
+next_report,,2019,_MARKET nl_motor gross_premium,1135000000.0,1135000000.0,0.0,1
+next_report,,2020,_MARKET nl_motor gross_premium,1263000000.0,1263000000.0,0.0,1
+next_report,,2021,_MARKET nl_motor gross_premium,1781000000.0,1781000000.0,0.0,1
+next_report,,2010,_MARKET nl_other gross_premium,999000000.0,999000000.0,0.0,1
+next_report,,2011,_MARKET nl_other gross_premium,1501000000.0,1501000000.0,0.0,1
+next_report,,2012,_MARKET nl_other gross_premium,5372000000.0,5372000000.0,0.0,1
+next_report,,2013,_MARKET nl_other gross_premium,4519000000.0,4519000000.0,0.0,1
+next_report,,2014,_MARKET nl_other gross_premium,4792000000.0,4792000000.0,0.0,1
+next_report,,2015,_MARKET nl_other gross_premium,1866000000.0,1866000000.0,0.0,1
+next_report,,2016,_MARKET nl_other gross_premium,1718000000.0,1718000000.0,0.0,1
+next_report,,2017,_MARKET nl_other gross_premium,355000000.0,355000000.0,0.0,1
+next_report,,2018,_MARKET nl_other gross_premium,177000000.0,177000000.0,0.0,1
+next_report,,2019,_MARKET nl_other gross_premium,10017000000.0,10017000000.0,0.0,1
+next_report,,2020,_MARKET nl_other gross_premium,11894000000.0,11894000000.0,0.0,1
+next_report,,2021,_MARKET nl_other gross_premium,11647000000.0,11647000000.0,0.0,1
+next_report,,2010,_MARKET nl_property gross_premium,729000000.0,729000000.0,0.0,1
+next_report,,2011,_MARKET nl_property gross_premium,816000000.0,816000000.0,0.0,1
+next_report,,2012,_MARKET nl_property gross_premium,1351000000.0,1351000000.0,0.0,1
+next_report,,2013,_MARKET nl_property gross_premium,1845000000.0,1845000000.0,0.0,1
+next_report,,2014,_MARKET nl_property gross_premium,444000000.0,444000000.0,0.0,1
+next_report,,2015,_MARKET nl_property gross_premium,1625000000.0,1625000000.0,0.0,1
+next_report,,2016,_MARKET nl_property gross_premium,2146000000.0,2146000000.0,0.0,1
+next_report,,2017,_MARKET nl_property gross_premium,5072000000.0,5072000000.0,0.0,1
+next_report,,2018,_MARKET nl_property gross_premium,3300000000.0,3300000000.0,0.0,1
+next_report,,2019,_MARKET nl_property gross_premium,1155000000.0,1155000000.0,0.0,1
+next_report,,2020,_MARKET nl_property gross_premium,1192000000.0,1192000000.0,0.0,1
+next_report,,2021,_MARKET nl_property gross_premium,1355000000.0,1355000000.0,0.0,1
+next_report,,2010,_MARKET nl_total admitted_assets,4365000000.0,4365000000.0,0.0,1
+next_report,,2011,_MARKET nl_total admitted_assets,6139000000.0,6139000000.0,0.0,1
+next_report,,2012,_MARKET nl_total admitted_assets,9088000000.0,9088000000.0,0.0,1
+next_report,,2013,_MARKET nl_total admitted_assets,12744000000.0,12744000000.0,0.0,1
+next_report,,2014,_MARKET nl_total admitted_assets,11326000000.0,11326000000.0,0.0,1
+next_report,,2015,_MARKET nl_total admitted_assets,11423000000.0,11423000000.0,0.0,1
+next_report,,2016,_MARKET nl_total admitted_assets,11805000000.0,11805000000.0,0.0,1
+next_report,,2017,_MARKET nl_total admitted_assets,10529000000.0,10529000000.0,0.0,1
+next_report,,2018,_MARKET nl_total admitted_assets,11400000000.0,11400000000.0,0.0,1
+next_report,,2019,_MARKET nl_total admitted_assets,12181000000.0,12181000000.0,0.0,1
+next_report,,2020,_MARKET nl_total admitted_assets,15941000000.0,15941000000.0,0.0,1
+next_report,,2021,_MARKET nl_total admitted_assets,15691000000.0,15691000000.0,0.0,1
+next_report,,2010,_MARKET nl_total commission,993000000.0,993000000.0,0.0,1
+next_report,,2011,_MARKET nl_total commission,1181000000.0,1181000000.0,0.0,1
+next_report,,2012,_MARKET nl_total commission,1328000000.0,1328000000.0,0.0,1
+next_report,,2013,_MARKET nl_total commission,1282000000.0,1282000000.0,0.0,1
+next_report,,2014,_MARKET nl_total commission,1733000000.0,1733000000.0,0.0,1
+next_report,,2015,_MARKET nl_total commission,1769000000.0,1769000000.0,0.0,1
+next_report,,2016,_MARKET nl_total commission,1313000000.0,1313000000.0,0.0,1
+next_report,,2017,_MARKET nl_total commission,1287000000.0,1287000000.0,0.0,1
+next_report,,2018,_MARKET nl_total commission,872000000.0,872000000.0,0.0,1
+next_report,,2019,_MARKET nl_total commission,698000000.0,698000000.0,0.0,1
+next_report,,2020,_MARKET nl_total commission,638000000.0,25000000.0,-613000000.0,0
+next_report,,2021,_MARKET nl_total commission,70000000.0,70000000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_claims,2313000000.0,2313000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_claims,2486000000.0,2486000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_claims,2399000000.0,2399000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_claims,1839000000.0,1839000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_claims,1905000000.0,1905000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_claims,5010000000.0,5010000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_claims,1132000000.0,1132000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_claims,1003000000.0,1003000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_claims,939000000.0,939000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_claims,730000000.0,730000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_claims,1344000000.0,1344000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_claims,680000000.0,680000000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_earned_premium,10636000000.0,10636000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_earned_premium,11856000000.0,11856000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_earned_premium,13590000000.0,13590000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_earned_premium,15451000000.0,15451000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_earned_premium,16411000000.0,16411000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_earned_premium,16600000000.0,16600000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_earned_premium,11830000000.0,11830000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_earned_premium,11488000000.0,11488000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_earned_premium,7946000000.0,7946000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_earned_premium,17039000000.0,17039000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_earned_premium,19288000000.0,19288000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_earned_premium,16929000000.0,16929000000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_premium,10794000000.0,10794000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_premium,11838000000.0,11838000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_premium,14044000000.0,14044000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_premium,17179000000.0,17179000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_premium,16349000000.0,16349000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_premium,15570000000.0,15570000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_premium,11319000000.0,11319000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_premium,11894000000.0,11894000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_premium,7398000000.0,7398000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_premium,18267000000.0,18267000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_premium,19842000000.0,19842000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_premium,17803000000.0,17803000000.0,0.0,1
+next_report,,2010,_MARKET nl_total investment_income,-135000000.0,-135000000.0,0.0,1
+next_report,,2011,_MARKET nl_total investment_income,53000000.0,53000000.0,0.0,1
+next_report,,2012,_MARKET nl_total investment_income,40000000.0,40000000.0,0.0,1
+next_report,,2013,_MARKET nl_total investment_income,112000000.0,112000000.0,0.0,1
+next_report,,2014,_MARKET nl_total investment_income,65000000.0,65000000.0,0.0,1
+next_report,,2015,_MARKET nl_total investment_income,267000000.0,267000000.0,0.0,1
+next_report,,2016,_MARKET nl_total investment_income,197000000.0,197000000.0,0.0,1
+next_report,,2017,_MARKET nl_total investment_income,208000000.0,208000000.0,0.0,1
+next_report,,2018,_MARKET nl_total investment_income,208000000.0,208000000.0,0.0,1
+next_report,,2019,_MARKET nl_total investment_income,265000000.0,265000000.0,0.0,1
+next_report,,2020,_MARKET nl_total investment_income,337000000.0,337000000.0,0.0,1
+next_report,,2021,_MARKET nl_total investment_income,453000000.0,453000000.0,0.0,1
+next_report,,2011,_MARKET nl_total management_expenses,2521000000.0,2521000000.0,0.0,1
+next_report,,2012,_MARKET nl_total management_expenses,2986000000.0,2986000000.0,0.0,1
+next_report,,2013,_MARKET nl_total management_expenses,2958000000.0,2958000000.0,0.0,1
+next_report,,2014,_MARKET nl_total management_expenses,2900000000.0,2900000000.0,0.0,1
+next_report,,2015,_MARKET nl_total management_expenses,2952000000.0,2952000000.0,0.0,1
+next_report,,2016,_MARKET nl_total management_expenses,2844000000.0,2844000000.0,0.0,1
+next_report,,2017,_MARKET nl_total management_expenses,3354000000.0,3354000000.0,0.0,1
+next_report,,2018,_MARKET nl_total management_expenses,2738000000.0,2738000000.0,0.0,1
+next_report,,2019,_MARKET nl_total management_expenses,3906000000.0,3906000000.0,0.0,1
+next_report,,2020,_MARKET nl_total management_expenses,3745000000.0,3745000000.0,0.0,1
+next_report,,2021,_MARKET nl_total management_expenses,3665000000.0,3665000000.0,0.0,1
+next_report,,2010,_MARKET nl_total regulated_liabilities,4270000000.0,4270000000.0,0.0,1
+next_report,,2011,_MARKET nl_total regulated_liabilities,5724000000.0,5724000000.0,0.0,1
+next_report,,2012,_MARKET nl_total regulated_liabilities,5730000000.0,5730000000.0,0.0,1
+next_report,,2013,_MARKET nl_total regulated_liabilities,8695000000.0,8695000000.0,0.0,1
+next_report,,2014,_MARKET nl_total regulated_liabilities,8905000000.0,8905000000.0,0.0,1
+next_report,,2015,_MARKET nl_total regulated_liabilities,9343000000.0,9343000000.0,0.0,1
+next_report,,2016,_MARKET nl_total regulated_liabilities,8852000000.0,8852000000.0,0.0,1
+next_report,,2017,_MARKET nl_total regulated_liabilities,8937000000.0,8937000000.0,0.0,1
+next_report,,2018,_MARKET nl_total regulated_liabilities,9529000000.0,9529000000.0,0.0,1
+next_report,,2019,_MARKET nl_total regulated_liabilities,9351000000.0,9351000000.0,0.0,1
+next_report,,2020,_MARKET nl_total regulated_liabilities,10091000000.0,10091000000.0,0.0,1
+next_report,,2021,_MARKET nl_total regulated_liabilities,10695000000.0,10695000000.0,0.0,1

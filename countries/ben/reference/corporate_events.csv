@@ -1,0 +1,3 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2018,rename,sunu_nl_ben,sunu_nl_ben,sunu_nl_ben,Allianz Benin is printed as 'Sunu Assurances (ex. Allianz Benin)',FANAF yearbooks
+2016,rename,afg_life_ben,afg_life_ben,afg_life_ben,"ARGG becomes Atlantique Vie, then AFG Vie in 2024; both are printed with the former name",FANAF yearbooks

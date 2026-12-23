@@ -1,0 +1,12 @@
+country,company_id,year,quarter,line,measure,value,source
+zone,_market,2022,4,group_death,gross_premium,124463000000,CIMA 2022 p75-76
+zone,_market,2022,4,group_death,benefits,49604000000,CIMA 2022 p76
+zone,_market,2022,4,nl_total,gross_premium,1082993000000,CIMA 2022 p18
+zone,sen_life,2022,4,group_death,gross_premium,21827000000,CIMA 2022 p75
+sen,_market,2022,4,nl_total,gross_claims,62074000000,CIMA 2022 p21
+gnb,_market,2022,4,nl_total,gross_premium,2042000000,CIMA 2022 p18
+cmr,_market,2021,4,group_death,gross_premium,13979000000,CIMA 2022 p75
+sen,_market,2024,4,nl_property,gross_claims,10000000000,FANAF study 2020-2024
+mli,sonavie_life_mli,2017,4,group_death,claims,8540217000,FANAF yearbook 2017
+sen,sonam_life_sen,2021,4,total,gross_premium,17730227000,FANAF yearbook 2021 (two pages)
+cmr,gmc_nl_cmr,2020,4,nl_total,gross_premium,9140154000,FANAF yearbook 2021

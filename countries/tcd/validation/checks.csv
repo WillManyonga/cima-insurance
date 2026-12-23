@@ -1,0 +1,898 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2008Q4,_market: non-life lines,5866000000.0,5866000000.0,0.0,1
+splits,annual,2009Q4,_market: life lines,735000000.0,0.0,-735000000.0,0
+splits,annual,2009Q4,_market: non-life lines,7999000000.0,7999000000.0,0.0,1
+splits,annual,2010Q4,_market: life lines,781000000.0,782000000.0,1000000.0,1
+splits,annual,2010Q4,_market: non-life lines,7932000000.0,7933000000.0,1000000.0,1
+splits,annual,2011Q4,_market: life lines,653000000.0,653000000.0,0.0,1
+splits,annual,2011Q4,_market: non-life lines,7649000000.0,7648000000.0,-1000000.0,1
+splits,annual,2012Q4,_market: life lines,661000000.0,661000000.0,0.0,1
+splits,annual,2012Q4,_market: non-life lines,9539000000.0,9539000000.0,0.0,1
+splits,annual,2013Q4,_market: life lines,828000000.0,829000000.0,1000000.0,1
+splits,annual,2013Q4,_market: non-life lines,11643000000.0,11645000000.0,2000000.0,1
+splits,annual,2014Q4,_market: life lines,911000000.0,910000000.0,-1000000.0,1
+splits,annual,2014Q4,_market: non-life lines,12735000000.0,12735000000.0,0.0,1
+splits,annual,2015Q4,_market: life lines,1194000000.0,1194000000.0,0.0,1
+splits,annual,2015Q4,_market: non-life lines,13254000000.0,13253000000.0,-1000000.0,1
+splits,annual,2016Q4,_market: life lines,848000000.0,848000000.0,0.0,1
+splits,annual,2016Q4,_market: non-life lines,11589000000.0,11589000000.0,0.0,1
+splits,annual,2017Q4,_market: life lines,869000000.0,869000000.0,0.0,1
+splits,annual,2017Q4,_market: non-life lines,11283000000.0,11284000000.0,1000000.0,1
+splits,annual,2018Q4,_market: life lines,795000000.0,795000000.0,0.0,1
+splits,annual,2018Q4,_market: non-life lines,11413000000.0,11412000000.0,-1000000.0,1
+splits,annual,2019Q4,_market: life lines,1389000000.0,1389000000.0,0.0,1
+splits,annual,2019Q4,_market: non-life lines,12516000000.0,12516000000.0,0.0,1
+splits,annual,2020Q4,_market: life lines,2231000000.0,2231000000.0,0.0,1
+splits,annual,2020Q4,_market: non-life lines,12580000000.0,12579000000.0,-1000000.0,1
+splits,annual,2021Q4,_market: life lines,2585000000.0,2585000000.0,0.0,1
+splits,annual,2021Q4,_market: non-life lines,11659000000.0,11659000000.0,0.0,1
+splits,annual,2022Q4,_market: life lines,3944000000.0,3944000000.0,0.0,1
+splits,annual,2022Q4,_market: non-life lines,14760000000.0,14761000000.0,1000000.0,1
+splits,annual,2023Q4,_market: life lines,3717291000.0,3717292000.0,1000.0,1
+splits,annual,2023Q4,_market: non-life lines,16833745000.0,16870000000.0,36255000.0,1
+splits,annual,2024Q4,_market: life lines,3444759000.0,3564286000.0,119527000.0,0
+splits,annual,2024Q4,_market: non-life lines,18710988000.0,18700000000.0,-10988000.0,1
+splits,annual,2008Q4,saar_nl_tcd: non-life lines,1760574000.0,1760574000.0,0.0,1
+splits,annual,2009Q4,saar_nl_tcd: non-life lines,1963489000.0,1963489000.0,0.0,1
+splits,annual,2010Q4,saar_nl_tcd: non-life lines,2164202000.0,2164202000.0,0.0,1
+splits,annual,2011Q4,saar_nl_tcd: non-life lines,2437476000.0,2437477000.0,1000.0,1
+splits,annual,2012Q4,saar_nl_tcd: non-life lines,3396819000.0,3396819000.0,0.0,1
+splits,annual,2013Q4,saar_nl_tcd: non-life lines,5491935000.0,5491936000.0,1000.0,1
+splits,annual,2014Q4,saar_nl_tcd: non-life lines,6291358000.0,6291357000.0,-1000.0,1
+splits,annual,2015Q4,saar_nl_tcd: non-life lines,5995706000.0,5995707000.0,1000.0,1
+splits,annual,2016Q4,saar_nl_tcd: non-life lines,5983285000.0,5983286000.0,1000.0,1
+splits,annual,2017Q4,saar_nl_tcd: non-life lines,5915761000.0,5915762000.0,1000.0,1
+splits,annual,2020Q4,saar_nl_tcd: non-life lines,4758562000.0,4758562000.0,0.0,1
+splits,annual,2021Q4,saar_nl_tcd: non-life lines,3749675000.0,3749675000.0,0.0,1
+splits,annual,2022Q4,saar_nl_tcd: non-life lines,5359385000.0,5359385000.0,0.0,1
+splits,annual,2023Q4,saar_nl_tcd: non-life lines,6198625000.0,6198624000.0,-1000.0,1
+splits,annual,2013Q4,star_life_tcd: life lines,828392000.0,828392000.0,0.0,1
+splits,annual,2014Q4,star_life_tcd: life lines,876100000.0,876100000.0,0.0,1
+splits,annual,2015Q4,star_life_tcd: life lines,1193853000.0,1193853000.0,0.0,1
+splits,annual,2016Q4,star_life_tcd: life lines,848233000.0,848233000.0,0.0,1
+splits,annual,2017Q4,star_life_tcd: life lines,868965000.0,868965000.0,0.0,1
+splits,annual,2018Q4,star_life_tcd: life lines,795219000.0,795218000.0,-1000.0,1
+splits,annual,2020Q4,star_life_tcd: life lines,2255002000.0,2255002000.0,0.0,1
+splits,annual,2021Q4,star_life_tcd: life lines,2585129000.0,2585129000.0,0.0,1
+splits,annual,2022Q4,star_life_tcd: life lines,3944061000.0,3944062000.0,1000.0,1
+splits,annual,2023Q4,star_life_tcd: life lines,3717291000.0,3717292000.0,1000.0,1
+splits,annual,2024Q4,star_life_tcd: life lines,3564286000.0,3564286000.0,0.0,1
+splits,annual,2006Q4,star_nl_tcd: non-life lines,3952272000.0,3952272000.0,0.0,1
+splits,annual,2007Q4,star_nl_tcd: non-life lines,5270027000.0,5270027000.0,0.0,1
+splits,annual,2008Q4,star_nl_tcd: non-life lines,4105646000.0,4105646000.0,0.0,1
+splits,annual,2009Q4,star_nl_tcd: non-life lines,6035552000.0,6035553000.0,1000.0,1
+splits,annual,2010Q4,star_nl_tcd: non-life lines,5683178000.0,5683178000.0,0.0,1
+splits,annual,2011Q4,star_nl_tcd: non-life lines,5211603000.0,5211603000.0,0.0,1
+splits,annual,2012Q4,star_nl_tcd: non-life lines,6142182000.0,6142182000.0,0.0,1
+splits,annual,2013Q4,star_nl_tcd: non-life lines,6151536000.0,6151536000.0,0.0,1
+splits,annual,2014Q4,star_nl_tcd: non-life lines,6477830000.0,6477832000.0,2000.0,1
+splits,annual,2015Q4,star_nl_tcd: non-life lines,7300950000.0,7300949000.0,-1000.0,1
+splits,annual,2016Q4,star_nl_tcd: non-life lines,5605400000.0,5605401000.0,1000.0,1
+splits,annual,2017Q4,star_nl_tcd: non-life lines,5367550000.0,5367549000.0,-1000.0,1
+splits,annual,2018Q4,star_nl_tcd: non-life lines,5863994000.0,5863993000.0,-1000.0,1
+splits,annual,2020Q4,star_nl_tcd: non-life lines,7819175000.0,7819175000.0,0.0,1
+splits,annual,2021Q4,star_nl_tcd: non-life lines,7909073000.0,7909072000.0,-1000.0,1
+splits,annual,2022Q4,star_nl_tcd: non-life lines,9400890000.0,9400891000.0,1000.0,1
+splits,annual,2023Q4,star_nl_tcd: non-life lines,10635121000.0,10635122000.0,1000.0,1
+splits,annual,2024Q4,star_nl_tcd: non-life lines,11120056000.0,11120057000.0,1000.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2009Q4 annual,nl_motor gross_premium,2982000000.0,2982000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total admitted_assets,5238000000.0,5238000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total regulated_liabilities,6787000000.0,6787000000.0,0.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2010Q4 annual,nl_motor gross_premium,3070000000.0,3070000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total admitted_assets,6217000000.0,6217000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total regulated_liabilities,7567000000.0,7567000000.0,0.0,1
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_54_evolution_des_primes_emises,2012Q4 annual,group_death gross_premium,595000000.0,595000000.0,0.0,1
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_52_evolution_des_primes_emises,2012Q4 annual,group_life gross_premium,595000000.0,595000000.0,0.0,1
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_54_evolution_des_primes_emises,2013Q4 annual,group_death gross_premium,762000000.0,762000000.0,0.0,1
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_52_evolution_des_primes_emises,2013Q4 annual,group_life gross_premium,762000000.0,762000000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_accident_health gross_claims,256096000.0,256096000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_accident_health gross_claims,276017000.0,294312000.0,18295000.0,0
+next_report,,2011,SAAR NL TCD nl_accident_health gross_claims,417643000.0,417643000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_accident_health gross_claims,661175000.0,661175000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_accident_health gross_claims,928601000.0,925364000.0,-3237000.0,1
+next_report,,2014,SAAR NL TCD nl_accident_health gross_claims,1289349000.0,1289349000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_accident_health gross_earned_premium,419652000.0,419652000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_accident_health gross_earned_premium,427000000.0,432181000.0,5181000.0,1
+next_report,,2011,SAAR NL TCD nl_accident_health gross_earned_premium,443540000.0,443540000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_accident_health gross_earned_premium,808833000.0,808833000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_accident_health gross_earned_premium,1300621000.0,1300621000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_accident_health gross_earned_premium,1895841000.0,1895841000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_accident_health gross_premium,388077000.0,388077000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_accident_health gross_premium,450336000.0,450336000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_accident_health gross_premium,535600000.0,535600000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_accident_health gross_premium,826477000.0,826477000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_accident_health gross_premium,1472640000.0,1472640000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_accident_health gross_premium,2056831000.0,2056831000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_liability gross_claims,6465000.0,6465000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_liability gross_claims,511000.0,9450000.0,8939000.0,0
+next_report,,2011,SAAR NL TCD nl_liability gross_claims,4998000.0,4998000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_liability gross_claims,25924000.0,25924000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_liability gross_claims,-18642000.0,-18642000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_liability gross_claims,5361000.0,5361000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_liability gross_earned_premium,42304000.0,42304000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_liability gross_earned_premium,204843000.0,207522000.0,2679000.0,1
+next_report,,2011,SAAR NL TCD nl_liability gross_earned_premium,185476000.0,185476000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_liability gross_earned_premium,377432000.0,377432000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_liability gross_earned_premium,640906000.0,640906000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_liability gross_earned_premium,574044000.0,574044000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_liability gross_premium,44287000.0,44287000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_liability gross_premium,232925000.0,232925000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_liability gross_premium,210538000.0,210538000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_liability gross_premium,320710000.0,320710000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_liability gross_premium,728942000.0,728942000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_liability gross_premium,533052000.0,533052000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_marine_aviation gross_claims,65505000.0,65505000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_marine_aviation gross_claims,20494000.0,9810000.0,-10684000.0,0
+next_report,,2011,SAAR NL TCD nl_marine_aviation gross_claims,-20978000.0,-20978000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_marine_aviation gross_claims,1002000.0,1002000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_marine_aviation gross_claims,47415000.0,47415000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_marine_aviation gross_claims,16347000.0,16347000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_marine_aviation gross_earned_premium,132780000.0,132780000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_marine_aviation gross_earned_premium,162711000.0,164583000.0,1872000.0,1
+next_report,,2011,SAAR NL TCD nl_marine_aviation gross_earned_premium,124996000.0,124996000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_marine_aviation gross_earned_premium,51153000.0,51153000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_marine_aviation gross_earned_premium,93770000.0,93770000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_marine_aviation gross_earned_premium,227117000.0,227117000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_marine_aviation gross_premium,140533000.0,140533000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_marine_aviation gross_premium,162711000.0,162711000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_marine_aviation gross_premium,124996000.0,124996000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_marine_aviation gross_premium,51153000.0,51153000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_marine_aviation gross_premium,93770000.0,93770000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_marine_aviation gross_premium,227117000.0,227117000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_motor gross_claims,678960000.0,678960000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_motor gross_claims,444733000.0,416087000.0,-28646000.0,0
+next_report,,2011,SAAR NL TCD nl_motor gross_claims,502671000.0,502671000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_motor gross_claims,591737000.0,591737000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_motor gross_claims,1171760000.0,1171760000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_motor gross_claims,1110113000.0,1110113000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_motor gross_earned_premium,1037229000.0,1037229000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_motor gross_earned_premium,1022610000.0,1120461000.0,97851000.0,0
+next_report,,2011,SAAR NL TCD nl_motor gross_earned_premium,1356050000.0,1356050000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_motor gross_earned_premium,1164951000.0,1164951000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_motor gross_earned_premium,1577192000.0,1577192000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_motor gross_earned_premium,2132982000.0,2132982000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_motor gross_premium,1048309000.0,1048309000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_motor gross_premium,1028372000.0,1113415000.0,85043000.0,0
+next_report,,2011,SAAR NL TCD nl_motor gross_premium,1198992000.0,1198992000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_motor gross_premium,1364992000.0,1364992000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_motor gross_premium,1638524000.0,1638524000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_motor gross_premium,2051878000.0,2051878000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_property gross_claims,1120000.0,60723000.0,59603000.0,0
+next_report,,2011,SAAR NL TCD nl_property gross_claims,-34003000.0,-34003000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_property gross_claims,38713000.0,38713000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_property gross_claims,62957000.0,62957000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_property gross_claims,95519000.0,95519000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_property gross_earned_premium,296402000.0,296402000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_property gross_earned_premium,300496000.0,303831000.0,3335000.0,1
+next_report,,2011,SAAR NL TCD nl_property gross_earned_premium,298090000.0,298090000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_property gross_earned_premium,763287000.0,763287000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_property gross_earned_premium,1300538000.0,1300538000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_property gross_earned_premium,1422392000.0,1422392000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_property gross_premium,342283000.0,342283000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_property gross_premium,289858000.0,289858000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_property gross_premium,367351000.0,367351000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_property gross_premium,833487000.0,833487000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_property gross_premium,1558060000.0,1558060000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_property gross_premium,1422479000.0,1422479000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total admitted_assets,1203782000.0,1203782000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total admitted_assets,2365861000.0,2365862000.0,1000.0,1
+next_report,,2011,SAAR NL TCD nl_total admitted_assets,2624211000.0,2419723000.0,-204488000.0,0
+next_report,,2012,SAAR NL TCD nl_total admitted_assets,3264889000.0,3264889000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total admitted_assets,4701418000.0,4256839000.0,-444579000.0,0
+next_report,,2014,SAAR NL TCD nl_total admitted_assets,4916705000.0,4916705000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total commission,88445000.0,88445000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total commission,152826000.0,224016000.0,71190000.0,0
+next_report,,2011,SAAR NL TCD nl_total commission,271894000.0,271894000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total commission,498471000.0,498471000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total commission,783334000.0,783334000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total commission,767150000.0,767150000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total gross_claims,1007026000.0,1007026000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total gross_claims,742875000.0,790383000.0,47508000.0,0
+next_report,,2011,SAAR NL TCD nl_total gross_claims,870331000.0,870331000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total gross_claims,1318551000.0,1318551000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total gross_claims,2192091000.0,2188855000.0,-3236000.0,1
+next_report,,2014,SAAR NL TCD nl_total gross_claims,2516689000.0,2516689000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total gross_earned_premium,1928367000.0,1928367000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total gross_earned_premium,2117660000.0,2228579000.0,110919000.0,0
+next_report,,2011,SAAR NL TCD nl_total gross_earned_premium,2408152000.0,2408152000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total gross_earned_premium,3165656000.0,3165656000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total gross_earned_premium,4913027000.0,4913027000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total gross_earned_premium,6252376000.0,6252376000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total gross_premium,1963489000.0,1963489000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total gross_premium,2164202000.0,2249245000.0,85043000.0,0
+next_report,,2011,SAAR NL TCD nl_total gross_premium,2437476000.0,2437476000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total gross_premium,3396819000.0,3396819000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total gross_premium,5491935000.0,5491935000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total gross_premium,6291358000.0,6291358000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total investment_income,62359000.0,62359000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total investment_income,46539000.0,46539000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total investment_income,67883000.0,67883000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total investment_income,57880000.0,57880000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total investment_income,46268000.0,46268000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total investment_income,180045000.0,180045000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total management_expenses,538424000.0,538424000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total management_expenses,546901000.0,546901000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total management_expenses,716094000.0,716094000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total management_expenses,673020000.0,673020000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total management_expenses,911095000.0,911095000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total management_expenses,1177339000.0,1177339000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total regulated_liabilities,1222901000.0,1222901000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total regulated_liabilities,1812104000.0,1812104000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total regulated_liabilities,2161683000.0,2161683000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total regulated_liabilities,2195502000.0,2195502000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total regulated_liabilities,2736826000.0,2736826000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total regulated_liabilities,3171029000.0,3171029000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total solvency_available,1263990000.0,1263990000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total solvency_available,1522637000.0,1522637000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total solvency_available,1434028000.0,1434028000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total solvency_available,1707727000.0,1707727000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total solvency_available,2125397000.0,2125397000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total solvency_available,2092741000.0,2092741000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total solvency_required,251744000.0,251744000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total solvency_required,451601000.0,451601000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total solvency_required,461231000.0,461231000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total solvency_required,636216000.0,636216000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total solvency_required,1053690000.0,1053690000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total solvency_required,1211847000.0,1211847000.0,0.0,1
+next_report,,2009,SAAR NL TCD nl_total underwriting_result,124554000.0,124554000.0,0.0,1
+next_report,,2010,SAAR NL TCD nl_total underwriting_result,236960000.0,236960000.0,0.0,1
+next_report,,2011,SAAR NL TCD nl_total underwriting_result,356529000.0,356529000.0,0.0,1
+next_report,,2012,SAAR NL TCD nl_total underwriting_result,450860000.0,450860000.0,0.0,1
+next_report,,2013,SAAR NL TCD nl_total underwriting_result,215861000.0,215861000.0,0.0,1
+next_report,,2014,SAAR NL TCD nl_total underwriting_result,1058807000.0,1058807000.0,0.0,1
+next_report,,2013,STAR LIFE TCD group_death claims,7882000.0,7882000.0,0.0,1
+next_report,,2017,STAR LIFE TCD group_death claims,149348000.0,149348000.0,0.0,1
+next_report,,2023,STAR LIFE TCD group_death claims,54746000.0,54746000.0,0.0,1
+next_report,,2017,STAR LIFE TCD group_death gross_premium,631718000.0,631718000.0,0.0,1
+next_report,,2023,STAR LIFE TCD group_death gross_premium,191652000.0,191652000.0,0.0,1
+next_report,,2013,STAR LIFE TCD group_life claims,7882000.0,7882000.0,0.0,1
+next_report,,2014,STAR LIFE TCD group_life claims,91572000.0,91572000.0,0.0,1
+next_report,,2017,STAR LIFE TCD group_life claims,149348000.0,149348000.0,0.0,1
+next_report,,2023,STAR LIFE TCD group_life claims,54746000.0,54746000.0,0.0,1
+next_report,,2013,STAR LIFE TCD group_life gross_premium,761551000.0,761551000.0,0.0,1
+next_report,,2014,STAR LIFE TCD group_life gross_premium,708275000.0,708275000.0,0.0,1
+next_report,,2017,STAR LIFE TCD group_life gross_premium,631718000.0,631718000.0,0.0,1
+next_report,,2023,STAR LIFE TCD group_life gross_premium,191652000.0,191652000.0,0.0,1
+next_report,,2013,STAR LIFE TCD individual_life claims,78599000.0,78599000.0,0.0,1
+next_report,,2014,STAR LIFE TCD individual_life claims,67560000.0,67560000.0,0.0,1
+next_report,,2023,STAR LIFE TCD individual_life claims,439575000.0,439575000.0,0.0,1
+next_report,,2013,STAR LIFE TCD individual_life gross_premium,66841000.0,66741000.0,-100000.0,1
+next_report,,2014,STAR LIFE TCD individual_life gross_premium,167825000.0,167825000.0,0.0,1
+next_report,,2023,STAR LIFE TCD individual_life gross_premium,2655027000.0,2655027000.0,0.0,1
+next_report,,2017,STAR LIFE TCD investments claims,88250000.0,88250000.0,0.0,1
+next_report,,2017,STAR LIFE TCD investments gross_premium,237247000.0,237247000.0,0.0,1
+next_report,,2023,STAR LIFE TCD pensions claims,158478000.0,158478000.0,0.0,1
+next_report,,2023,STAR LIFE TCD pensions gross_premium,870613000.0,870613000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total admitted_assets,1336609000.0,1336609000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total admitted_assets,1520145000.0,1520145000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total admitted_assets,2210373000.0,2210373000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total admitted_assets,9291038000.0,9291038000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total ceded_premium,61346000.0,61346000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total ceded_premium,41570000.0,41570000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total claims,86481000.0,86481000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total claims,159132000.0,159132000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total claims,237598000.0,237598000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total claims,652798000.0,652798000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total commission,75593000.0,75593000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total commission,52045000.0,52045000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total commission,90905000.0,90905000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total commission,223383000.0,223383000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total gross_premium,828392000.0,828292000.0,-100000.0,1
+next_report,,2014,STAR LIFE TCD total gross_premium,876100000.0,876100000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total gross_premium,868965000.0,868965000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total gross_premium,3717291000.0,3717291000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total investment_income,0.0,0.0,0.0,1
+next_report,,2014,STAR LIFE TCD total investment_income,76069000.0,76069000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total investment_income,111299000.0,111299000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total investment_income,269425000.0,269425000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total management_expenses,418541000.0,418541000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total management_expenses,470435000.0,470435000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total management_expenses,533770000.0,533770000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total management_expenses,775100000.0,775100000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total net_premium,807619000.0,807619000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total net_premium,3675721000.0,3675721000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total regulated_liabilities,648521000.0,648521000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total regulated_liabilities,825927000.0,825927000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total regulated_liabilities,1414729000.0,1414729000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total regulated_liabilities,8041477000.0,8041477000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total solvency_available,856272000.0,740532000.0,-115740000.0,0
+next_report,,2014,STAR LIFE TCD total solvency_available,705478000.0,737473000.0,31995000.0,0
+next_report,,2017,STAR LIFE TCD total solvency_available,1000000000.0,1292214000.0,292214000.0,0
+next_report,,2023,STAR LIFE TCD total solvency_available,3057996000.0,2897460000.0,-160536000.0,0
+next_report,,2013,STAR LIFE TCD total solvency_required,165878000.0,27157000.0,-138721000.0,0
+next_report,,2014,STAR LIFE TCD total solvency_required,39774000.0,35102000.0,-4672000.0,0
+next_report,,2017,STAR LIFE TCD total solvency_required,37651000.0,59962000.0,22311000.0,0
+next_report,,2023,STAR LIFE TCD total solvency_required,379157000.0,379157000.0,0.0,1
+next_report,,2013,STAR LIFE TCD total underwriting_result,-143728000.0,-143728000.0,0.0,1
+next_report,,2014,STAR LIFE TCD total underwriting_result,-78238000.0,-78238000.0,0.0,1
+next_report,,2017,STAR LIFE TCD total underwriting_result,47827000.0,47827000.0,0.0,1
+next_report,,2023,STAR LIFE TCD total underwriting_result,942430000.0,942430000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_accident_health gross_claims,356856000.0,356856000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_accident_health gross_claims,806217000.0,806217000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_accident_health gross_claims,597711000.0,624800000.0,27089000.0,0
+next_report,,2012,STAR NL TCD nl_accident_health gross_claims,591127000.0,591127000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_accident_health gross_claims,1669291000.0,1669291000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_accident_health gross_claims,247750000.0,247750000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_accident_health gross_claims,531011000.0,531011000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_accident_health gross_claims,1530852000.0,1530852000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_accident_health gross_earned_premium,700516000.0,700516000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_accident_health gross_earned_premium,684355000.0,684355000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_accident_health gross_earned_premium,891076000.0,891076000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_accident_health gross_earned_premium,967282000.0,967282000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_accident_health gross_earned_premium,1256194000.0,1256194000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_accident_health gross_earned_premium,553615000.0,553615000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_accident_health gross_earned_premium,626490000.0,626490000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_accident_health gross_earned_premium,1789735000.0,1789735000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_accident_health gross_premium,541083000.0,541083000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_accident_health gross_premium,692406000.0,692406000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_accident_health gross_premium,1120795000.0,1120795000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_accident_health gross_premium,792546000.0,792546000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_accident_health gross_premium,1204783000.0,1204783000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_accident_health gross_premium,645473000.0,645473000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_accident_health gross_premium,812058000.0,812058000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_accident_health gross_premium,1643768000.0,1643768000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_liability gross_claims,-2158000.0,-2158000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_liability gross_claims,-289840000.0,-289840000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_liability gross_claims,13346000.0,13346000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_liability gross_claims,19569000.0,19569000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_liability gross_claims,72486000.0,72486000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_liability gross_claims,90858000.0,90858000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_liability gross_claims,19896000.0,19896000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_liability gross_claims,17201000.0,17201000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_liability gross_earned_premium,205110000.0,205110000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_liability gross_earned_premium,211120000.0,211120000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_liability gross_earned_premium,204561000.0,204561000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_liability gross_earned_premium,121960000.0,121960000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_liability gross_earned_premium,221249000.0,221249000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_liability gross_earned_premium,364595000.0,364595000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_liability gross_earned_premium,211123000.0,211123000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_liability gross_earned_premium,379074000.0,379074000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_liability gross_premium,175588000.0,175588000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_liability gross_premium,274375000.0,274375000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_liability gross_premium,158571000.0,158571000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_liability gross_premium,129111000.0,129111000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_liability gross_premium,214481000.0,214481000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_liability gross_premium,555784000.0,555784000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_liability gross_premium,223187000.0,223187000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_liability gross_premium,344368000.0,344368000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_marine_aviation gross_claims,69345000.0,69345000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_marine_aviation gross_claims,31883000.0,31883000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_marine_aviation gross_claims,35808000.0,35808000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_marine_aviation gross_claims,-53697000.0,-53697000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_marine_aviation gross_claims,623521000.0,623521000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_marine_aviation gross_claims,64332000.0,64332000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_marine_aviation gross_claims,-9953000.0,-9953000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_marine_aviation gross_claims,7856000.0,7856000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_marine_aviation gross_earned_premium,434070000.0,434070000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_marine_aviation gross_earned_premium,387605000.0,387605000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_marine_aviation gross_earned_premium,553886000.0,553886000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_marine_aviation gross_earned_premium,656903000.0,656903000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_marine_aviation gross_earned_premium,629419000.0,629419000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_marine_aviation gross_earned_premium,1074752000.0,1074752000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_marine_aviation gross_earned_premium,427323000.0,427323000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_marine_aviation gross_earned_premium,760777000.0,760777000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_marine_aviation gross_premium,337501000.0,337501000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_marine_aviation gross_premium,392597000.0,392597000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_marine_aviation gross_premium,568107000.0,568107000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_marine_aviation gross_premium,893662000.0,893662000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_marine_aviation gross_premium,224649000.0,224649000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_marine_aviation gross_premium,564191000.0,564191000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_marine_aviation gross_premium,347778000.0,347778000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_marine_aviation gross_premium,728782000.0,728782000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_motor gross_claims,944743000.0,944743000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_motor gross_claims,1655874000.0,1655874000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_motor gross_claims,1042475000.0,1042475000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_motor gross_claims,431583000.0,431583000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_motor gross_claims,800947000.0,800947000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_motor gross_claims,1829808000.0,1829808000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_motor gross_claims,1086543000.0,1086543000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_motor gross_claims,975166000.0,975166000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_motor gross_earned_premium,2087100000.0,2087100000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_motor gross_earned_premium,1778510000.0,1778510000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_motor gross_earned_premium,1611538000.0,1611538000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_motor gross_earned_premium,2081362000.0,2081362000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_motor gross_earned_premium,2110640000.0,2110640000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_motor gross_earned_premium,1827649000.0,1827649000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_motor gross_earned_premium,1322507000.0,1322507000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_motor gross_earned_premium,1834179000.0,1834179000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_motor gross_premium,1933812000.0,1933812000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_motor gross_premium,1956130000.0,1956130000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_motor gross_premium,1668370000.0,1668370000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_motor gross_premium,2003414000.0,2003414000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_motor gross_premium,1944070000.0,1944070000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_motor gross_premium,1872188000.0,1872188000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_motor gross_premium,1408321000.0,1408321000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_motor gross_premium,1935610000.0,1935610000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_other gross_claims,304674000.0,304674000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_other gross_claims,177953000.0,177953000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_other gross_claims,183883000.0,183883000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_other gross_claims,18595000.0,18595000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_other gross_claims,-163693000.0,-163693000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_other gross_claims,-234852000.0,-234852000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_other gross_claims,24033000.0,24033000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_other gross_claims,29583000.0,29583000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_other gross_earned_premium,1611669000.0,1611669000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_other gross_earned_premium,1952758000.0,1952758000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_other gross_earned_premium,811931000.0,811931000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_other gross_earned_premium,668919000.0,668919000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_other gross_earned_premium,1001400000.0,1001400000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_other gross_earned_premium,608370000.0,608370000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_other gross_earned_premium,355496000.0,355496000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_other gross_earned_premium,690814000.0,690814000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_other gross_premium,2355357000.0,2355357000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_other gross_premium,1263961000.0,1263961000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_other gross_premium,832774000.0,875159000.0,42385000.0,0
+next_report,,2012,STAR NL TCD nl_other gross_premium,729205000.0,729205000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_other gross_premium,877106000.0,877106000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_other gross_premium,430845000.0,430845000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_other gross_premium,518515000.0,518515000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_other gross_premium,1084593000.0,1084593000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_property gross_claims,130719000.0,130719000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_property gross_claims,316505000.0,316505000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_property gross_claims,83026000.0,83026000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_property gross_claims,303667000.0,303667000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_property gross_claims,885212000.0,885212000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_property gross_claims,-212310000.0,-212310000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_property gross_claims,-146347000.0,-146347000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_property gross_claims,570717000.0,570717000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_property gross_earned_premium,928063000.0,928063000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_property gross_earned_premium,831894000.0,831894000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_property gross_earned_premium,965455000.0,965455000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_property gross_earned_premium,1085721000.0,1085721000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_property gross_earned_premium,1803514000.0,1803514000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_property gross_earned_premium,1942098000.0,1942098000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_property gross_earned_premium,1910133000.0,1910133000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_property gross_earned_premium,5071341000.0,5071341000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_property gross_premium,692212000.0,692212000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_property gross_premium,1103709000.0,1103709000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_property gross_premium,862986000.0,862986000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_property gross_premium,1594244000.0,1594244000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_property gross_premium,1686447000.0,1686447000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_property gross_premium,2409351000.0,2409351000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_property gross_premium,2057690000.0,2057690000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_property gross_premium,4898001000.0,4898001000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total admitted_assets,4033731000.0,4033731000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total admitted_assets,3851420000.0,3851420000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total admitted_assets,5474805000.0,5474805000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total admitted_assets,6748025000.0,6748025000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total admitted_assets,7345359000.0,7345359000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total admitted_assets,7462459000.0,7462459000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total admitted_assets,8017026000.0,8017026000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total admitted_assets,10985386000.0,10985386000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total ceded_premium,2016792000.0,2016792000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total ceded_premium,5181498000.0,5181498000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total claims,970634000.0,970634000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total claims,2179244000.0,2179244000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total commission,546753000.0,546753000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total commission,559466000.0,559466000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total commission,725845000.0,725845000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total commission,579904000.0,579904000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total commission,556107000.0,556107000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total commission,564554000.0,564554000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total commission,499077000.0,499077000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total commission,844145000.0,844145000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total gross_claims,1804179000.0,1804179000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total gross_claims,2698591000.0,2698591000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total gross_claims,1956248000.0,1983337000.0,27089000.0,1
+next_report,,2012,STAR NL TCD nl_total gross_claims,1310844000.0,1310844000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total gross_claims,3887765000.0,3887764000.0,-1000.0,1
+next_report,,2014,STAR NL TCD nl_total gross_claims,1785586000.0,1785586000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total gross_claims,1505183000.0,1505183000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total gross_claims,3131375000.0,3131375000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total gross_earned_premium,5966527000.0,5966527000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total gross_earned_premium,5846241000.0,5846241000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total gross_earned_premium,5038447000.0,5038447000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total gross_earned_premium,5582147000.0,5582147000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total gross_earned_premium,7022415000.0,7022415000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total gross_earned_premium,6371080000.0,6371080000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total gross_earned_premium,4853073000.0,4853073000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total gross_earned_premium,10525919000.0,10525919000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total gross_premium,6035552000.0,6035552000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total gross_premium,5683178000.0,5683178000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total gross_premium,5211603000.0,5253988000.0,42385000.0,1
+next_report,,2012,STAR NL TCD nl_total gross_premium,6142182000.0,6142182000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total gross_premium,6151536000.0,6151536000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total gross_premium,6477830000.0,6477830000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total gross_premium,5367550000.0,5367550000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total gross_premium,10635121000.0,10635121000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total investment_income,93307000.0,93307000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total investment_income,63323000.0,63323000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total investment_income,262192000.0,262192000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total investment_income,263784000.0,263784000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total investment_income,142078000.0,142078000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total investment_income,274670000.0,274670000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total investment_income,298491000.0,298491000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total investment_income,252046000.0,252046000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total management_expenses,1893136000.0,1893136000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total management_expenses,1497162000.0,1497162000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total management_expenses,1725153000.0,1725153000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total management_expenses,2028769000.0,2028769000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total management_expenses,2094511000.0,2094511000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total management_expenses,1773991000.0,1773991000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total management_expenses,1915438000.0,1915438000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total management_expenses,2258243000.0,2258243000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total net_earned_premium,3307374000.0,3307374000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total net_earned_premium,5367573000.0,5367573000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total net_premium,3350758000.0,3350758000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total net_premium,5453623000.0,5453623000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total regulated_liabilities,5564172000.0,5564172000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total regulated_liabilities,5754798000.0,5754798000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total regulated_liabilities,5303082000.0,5303082000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total regulated_liabilities,6485136000.0,6485136000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total regulated_liabilities,7014976000.0,7014976000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total regulated_liabilities,7636286000.0,7636286000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total regulated_liabilities,7802311000.0,7802311000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total regulated_liabilities,6712037000.0,6712037000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total solvency_available,1784883000.0,1784883000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total solvency_available,2437156000.0,2437156000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total solvency_available,2269125000.0,2269125000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total solvency_available,3411220000.0,3411220000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total solvency_available,379730000.0,379730000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total solvency_available,3587418000.0,3014418000.0,-573000000.0,0
+next_report,,2023,STAR NL TCD nl_total solvency_available,5857422000.0,5857422000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total solvency_required,1653442000.0,1653442000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total solvency_required,907569000.0,887006000.0,-20563000.0,0
+next_report,,2011,STAR NL TCD nl_total solvency_required,742329000.0,742329000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total solvency_required,1036716000.0,1036716000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total solvency_required,1375834000.0,1375834000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total solvency_required,891967000.0,891967000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total solvency_required,1793647000.0,1793647000.0,0.0,1
+next_report,,2009,STAR NL TCD nl_total underwriting_result,-259407000.0,-259407000.0,0.0,1
+next_report,,2010,STAR NL TCD nl_total underwriting_result,338466000.0,338466000.0,0.0,1
+next_report,,2011,STAR NL TCD nl_total underwriting_result,113057000.0,113057000.0,0.0,1
+next_report,,2012,STAR NL TCD nl_total underwriting_result,345638000.0,345638000.0,0.0,1
+next_report,,2013,STAR NL TCD nl_total underwriting_result,-176351000.0,-176351000.0,0.0,1
+next_report,,2014,STAR NL TCD nl_total underwriting_result,141203000.0,141203000.0,0.0,1
+next_report,,2017,STAR NL TCD nl_total underwriting_result,220715000.0,220715000.0,0.0,1
+next_report,,2023,STAR NL TCD nl_total underwriting_result,337988000.0,337988000.0,0.0,1
+next_report,,2011,_MARKET group_death gross_premium,653000000.0,653000000.0,0.0,1
+next_report,,2012,_MARKET group_death gross_premium,595000000.0,595000000.0,0.0,1
+next_report,,2013,_MARKET group_death gross_premium,762000000.0,762000000.0,0.0,1
+next_report,,2014,_MARKET group_death gross_premium,0.0,0.0,0.0,1
+next_report,,2015,_MARKET group_death gross_premium,1036000000.0,1036000000.0,0.0,1
+next_report,,2016,_MARKET group_death gross_premium,658000000.0,658000000.0,0.0,1
+next_report,,2017,_MARKET group_death gross_premium,632000000.0,632000000.0,0.0,1
+next_report,,2018,_MARKET group_death gross_premium,490000000.0,490000000.0,0.0,1
+next_report,,2019,_MARKET group_death gross_premium,810000000.0,810000000.0,0.0,1
+next_report,,2020,_MARKET group_death gross_premium,1449000000.0,1449000000.0,0.0,1
+next_report,,2021,_MARKET group_death gross_premium,175000000.0,175000000.0,0.0,1
+next_report,,2011,_MARKET group_life gross_premium,653000000.0,653000000.0,0.0,1
+next_report,,2012,_MARKET group_life gross_premium,595000000.0,595000000.0,0.0,1
+next_report,,2013,_MARKET group_life gross_premium,762000000.0,762000000.0,0.0,1
+next_report,,2014,_MARKET group_life gross_premium,736000000.0,736000000.0,0.0,1
+next_report,,2015,_MARKET group_life gross_premium,1036000000.0,1036000000.0,0.0,1
+next_report,,2016,_MARKET group_life gross_premium,658000000.0,658000000.0,0.0,1
+next_report,,2017,_MARKET group_life gross_premium,632000000.0,632000000.0,0.0,1
+next_report,,2018,_MARKET group_life gross_premium,589000000.0,589000000.0,0.0,1
+next_report,,2019,_MARKET group_life gross_premium,810000000.0,810000000.0,0.0,1
+next_report,,2020,_MARKET group_life gross_premium,1449000000.0,1449000000.0,0.0,1
+next_report,,2021,_MARKET group_life gross_premium,175000000.0,175000000.0,0.0,1
+next_report,,2011,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET individual_life gross_premium,66000000.0,66000000.0,0.0,1
+next_report,,2013,_MARKET individual_life gross_premium,67000000.0,67000000.0,0.0,1
+next_report,,2014,_MARKET individual_life gross_premium,174000000.0,174000000.0,0.0,1
+next_report,,2015,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2016,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2017,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2018,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2019,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2020,_MARKET individual_life gross_premium,0.0,0.0,0.0,1
+next_report,,2021,_MARKET individual_life gross_premium,1990000000.0,1990000000.0,0.0,1
+next_report,,2011,_MARKET investments gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET investments gross_premium,0.0,0.0,0.0,1
+next_report,,2013,_MARKET investments gross_premium,0.0,0.0,0.0,1
+next_report,,2014,_MARKET investments gross_premium,0.0,0.0,0.0,1
+next_report,,2015,_MARKET investments gross_premium,158000000.0,158000000.0,0.0,1
+next_report,,2016,_MARKET investments gross_premium,190000000.0,190000000.0,0.0,1
+next_report,,2017,_MARKET investments gross_premium,237000000.0,237000000.0,0.0,1
+next_report,,2018,_MARKET investments gross_premium,5000000.0,5000000.0,0.0,1
+next_report,,2019,_MARKET investments gross_premium,579000000.0,579000000.0,0.0,1
+next_report,,2020,_MARKET investments gross_premium,782000000.0,782000000.0,0.0,1
+next_report,,2021,_MARKET investments gross_premium,0.0,0.0,0.0,1
+next_report,,2010,_MARKET nl_accident_health gross_premium,1143000000.0,1143000000.0,0.0,1
+next_report,,2011,_MARKET nl_accident_health gross_premium,1656000000.0,1656000000.0,0.0,1
+next_report,,2012,_MARKET nl_accident_health gross_premium,1619000000.0,1619000000.0,0.0,1
+next_report,,2013,_MARKET nl_accident_health gross_premium,2684000000.0,2684000000.0,0.0,1
+next_report,,2014,_MARKET nl_accident_health gross_premium,2702000000.0,2702000000.0,0.0,1
+next_report,,2015,_MARKET nl_accident_health gross_premium,2505000000.0,2505000000.0,0.0,1
+next_report,,2016,_MARKET nl_accident_health gross_premium,2143000000.0,2143000000.0,0.0,1
+next_report,,2017,_MARKET nl_accident_health gross_premium,2885000000.0,2885000000.0,0.0,1
+next_report,,2018,_MARKET nl_accident_health gross_premium,3295000000.0,3295000000.0,0.0,1
+next_report,,2019,_MARKET nl_accident_health gross_premium,3826000000.0,3826000000.0,0.0,1
+next_report,,2020,_MARKET nl_accident_health gross_premium,3638000000.0,3638000000.0,0.0,1
+next_report,,2021,_MARKET nl_accident_health gross_premium,3586000000.0,3586000000.0,0.0,1
+next_report,,2010,_MARKET nl_liability gross_premium,507000000.0,507000000.0,0.0,1
+next_report,,2011,_MARKET nl_liability gross_premium,369000000.0,369000000.0,0.0,1
+next_report,,2012,_MARKET nl_liability gross_premium,450000000.0,450000000.0,0.0,1
+next_report,,2013,_MARKET nl_liability gross_premium,945000000.0,945000000.0,0.0,1
+next_report,,2014,_MARKET nl_liability gross_premium,1089000000.0,1089000000.0,0.0,1
+next_report,,2015,_MARKET nl_liability gross_premium,1078000000.0,1078000000.0,0.0,1
+next_report,,2016,_MARKET nl_liability gross_premium,1282000000.0,1282000000.0,0.0,1
+next_report,,2017,_MARKET nl_liability gross_premium,452000000.0,452000000.0,0.0,1
+next_report,,2018,_MARKET nl_liability gross_premium,566000000.0,566000000.0,0.0,1
+next_report,,2019,_MARKET nl_liability gross_premium,789000000.0,789000000.0,0.0,1
+next_report,,2020,_MARKET nl_liability gross_premium,650000000.0,650000000.0,0.0,1
+next_report,,2021,_MARKET nl_liability gross_premium,487000000.0,487000000.0,0.0,1
+next_report,,2010,_MARKET nl_marine_aviation gross_premium,555000000.0,555000000.0,0.0,1
+next_report,,2011,_MARKET nl_marine_aviation gross_premium,693000000.0,693000000.0,0.0,1
+next_report,,2012,_MARKET nl_marine_aviation gross_premium,945000000.0,945000000.0,0.0,1
+next_report,,2013,_MARKET nl_marine_aviation gross_premium,288000000.0,288000000.0,0.0,1
+next_report,,2014,_MARKET nl_marine_aviation gross_premium,757000000.0,757000000.0,0.0,1
+next_report,,2015,_MARKET nl_marine_aviation gross_premium,989000000.0,989000000.0,0.0,1
+next_report,,2016,_MARKET nl_marine_aviation gross_premium,713000000.0,713000000.0,0.0,1
+next_report,,2017,_MARKET nl_marine_aviation gross_premium,418000000.0,418000000.0,0.0,1
+next_report,,2018,_MARKET nl_marine_aviation gross_premium,546000000.0,546000000.0,0.0,1
+next_report,,2019,_MARKET nl_marine_aviation gross_premium,705000000.0,705000000.0,0.0,1
+next_report,,2020,_MARKET nl_marine_aviation gross_premium,1196000000.0,1196000000.0,0.0,1
+next_report,,2021,_MARKET nl_marine_aviation gross_premium,975000000.0,975000000.0,0.0,1
+next_report,,2010,_MARKET nl_motor gross_premium,3070000000.0,3070000000.0,0.0,1
+next_report,,2011,_MARKET nl_motor gross_premium,2867000000.0,2867000000.0,0.0,1
+next_report,,2012,_MARKET nl_motor gross_premium,3368000000.0,3368000000.0,0.0,1
+next_report,,2013,_MARKET nl_motor gross_premium,3593000000.0,3593000000.0,0.0,1
+next_report,,2014,_MARKET nl_motor gross_premium,3924000000.0,3924000000.0,0.0,1
+next_report,,2015,_MARKET nl_motor gross_premium,3846000000.0,3846000000.0,0.0,1
+next_report,,2016,_MARKET nl_motor gross_premium,3287000000.0,3287000000.0,0.0,1
+next_report,,2017,_MARKET nl_motor gross_premium,3093000000.0,3093000000.0,0.0,1
+next_report,,2018,_MARKET nl_motor gross_premium,2854000000.0,2854000000.0,0.0,1
+next_report,,2019,_MARKET nl_motor gross_premium,2951000000.0,2951000000.0,0.0,1
+next_report,,2020,_MARKET nl_motor gross_premium,2990000000.0,2990000000.0,0.0,1
+next_report,,2021,_MARKET nl_motor gross_premium,3102000000.0,3102000000.0,0.0,1
+next_report,,2010,_MARKET nl_other gross_premium,1264000000.0,1264000000.0,0.0,1
+next_report,,2011,_MARKET nl_other gross_premium,833000000.0,833000000.0,0.0,1
+next_report,,2012,_MARKET nl_other gross_premium,729000000.0,729000000.0,0.0,1
+next_report,,2013,_MARKET nl_other gross_premium,882000000.0,882000000.0,0.0,1
+next_report,,2014,_MARKET nl_other gross_premium,431000000.0,431000000.0,0.0,1
+next_report,,2015,_MARKET nl_other gross_premium,712000000.0,712000000.0,0.0,1
+next_report,,2016,_MARKET nl_other gross_premium,862000000.0,862000000.0,0.0,1
+next_report,,2017,_MARKET nl_other gross_premium,521000000.0,521000000.0,0.0,1
+next_report,,2018,_MARKET nl_other gross_premium,503000000.0,503000000.0,0.0,1
+next_report,,2019,_MARKET nl_other gross_premium,1731000000.0,1731000000.0,0.0,1
+next_report,,2020,_MARKET nl_other gross_premium,1639000000.0,1639000000.0,0.0,1
+next_report,,2021,_MARKET nl_other gross_premium,1020000000.0,1020000000.0,0.0,1
+next_report,,2010,_MARKET nl_property gross_premium,1394000000.0,1394000000.0,0.0,1
+next_report,,2011,_MARKET nl_property gross_premium,1230000000.0,1230000000.0,0.0,1
+next_report,,2012,_MARKET nl_property gross_premium,2428000000.0,2428000000.0,0.0,1
+next_report,,2013,_MARKET nl_property gross_premium,3253000000.0,3253000000.0,0.0,1
+next_report,,2014,_MARKET nl_property gross_premium,3832000000.0,3832000000.0,0.0,1
+next_report,,2015,_MARKET nl_property gross_premium,4123000000.0,4123000000.0,0.0,1
+next_report,,2016,_MARKET nl_property gross_premium,3302000000.0,3302000000.0,0.0,1
+next_report,,2017,_MARKET nl_property gross_premium,3915000000.0,3915000000.0,0.0,1
+next_report,,2018,_MARKET nl_property gross_premium,3648000000.0,3648000000.0,0.0,1
+next_report,,2019,_MARKET nl_property gross_premium,2514000000.0,2514000000.0,0.0,1
+next_report,,2020,_MARKET nl_property gross_premium,2466000000.0,2466000000.0,0.0,1
+next_report,,2021,_MARKET nl_property gross_premium,2489000000.0,2489000000.0,0.0,1
+next_report,,2010,_MARKET nl_total admitted_assets,6217000000.0,6217000000.0,0.0,1
+next_report,,2011,_MARKET nl_total admitted_assets,8099000000.0,8099000000.0,0.0,1
+next_report,,2012,_MARKET nl_total admitted_assets,10284000000.0,10284000000.0,0.0,1
+next_report,,2013,_MARKET nl_total admitted_assets,12047000000.0,12047000000.0,0.0,1
+next_report,,2014,_MARKET nl_total admitted_assets,12379000000.0,12379000000.0,0.0,1
+next_report,,2015,_MARKET nl_total admitted_assets,12652000000.0,12652000000.0,0.0,1
+next_report,,2016,_MARKET nl_total admitted_assets,12241000000.0,12241000000.0,0.0,1
+next_report,,2017,_MARKET nl_total admitted_assets,11757000000.0,11757000000.0,0.0,1
+next_report,,2018,_MARKET nl_total admitted_assets,13235000000.0,13235000000.0,0.0,1
+next_report,,2019,_MARKET nl_total admitted_assets,13759000000.0,13759000000.0,0.0,1
+next_report,,2020,_MARKET nl_total admitted_assets,14878000000.0,14878000000.0,0.0,1
+next_report,,2021,_MARKET nl_total admitted_assets,14826000000.0,14826000000.0,0.0,1
+next_report,,2023,_MARKET nl_total admitted_assets,16933511000.0,16933511000.0,0.0,1
+next_report,,2014,_MARKET nl_total ceded_premium,3579751000.0,3579751000.0,0.0,1
+next_report,,2017,_MARKET nl_total ceded_premium,3585422000.0,3585422000.0,0.0,1
+next_report,,2023,_MARKET nl_total ceded_premium,6946200000.0,6946200000.0,0.0,1
+next_report,,2017,_MARKET nl_total claims,3243835000.0,3243835000.0,0.0,1
+next_report,,2023,_MARKET nl_total claims,3217652000.0,3217652000.0,0.0,1
+next_report,,2010,_MARKET nl_total commission,783000000.0,783000000.0,0.0,1
+next_report,,2011,_MARKET nl_total commission,953000000.0,953000000.0,0.0,1
+next_report,,2012,_MARKET nl_total commission,1075000000.0,1075000000.0,0.0,1
+next_report,,2013,_MARKET nl_total commission,1339000000.0,1339000000.0,0.0,1
+next_report,,2014,_MARKET nl_total commission,1332000000.0,1332000000.0,0.0,1
+next_report,,2015,_MARKET nl_total commission,1438000000.0,1438000000.0,0.0,1
+next_report,,2016,_MARKET nl_total commission,1170000000.0,1170000000.0,0.0,1
+next_report,,2017,_MARKET nl_total commission,1369000000.0,1369000000.0,0.0,1
+next_report,,2018,_MARKET nl_total commission,1241000000.0,1241000000.0,0.0,1
+next_report,,2019,_MARKET nl_total commission,1397000000.0,1397000000.0,0.0,1
+next_report,,2020,_MARKET nl_total commission,1428000000.0,1428000000.0,0.0,1
+next_report,,2021,_MARKET nl_total commission,1268000000.0,1268000000.0,0.0,1
+next_report,,2023,_MARKET nl_total commission,1435339000.0,1435339000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_claims,3543000000.0,3543000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_claims,2827000000.0,2827000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_claims,2643000000.0,2643000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_claims,6080000000.0,6080000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_claims,4649000000.0,4649000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_claims,4209000000.0,4209000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_claims,5412000000.0,5412000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_claims,4260000000.0,4260000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_claims,4919000000.0,4919000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_claims,3526000000.0,3526000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_claims,4157000000.0,4157000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_claims,4169000000.0,4169000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_claims,5203710000.0,5203710000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_earned_premium,8075000000.0,8075000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_earned_premium,7447000000.0,7447000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_earned_premium,8758000000.0,8758000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_earned_premium,11935000000.0,11935000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_earned_premium,11869000000.0,11869000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_earned_premium,12773000000.0,12773000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_earned_premium,12287000000.0,12287000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_earned_premium,11301000000.0,11301000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_earned_premium,11475000000.0,11475000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_earned_premium,12328000000.0,12328000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_earned_premium,12598000000.0,12598000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_earned_premium,11752000000.0,11752000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_earned_premium,16481260000.0,16481260000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_premium,7932000000.0,7932000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_premium,7649000000.0,7649000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_premium,9539000000.0,9539000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_premium,11643000000.0,11643000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_premium,12735000000.0,12735000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_premium,13254000000.0,13254000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_premium,11589000000.0,11589000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_premium,11283000000.0,11283000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_premium,11413000000.0,11413000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_premium,12516000000.0,12516000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_premium,12580000000.0,12580000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_premium,11659000000.0,11659000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_premium,16833745000.0,16833745000.0,0.0,1
+next_report,,2010,_MARKET nl_total investment_income,87000000.0,87000000.0,0.0,1
+next_report,,2011,_MARKET nl_total investment_income,278000000.0,278000000.0,0.0,1
+next_report,,2012,_MARKET nl_total investment_income,322000000.0,322000000.0,0.0,1
+next_report,,2013,_MARKET nl_total investment_income,188000000.0,188000000.0,0.0,1
+next_report,,2014,_MARKET nl_total investment_income,307000000.0,307000000.0,0.0,1
+next_report,,2015,_MARKET nl_total investment_income,531000000.0,531000000.0,0.0,1
+next_report,,2016,_MARKET nl_total investment_income,301000000.0,301000000.0,0.0,1
+next_report,,2017,_MARKET nl_total investment_income,391000000.0,391000000.0,0.0,1
+next_report,,2018,_MARKET nl_total investment_income,226000000.0,226000000.0,0.0,1
+next_report,,2019,_MARKET nl_total investment_income,220000000.0,220000000.0,0.0,1
+next_report,,2020,_MARKET nl_total investment_income,292000000.0,292000000.0,0.0,1
+next_report,,2021,_MARKET nl_total investment_income,363000000.0,363000000.0,0.0,1
+next_report,,2023,_MARKET nl_total investment_income,347059000.0,347059000.0,0.0,1
+next_report,,2011,_MARKET nl_total management_expenses,2435000000.0,2435000000.0,0.0,1
+next_report,,2012,_MARKET nl_total management_expenses,2499000000.0,2499000000.0,0.0,1
+next_report,,2013,_MARKET nl_total management_expenses,2974000000.0,2974000000.0,0.0,1
+next_report,,2014,_MARKET nl_total management_expenses,2916000000.0,2916000000.0,0.0,1
+next_report,,2015,_MARKET nl_total management_expenses,3509000000.0,3509000000.0,0.0,1
+next_report,,2016,_MARKET nl_total management_expenses,3106000000.0,3106000000.0,0.0,1
+next_report,,2017,_MARKET nl_total management_expenses,3313000000.0,3313000000.0,0.0,1
+next_report,,2018,_MARKET nl_total management_expenses,2834000000.0,2834000000.0,0.0,1
+next_report,,2019,_MARKET nl_total management_expenses,2812000000.0,2812000000.0,0.0,1
+next_report,,2020,_MARKET nl_total management_expenses,3158000000.0,3158000000.0,0.0,1
+next_report,,2021,_MARKET nl_total management_expenses,3083000000.0,3083000000.0,0.0,1
+next_report,,2023,_MARKET nl_total management_expenses,3630309000.0,3630309000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_earned_premium,8116645000.0,8116645000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_earned_premium,9553991000.0,9553991000.0,0.0,1
+next_report,,2014,_MARKET nl_total net_premium,9189436000.0,9189436000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_premium,7697889000.0,7697889000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_premium,9887545000.0,9887545000.0,0.0,1
+next_report,,2023,_MARKET nl_total profit_after_tax,1474618000.0,1474618000.0,0.0,1
+next_report,,2010,_MARKET nl_total regulated_liabilities,7567000000.0,7567000000.0,0.0,1
+next_report,,2011,_MARKET nl_total regulated_liabilities,7465000000.0,7465000000.0,0.0,1
+next_report,,2012,_MARKET nl_total regulated_liabilities,8681000000.0,8681000000.0,0.0,1
+next_report,,2013,_MARKET nl_total regulated_liabilities,9752000000.0,9752000000.0,0.0,1
+next_report,,2014,_MARKET nl_total regulated_liabilities,10807000000.0,10807000000.0,0.0,1
+next_report,,2015,_MARKET nl_total regulated_liabilities,11688000000.0,11688000000.0,0.0,1
+next_report,,2016,_MARKET nl_total regulated_liabilities,11864000000.0,11864000000.0,0.0,1
+next_report,,2017,_MARKET nl_total regulated_liabilities,10599000000.0,10599000000.0,0.0,1
+next_report,,2018,_MARKET nl_total regulated_liabilities,10716000000.0,10716000000.0,0.0,1
+next_report,,2019,_MARKET nl_total regulated_liabilities,10977000000.0,10977000000.0,0.0,1
+next_report,,2020,_MARKET nl_total regulated_liabilities,10697000000.0,10697000000.0,0.0,1
+next_report,,2021,_MARKET nl_total regulated_liabilities,10229000000.0,10229000000.0,0.0,1
+next_report,,2023,_MARKET nl_total regulated_liabilities,10747975000.0,10747975000.0,0.0,1
+next_report,,2009,_MARKET nl_total solvency_available,3048873000.0,3048872000.0,-1000.0,1
+next_report,,2014,_MARKET nl_total solvency_available,2472471000.0,2472471000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_available,5848689000.0,5275690000.0,-572999000.0,0
+next_report,,2023,_MARKET nl_total solvency_available,10626768000.0,11419467000.0,792699000.0,0
+next_report,,2009,_MARKET nl_total solvency_required,1905186000.0,1905186000.0,0.0,1
+next_report,,2014,_MARKET nl_total solvency_required,2587681000.0,2587681000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_required,1975734000.0,1975734000.0,0.0,1
+next_report,,2023,_MARKET nl_total solvency_required,2551203000.0,2551203000.0,0.0,1
+next_report,,2011,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2014,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2015,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2016,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2017,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2018,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2019,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2020,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2021,_MARKET other_life gross_premium,0.0,0.0,0.0,1
+next_report,,2011,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2012,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2013,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2014,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2015,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2016,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2017,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2018,_MARKET pensions gross_premium,201000000.0,201000000.0,0.0,1
+next_report,,2019,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2020,_MARKET pensions gross_premium,0.0,0.0,0.0,1
+next_report,,2021,_MARKET pensions gross_premium,420000000.0,420000000.0,0.0,1
+next_report,,2015,_MARKET total admitted_assets,1637000000.0,1412000000.0,-225000000.0,0
+next_report,,2016,_MARKET total admitted_assets,1849000000.0,1849000000.0,0.0,1
+next_report,,2017,_MARKET total admitted_assets,2210000000.0,2210000000.0,0.0,1
+next_report,,2018,_MARKET total admitted_assets,2024000000.0,2024000000.0,0.0,1
+next_report,,2019,_MARKET total admitted_assets,2675000000.0,2675000000.0,0.0,1
+next_report,,2020,_MARKET total admitted_assets,4983000000.0,4983000000.0,0.0,1
+next_report,,2021,_MARKET total admitted_assets,6329000000.0,6329000000.0,0.0,1
+next_report,,2023,_MARKET total admitted_assets,9291037000.0,9291037000.0,0.0,1
+next_report,,2010,_MARKET total benefits,377000000.0,377000000.0,0.0,1
+next_report,,2011,_MARKET total benefits,343000000.0,343000000.0,0.0,1
+next_report,,2012,_MARKET total benefits,1080000000.0,1080000000.0,0.0,1
+next_report,,2013,_MARKET total benefits,476000000.0,476000000.0,0.0,1
+next_report,,2014,_MARKET total benefits,-309000000.0,-309000000.0,0.0,1
+next_report,,2015,_MARKET total benefits,762000000.0,762000000.0,0.0,1
+next_report,,2016,_MARKET total benefits,309000000.0,309000000.0,0.0,1
+next_report,,2017,_MARKET total benefits,262000000.0,262000000.0,0.0,1
+next_report,,2018,_MARKET total benefits,801000000.0,801000000.0,0.0,1
+next_report,,2019,_MARKET total benefits,955000000.0,955000000.0,0.0,1
+next_report,,2021,_MARKET total benefits,1830000000.0,1830000000.0,0.0,1
+next_report,,2014,_MARKET total ceded_premium,134937000.0,134937000.0,0.0,1
+next_report,,2017,_MARKET total ceded_premium,61346000.0,61346000.0,0.0,1
+next_report,,2023,_MARKET total ceded_premium,41570000.0,41570000.0,0.0,1
+next_report,,2009,_MARKET total claims,81769000.0,81769000.0,0.0,1
+next_report,,2014,_MARKET total claims,159132000.0,159132000.0,0.0,1
+next_report,,2017,_MARKET total claims,291196000.0,291196000.0,0.0,1
+next_report,,2023,_MARKET total claims,652798000.0,652798000.0,0.0,1
+next_report,,2010,_MARKET total commission,31000000.0,31000000.0,0.0,1
+next_report,,2011,_MARKET total commission,45000000.0,45000000.0,0.0,1
+next_report,,2012,_MARKET total commission,3000000.0,3000000.0,0.0,1
+next_report,,2013,_MARKET total commission,76000000.0,76000000.0,0.0,1
+next_report,,2014,_MARKET total commission,0.0,0.0,0.0,1
+next_report,,2015,_MARKET total commission,86000000.0,86000000.0,0.0,1
+next_report,,2016,_MARKET total commission,0.0,0.0,0.0,1
+next_report,,2017,_MARKET total commission,91000000.0,91000000.0,0.0,1
+next_report,,2018,_MARKET total commission,58000000.0,58000000.0,0.0,1
+next_report,,2019,_MARKET total commission,70000000.0,70000000.0,0.0,1
+next_report,,2020,_MARKET total commission,117000000.0,117000000.0,0.0,1
+next_report,,2021,_MARKET total commission,96000000.0,96000000.0,0.0,1
+next_report,,2023,_MARKET total commission,223383000.0,223383000.0,0.0,1
+next_report,,2011,_MARKET total gross_premium,653000000.0,653000000.0,0.0,1
+next_report,,2012,_MARKET total gross_premium,661000000.0,661000000.0,0.0,1
+next_report,,2013,_MARKET total gross_premium,828000000.0,828000000.0,0.0,1
+next_report,,2014,_MARKET total gross_premium,911000000.0,911000000.0,0.0,1
+next_report,,2015,_MARKET total gross_premium,1194000000.0,1194000000.0,0.0,1
+next_report,,2016,_MARKET total gross_premium,848000000.0,848000000.0,0.0,1
+next_report,,2017,_MARKET total gross_premium,869000000.0,869000000.0,0.0,1
+next_report,,2018,_MARKET total gross_premium,795000000.0,795000000.0,0.0,1
+next_report,,2019,_MARKET total gross_premium,1389000000.0,1389000000.0,0.0,1
+next_report,,2020,_MARKET total gross_premium,2231000000.0,2231000000.0,0.0,1
+next_report,,2021,_MARKET total gross_premium,2585000000.0,2585000000.0,0.0,1
+next_report,,2023,_MARKET total gross_premium,3717291000.0,3717291000.0,0.0,1
+next_report,,2010,_MARKET total investment_income,9000000.0,9000000.0,0.0,1
+next_report,,2011,_MARKET total investment_income,1000000.0,1000000.0,0.0,1
+next_report,,2012,_MARKET total investment_income,22000000.0,22000000.0,0.0,1
+next_report,,2013,_MARKET total investment_income,19000000.0,19000000.0,0.0,1
+next_report,,2014,_MARKET total investment_income,69000000.0,69000000.0,0.0,1
+next_report,,2015,_MARKET total investment_income,81000000.0,81000000.0,0.0,1
+next_report,,2016,_MARKET total investment_income,68000000.0,68000000.0,0.0,1
+next_report,,2017,_MARKET total investment_income,111000000.0,111000000.0,0.0,1
+next_report,,2018,_MARKET total investment_income,125000000.0,125000000.0,0.0,1
+next_report,,2019,_MARKET total investment_income,111000000.0,111000000.0,0.0,1
+next_report,,2020,_MARKET total investment_income,28000000.0,28000000.0,0.0,1
+next_report,,2021,_MARKET total investment_income,108000000.0,108000000.0,0.0,1
+next_report,,2023,_MARKET total investment_income,269424000.0,269424000.0,0.0,1
+next_report,,2011,_MARKET total management_expenses,122000000.0,122000000.0,0.0,1
+next_report,,2012,_MARKET total management_expenses,197000000.0,197000000.0,0.0,1
+next_report,,2013,_MARKET total management_expenses,419000000.0,419000000.0,0.0,1
+next_report,,2014,_MARKET total management_expenses,522000000.0,522000000.0,0.0,1
+next_report,,2015,_MARKET total management_expenses,554000000.0,554000000.0,0.0,1
+next_report,,2016,_MARKET total management_expenses,641000000.0,641000000.0,0.0,1
+next_report,,2017,_MARKET total management_expenses,534000000.0,534000000.0,0.0,1
+next_report,,2018,_MARKET total management_expenses,619000000.0,619000000.0,0.0,1
+next_report,,2019,_MARKET total management_expenses,717000000.0,717000000.0,0.0,1
+next_report,,2020,_MARKET total management_expenses,766000000.0,766000000.0,0.0,1
+next_report,,2021,_MARKET total management_expenses,584000000.0,584000000.0,0.0,1
+next_report,,2023,_MARKET total management_expenses,775099000.0,775099000.0,0.0,1
+next_report,,2014,_MARKET total net_premium,741163000.0,741163000.0,0.0,1
+next_report,,2017,_MARKET total net_premium,828211000.0,828211000.0,0.0,1
+next_report,,2023,_MARKET total net_premium,3675721000.0,3675721000.0,0.0,1
+next_report,,2023,_MARKET total profit_after_tax,-161265000.0,636309000.0,797574000.0,0
+next_report,,2015,_MARKET total regulated_liabilities,1412000000.0,1412000000.0,0.0,1
+next_report,,2016,_MARKET total regulated_liabilities,1401000000.0,1401000000.0,0.0,1
+next_report,,2017,_MARKET total regulated_liabilities,1415000000.0,1415000000.0,0.0,1
+next_report,,2018,_MARKET total regulated_liabilities,1561000000.0,1561000000.0,0.0,1
+next_report,,2019,_MARKET total regulated_liabilities,2117000000.0,2117000000.0,0.0,1
+next_report,,2020,_MARKET total regulated_liabilities,3061000000.0,3061000000.0,0.0,1
+next_report,,2021,_MARKET total regulated_liabilities,4354000000.0,4354000000.0,0.0,1
+next_report,,2023,_MARKET total regulated_liabilities,8041477000.0,8041477000.0,0.0,1
+next_report,,2017,_MARKET total solvency_available,1292214000.0,1292214000.0,0.0,1
+next_report,,2023,_MARKET total solvency_available,3057996000.0,2897460000.0,-160536000.0,0
+next_report,,2017,_MARKET total solvency_required,59962000.0,59962000.0,0.0,1
+next_report,,2023,_MARKET total solvency_required,379157000.0,379157000.0,0.0,1

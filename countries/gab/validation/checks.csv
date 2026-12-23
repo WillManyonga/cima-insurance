@@ -1,0 +1,2006 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2006Q4,_market: life lines,7703000000.0,7848735000.0,145735000.0,0
+splits,annual,2006Q4,_market: non-life lines,48080000000.0,48081028000.0,1028000.0,1
+splits,annual,2007Q4,_market: life lines,9035000000.0,8783460000.0,-251540000.0,0
+splits,annual,2007Q4,_market: non-life lines,54358000000.0,54975409000.0,617409000.0,0
+splits,annual,2008Q4,_market: non-life lines,58164000000.0,58164000000.0,0.0,1
+splits,annual,2009Q4,_market: life lines,12365000000.0,12365000000.0,0.0,1
+splits,annual,2009Q4,_market: non-life lines,63141000000.0,63142000000.0,1000000.0,1
+splits,annual,2010Q4,_market: life lines,12557000000.0,12558000000.0,1000000.0,1
+splits,annual,2010Q4,_market: non-life lines,71374000000.0,71374000000.0,0.0,1
+splits,annual,2011Q4,_market: life lines,15500000000.0,15499000000.0,-1000000.0,1
+splits,annual,2011Q4,_market: non-life lines,77072000000.0,77072000000.0,0.0,1
+splits,annual,2012Q4,_market: life lines,15530000000.0,15529000000.0,-1000000.0,1
+splits,annual,2012Q4,_market: non-life lines,84015000000.0,84016000000.0,1000000.0,1
+splits,annual,2013Q4,_market: life lines,17826000000.0,17860000000.0,34000000.0,1
+splits,annual,2013Q4,_market: non-life lines,97098000000.0,97099000000.0,1000000.0,1
+splits,annual,2014Q4,_market: life lines,18099000000.0,18100000000.0,1000000.0,1
+splits,annual,2014Q4,_market: non-life lines,103350000000.0,103349000000.0,-1000000.0,1
+splits,annual,2015Q4,_market: life lines,17563000000.0,17563000000.0,0.0,1
+splits,annual,2015Q4,_market: non-life lines,101283000000.0,101283000000.0,0.0,1
+splits,annual,2016Q4,_market: life lines,19669000000.0,19669000000.0,0.0,1
+splits,annual,2016Q4,_market: non-life lines,82762000000.0,82762000000.0,0.0,1
+splits,annual,2017Q4,_market: life lines,22711000000.0,22710000000.0,-1000000.0,1
+splits,annual,2017Q4,_market: non-life lines,76682000000.0,76682000000.0,0.0,1
+splits,annual,2018Q4,_market: life lines,20483000000.0,20413000000.0,-70000000.0,1
+splits,annual,2018Q4,_market: non-life lines,76914000000.0,76914000000.0,0.0,1
+splits,annual,2019Q4,_market: life lines,20884000000.0,20820000000.0,-64000000.0,1
+splits,annual,2019Q4,_market: non-life lines,80448000000.0,80448000000.0,0.0,1
+splits,annual,2020Q4,_market: life lines,22352000000.0,22381000000.0,29000000.0,1
+splits,annual,2020Q4,_market: non-life lines,81675000000.0,81676000000.0,1000000.0,1
+splits,annual,2021Q4,_market: life lines,25277000000.0,25277000000.0,0.0,1
+splits,annual,2021Q4,_market: non-life lines,80039000000.0,80040000000.0,1000000.0,1
+splits,annual,2022Q4,_market: life lines,29252000000.0,29251000000.0,-1000000.0,1
+splits,annual,2022Q4,_market: non-life lines,87891000000.0,87892000000.0,1000000.0,1
+splits,annual,2023Q4,_market: non-life lines,101040908000.0,101010000000.0,-30908000.0,1
+splits,annual,2024Q4,_market: non-life lines,107173457000.0,107200000000.0,26543000.0,1
+splits,annual,2015Q4,adg_nl_gab: non-life lines,537872000.0,537873000.0,1000.0,1
+splits,annual,2016Q4,adg_nl_gab: non-life lines,3732870000.0,3732871000.0,1000.0,1
+splits,annual,2017Q4,adg_nl_gab: non-life lines,3373055000.0,3373055000.0,0.0,1
+splits,annual,2006Q4,assinco_nl_gab: non-life lines,8203733000.0,8203733000.0,0.0,1
+splits,annual,2007Q4,assinco_nl_gab: non-life lines,8019470000.0,8019470000.0,0.0,1
+splits,annual,2008Q4,assinco_nl_gab: non-life lines,8081000000.0,8081000000.0,0.0,1
+splits,annual,2009Q4,assinco_nl_gab: non-life lines,9870000000.0,9870000000.0,0.0,1
+splits,annual,2010Q4,assinco_nl_gab: non-life lines,10879022000.0,10879022000.0,0.0,1
+splits,annual,2011Q4,assinco_nl_gab: non-life lines,10132458000.0,10132457000.0,-1000.0,1
+splits,annual,2012Q4,assinco_nl_gab: non-life lines,12551512000.0,12551512000.0,0.0,1
+splits,annual,2013Q4,assinco_nl_gab: non-life lines,16602959000.0,16602960000.0,1000.0,1
+splits,annual,2014Q4,assinco_nl_gab: non-life lines,17637069000.0,17637070000.0,1000.0,1
+splits,annual,2015Q4,assinco_nl_gab: non-life lines,17389760000.0,17389760000.0,0.0,1
+splits,annual,2016Q4,assinco_nl_gab: non-life lines,13568451000.0,13568453000.0,2000.0,1
+splits,annual,2017Q4,assinco_nl_gab: non-life lines,17562777000.0,17562776000.0,-1000.0,1
+splits,annual,2018Q4,assinco_nl_gab: non-life lines,19710241000.0,19710241000.0,0.0,1
+splits,annual,2020Q4,assinco_nl_gab: non-life lines,20829913000.0,20829914000.0,1000.0,1
+splits,annual,2021Q4,assinco_nl_gab: non-life lines,18505928000.0,18505929000.0,1000.0,1
+splits,annual,2022Q4,assinco_nl_gab: non-life lines,24015222000.0,24015223000.0,1000.0,1
+splits,annual,2023Q4,assinco_nl_gab: non-life lines,28077868000.0,28077867000.0,-1000.0,1
+splits,annual,2006Q4,axa_nl_gab: non-life lines,8137916000.0,8137916000.0,0.0,1
+splits,annual,2007Q4,axa_nl_gab: non-life lines,8466504000.0,8466503000.0,-1000.0,1
+splits,annual,2008Q4,axa_nl_gab: non-life lines,9150554000.0,9150555000.0,1000.0,1
+splits,annual,2009Q4,axa_nl_gab: non-life lines,9121873000.0,9121873000.0,0.0,1
+splits,annual,2010Q4,axa_nl_gab: non-life lines,9422969000.0,9479687000.0,56718000.0,1
+splits,annual,2011Q4,axa_nl_gab: non-life lines,10043003000.0,10043002000.0,-1000.0,1
+splits,annual,2012Q4,axa_nl_gab: non-life lines,11448120000.0,11448121000.0,1000.0,1
+splits,annual,2013Q4,axa_nl_gab: non-life lines,15100858000.0,15100858000.0,0.0,1
+splits,annual,2014Q4,axa_nl_gab: non-life lines,15613416000.0,15613416000.0,0.0,1
+splits,annual,2015Q4,axa_nl_gab: non-life lines,15887478000.0,15887477000.0,-1000.0,1
+splits,annual,2016Q4,axa_nl_gab: non-life lines,14550456000.0,14550456000.0,0.0,1
+splits,annual,2017Q4,axa_nl_gab: non-life lines,11550750000.0,11550750000.0,0.0,1
+splits,annual,2018Q4,axa_nl_gab: non-life lines,11123394000.0,11123393000.0,-1000.0,1
+splits,annual,2020Q4,axa_nl_gab: non-life lines,12316595000.0,12316596000.0,1000.0,1
+splits,annual,2021Q4,axa_nl_gab: non-life lines,12612689000.0,12612689000.0,0.0,1
+splits,annual,2022Q4,axa_nl_gab: non-life lines,14921305000.0,14921303000.0,-2000.0,1
+splits,annual,2023Q4,axa_nl_gab: non-life lines,17580735000.0,17580735000.0,0.0,1
+splits,annual,2008Q4,nsia_life_gab: life lines,846879000.0,846879000.0,0.0,1
+splits,annual,2009Q4,nsia_life_gab: life lines,1437743000.0,1437743000.0,0.0,1
+splits,annual,2010Q4,nsia_life_gab: life lines,1515269000.0,1515268000.0,-1000.0,1
+splits,annual,2011Q4,nsia_life_gab: life lines,2302710000.0,2668539000.0,365829000.0,0
+splits,annual,2012Q4,nsia_life_gab: life lines,2113390000.0,2113390000.0,0.0,1
+splits,annual,2013Q4,nsia_life_gab: life lines,1029997000.0,1029998000.0,1000.0,1
+splits,annual,2014Q4,nsia_life_gab: life lines,2187361000.0,2187361000.0,0.0,1
+splits,annual,2015Q4,nsia_life_gab: life lines,1837483000.0,1837482000.0,-1000.0,1
+splits,annual,2016Q4,nsia_life_gab: life lines,2352363000.0,2352363000.0,0.0,1
+splits,annual,2017Q4,nsia_life_gab: life lines,2090282000.0,2090282000.0,0.0,1
+splits,annual,2018Q4,nsia_life_gab: life lines,1759851000.0,1759851000.0,0.0,1
+splits,annual,2020Q4,nsia_life_gab: life lines,2054189000.0,2054190000.0,1000.0,1
+splits,annual,2021Q4,nsia_life_gab: life lines,1895209000.0,1895209000.0,0.0,1
+splits,annual,2024Q4,nsia_life_gab: life lines,6612920000.0,6612920000.0,0.0,1
+splits,annual,2006Q4,nsia_nl_gab: non-life lines,11313305000.0,11313305000.0,0.0,1
+splits,annual,2007Q4,nsia_nl_gab: non-life lines,13563400000.0,13563400000.0,0.0,1
+splits,annual,2008Q4,nsia_nl_gab: non-life lines,12177072000.0,12177073000.0,1000.0,1
+splits,annual,2009Q4,nsia_nl_gab: non-life lines,13050458000.0,13050457000.0,-1000.0,1
+splits,annual,2010Q4,nsia_nl_gab: non-life lines,15887709000.0,15887708000.0,-1000.0,1
+splits,annual,2011Q4,nsia_nl_gab: non-life lines,17469000000.0,17469000000.0,0.0,1
+splits,annual,2012Q4,nsia_nl_gab: non-life lines,17019950000.0,17019948000.0,-2000.0,1
+splits,annual,2013Q4,nsia_nl_gab: non-life lines,18656437000.0,18656437000.0,0.0,1
+splits,annual,2014Q4,nsia_nl_gab: non-life lines,21212947000.0,21212947000.0,0.0,1
+splits,annual,2015Q4,nsia_nl_gab: non-life lines,17199594000.0,17199594000.0,0.0,1
+splits,annual,2016Q4,nsia_nl_gab: non-life lines,14067107000.0,14067107000.0,0.0,1
+splits,annual,2017Q4,nsia_nl_gab: non-life lines,8824667000.0,8824666000.0,-1000.0,1
+splits,annual,2018Q4,nsia_nl_gab: non-life lines,7301562000.0,7301562000.0,0.0,1
+splits,annual,2020Q4,nsia_nl_gab: non-life lines,9385153000.0,9385153000.0,0.0,1
+splits,annual,2021Q4,nsia_nl_gab: non-life lines,9787422000.0,9787422000.0,0.0,1
+splits,annual,2024Q4,nsia_nl_gab: non-life lines,14993339000.0,14993338000.0,-1000.0,1
+splits,annual,2006Q4,ogar_life_gab: life lines,4778824000.0,4778824000.0,0.0,1
+splits,annual,2007Q4,ogar_life_gab: life lines,5212157000.0,5212157000.0,0.0,1
+splits,annual,2009Q4,ogar_life_gab: life lines,6894283000.0,8663789000.0,1769506000.0,0
+splits,annual,2010Q4,ogar_life_gab: life lines,6935208000.0,6935208000.0,0.0,1
+splits,annual,2011Q4,ogar_life_gab: life lines,7969803000.0,7969804000.0,1000.0,1
+splits,annual,2012Q4,ogar_life_gab: life lines,7847854000.0,7847854000.0,0.0,1
+splits,annual,2013Q4,ogar_life_gab: life lines,9571409000.0,9571409000.0,0.0,1
+splits,annual,2014Q4,ogar_life_gab: life lines,8546346000.0,8546346000.0,0.0,1
+splits,annual,2015Q4,ogar_life_gab: life lines,8610933000.0,8610932000.0,-1000.0,1
+splits,annual,2016Q4,ogar_life_gab: life lines,9044763000.0,9044763000.0,0.0,1
+splits,annual,2017Q4,ogar_life_gab: life lines,9817441000.0,9817441000.0,0.0,1
+splits,annual,2018Q4,ogar_life_gab: life lines,8812407000.0,8812407000.0,0.0,1
+splits,annual,2020Q4,ogar_life_gab: life lines,10456285000.0,10456285000.0,0.0,1
+splits,annual,2021Q4,ogar_life_gab: life lines,11965835000.0,11965834000.0,-1000.0,1
+splits,annual,2006Q4,ogar_nl_gab: non-life lines,20426074000.0,20426074000.0,0.0,1
+splits,annual,2007Q4,ogar_nl_gab: non-life lines,22953750000.0,22953750000.0,0.0,1
+splits,annual,2008Q4,ogar_nl_gab: non-life lines,23476023000.0,23476023000.0,0.0,1
+splits,annual,2009Q4,ogar_nl_gab: non-life lines,24144119000.0,24144119000.0,0.0,1
+splits,annual,2010Q4,ogar_nl_gab: non-life lines,24702586000.0,24702586000.0,0.0,1
+splits,annual,2011Q4,ogar_nl_gab: non-life lines,27047684000.0,27047684000.0,0.0,1
+splits,annual,2012Q4,ogar_nl_gab: non-life lines,28740137000.0,28740137000.0,0.0,1
+splits,annual,2013Q4,ogar_nl_gab: non-life lines,28422354000.0,28422354000.0,0.0,1
+splits,annual,2014Q4,ogar_nl_gab: non-life lines,30074544000.0,30074544000.0,0.0,1
+splits,annual,2015Q4,ogar_nl_gab: non-life lines,30223515000.0,30223515000.0,0.0,1
+splits,annual,2016Q4,ogar_nl_gab: non-life lines,26849720000.0,26849721000.0,1000.0,1
+splits,annual,2017Q4,ogar_nl_gab: non-life lines,21166492000.0,21166492000.0,0.0,1
+splits,annual,2018Q4,ogar_nl_gab: non-life lines,15696349000.0,15696350000.0,1000.0,1
+splits,annual,2020Q4,ogar_nl_gab: non-life lines,13419634000.0,13419635000.0,1000.0,1
+splits,annual,2021Q4,ogar_nl_gab: non-life lines,14093045000.0,14093045000.0,0.0,1
+splits,annual,2017Q4,sanlamallianz_life_gab: life lines,93241000.0,93241000.0,0.0,1
+splits,annual,2018Q4,sanlamallianz_life_gab: life lines,207643000.0,207644000.0,1000.0,1
+splits,annual,2020Q4,sanlamallianz_life_gab: life lines,615140000.0,615141000.0,1000.0,1
+splits,annual,2021Q4,sanlamallianz_life_gab: life lines,1171527000.0,1171527000.0,0.0,1
+splits,annual,2007Q4,sanlamallianz_nl_gab: non-life lines,1972286000.0,1972286000.0,0.0,1
+splits,annual,2008Q4,sanlamallianz_nl_gab: non-life lines,5419696000.0,5419696000.0,0.0,1
+splits,annual,2009Q4,sanlamallianz_nl_gab: non-life lines,6665054000.0,6665054000.0,0.0,1
+splits,annual,2010Q4,sanlamallianz_nl_gab: non-life lines,10405287000.0,10405287000.0,0.0,1
+splits,annual,2011Q4,sanlamallianz_nl_gab: non-life lines,12231592000.0,12231591000.0,-1000.0,1
+splits,annual,2012Q4,sanlamallianz_nl_gab: non-life lines,14208346000.0,14208346000.0,0.0,1
+splits,annual,2013Q4,sanlamallianz_nl_gab: non-life lines,18272050000.0,18272050000.0,0.0,1
+splits,annual,2014Q4,sanlamallianz_nl_gab: non-life lines,17874437000.0,17874437000.0,0.0,1
+splits,annual,2015Q4,sanlamallianz_nl_gab: non-life lines,20044537000.0,20044537000.0,0.0,1
+splits,annual,2016Q4,sanlamallianz_nl_gab: non-life lines,13243361000.0,13243360000.0,-1000.0,1
+splits,annual,2017Q4,sanlamallianz_nl_gab: non-life lines,11609004000.0,11609005000.0,1000.0,1
+splits,annual,2018Q4,sanlamallianz_nl_gab: non-life lines,15284515000.0,15284514000.0,-1000.0,1
+splits,annual,2020Q4,sanlamallianz_nl_gab: non-life lines,18295886000.0,18295887000.0,1000.0,1
+splits,annual,2021Q4,sanlamallianz_nl_gab: non-life lines,18408621000.0,18408622000.0,1000.0,1
+splits,annual,2006Q4,sunu_life_gab: life lines,3069911000.0,3069911000.0,0.0,1
+splits,annual,2007Q4,sunu_life_gab: life lines,3571303000.0,3571303000.0,0.0,1
+splits,annual,2008Q4,sunu_life_gab: life lines,3462296000.0,3462296000.0,0.0,1
+splits,annual,2009Q4,sunu_life_gab: life lines,3970083000.0,3970083000.0,0.0,1
+splits,annual,2010Q4,sunu_life_gab: life lines,4106677000.0,4106677000.0,0.0,1
+splits,annual,2011Q4,sunu_life_gab: life lines,5226092000.0,5226093000.0,1000.0,1
+splits,annual,2013Q4,sunu_life_gab: life lines,7224554000.0,7224552000.0,-2000.0,1
+splits,annual,2014Q4,sunu_life_gab: life lines,7365488000.0,7365488000.0,0.0,1
+splits,annual,2015Q4,sunu_life_gab: life lines,7114881000.0,7114882000.0,1000.0,1
+splits,annual,2016Q4,sunu_life_gab: life lines,8219495000.0,8219495000.0,0.0,1
+splits,annual,2017Q4,sunu_life_gab: life lines,10710031000.0,10710031000.0,0.0,1
+splits,annual,2018Q4,sunu_life_gab: life lines,9703179000.0,9703180000.0,1000.0,1
+splits,annual,2020Q4,sunu_life_gab: life lines,9226271000.0,9226272000.0,1000.0,1
+splits,annual,2021Q4,sunu_life_gab: life lines,10199165000.0,10199164000.0,-1000.0,1
+splits,annual,2017Q4,sunu_nl_gab: non-life lines,2595350000.0,2595351000.0,1000.0,1
+splits,annual,2018Q4,sunu_nl_gab: non-life lines,4425217000.0,4425217000.0,0.0,1
+splits,annual,2020Q4,sunu_nl_gab: non-life lines,7428107000.0,7428106000.0,-1000.0,1
+splits,annual,2021Q4,sunu_nl_gab: non-life lines,6628573000.0,6628574000.0,1000.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2009Q4 annual,nl_motor gross_premium,19242000000.0,19242000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total admitted_assets,54161000000.0,54161000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2009Q4 annual,nl_total regulated_liabilities,62929000000.0,62929000000.0,0.0,1
+cross_table,tableau_12_evolution_du_chiffres_d_affai vs tableau_n_12_evolution_du_chiffre_d_affa,2010Q4 annual,nl_motor gross_premium,21363000000.0,21363000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total admitted_assets,56786000000.0,56786000000.0,0.0,1
+cross_table,tableau_n_63_evolution_des_engagements_r vs tableau_n_82_evolution_des_engagements_r,2010Q4 annual,nl_total regulated_liabilities,52583000000.0,52583000000.0,0.0,1
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_54_evolution_des_primes_emises,2012Q4 annual,group_death gross_premium,5354000000.0,5048000000.0,306000000.0,0
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_52_evolution_des_primes_emises,2012Q4 annual,group_life gross_premium,8100000000.0,7794000000.0,306000000.0,0
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_54_evolution_des_primes_emises,2013Q4 annual,group_death gross_premium,5625000000.0,4980000000.0,645000000.0,0
+cross_table,tableau_n_40_evolution_des_primes_emises vs tableau_n_52_evolution_des_primes_emises,2013Q4 annual,group_life gross_premium,6329000000.0,5684000000.0,645000000.0,0
+next_report,,2009,ASSINCO NL GAB nl_accident_health gross_claims,1024000000.0,1024291000.0,291000.0,1
+next_report,,2010,ASSINCO NL GAB nl_accident_health gross_claims,1010277000.0,1010277000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_accident_health gross_claims,1009120000.0,1009120000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_accident_health gross_claims,1244392000.0,1244392000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_accident_health gross_claims,2797464000.0,2797464000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_accident_health gross_claims,3313534000.0,3313534000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_accident_health gross_claims,4335492000.0,4335492000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_accident_health gross_earned_premium,1920000000.0,1920305000.0,305000.0,1
+next_report,,2010,ASSINCO NL GAB nl_accident_health gross_earned_premium,2058946000.0,2058946000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_accident_health gross_earned_premium,2040814000.0,2040814000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_accident_health gross_earned_premium,2669294000.0,2669294000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_accident_health gross_earned_premium,4751504000.0,4751504000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_accident_health gross_earned_premium,4733596000.0,4733596000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_accident_health gross_earned_premium,6694621000.0,6694621000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_accident_health gross_premium,1946000000.0,1945384000.0,-616000.0,1
+next_report,,2010,ASSINCO NL GAB nl_accident_health gross_premium,2107258000.0,2107258000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_accident_health gross_premium,2033847000.0,2033847000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_accident_health gross_premium,2566295000.0,2566295000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_accident_health gross_premium,4892990000.0,4892990000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_accident_health gross_premium,4571279000.0,4571279000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_accident_health gross_premium,6628095000.0,6628095000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_bonds gross_earned_premium,157270000.0,157270000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_bonds gross_earned_premium,152825000.0,152825000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_bonds gross_premium,144503000.0,144503000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_bonds gross_premium,152825000.0,152825000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_liability gross_claims,56000000.0,55955000.0,-45000.0,1
+next_report,,2010,ASSINCO NL GAB nl_liability gross_claims,117550000.0,117550000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_liability gross_claims,214348000.0,214348000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_liability gross_claims,241580000.0,241580000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_liability gross_claims,214323000.0,214323000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_liability gross_claims,890029000.0,890029000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_liability gross_claims,107743000.0,107743000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_liability gross_earned_premium,322000000.0,321586000.0,-414000.0,1
+next_report,,2010,ASSINCO NL GAB nl_liability gross_earned_premium,281535000.0,281535000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_liability gross_earned_premium,337442000.0,337442000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_liability gross_earned_premium,453430000.0,453430000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_liability gross_earned_premium,580115000.0,580115000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_liability gross_earned_premium,916781000.0,916781000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_liability gross_earned_premium,711732000.0,711732000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_liability gross_premium,336000000.0,336335000.0,335000.0,1
+next_report,,2010,ASSINCO NL GAB nl_liability gross_premium,279790000.0,279790000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_liability gross_premium,370483000.0,370483000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_liability gross_premium,569435000.0,569435000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_liability gross_premium,609147000.0,609147000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_liability gross_premium,869272000.0,869272000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_liability gross_premium,671993000.0,671993000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_marine_aviation gross_claims,-7000000.0,-7753000.0,-753000.0,0
+next_report,,2010,ASSINCO NL GAB nl_marine_aviation gross_claims,26743000.0,26743000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_marine_aviation gross_claims,118345000.0,118345000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_marine_aviation gross_claims,-55386000.0,-55386000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_marine_aviation gross_claims,-27660000.0,-27660000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_marine_aviation gross_claims,227674000.0,227674000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_marine_aviation gross_claims,185928000.0,185928000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,1211000000.0,1211014000.0,14000.0,1
+next_report,,2010,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,1097315000.0,1097315000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,773049000.0,773049000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,1254703000.0,1254703000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,1180248000.0,1180248000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,1168404000.0,1168404000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_marine_aviation gross_earned_premium,892302000.0,892302000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_marine_aviation gross_premium,1194000000.0,1194524000.0,524000.0,1
+next_report,,2010,ASSINCO NL GAB nl_marine_aviation gross_premium,1092856000.0,1092856000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_marine_aviation gross_premium,775802000.0,775802000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_marine_aviation gross_premium,1252979000.0,1252979000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_marine_aviation gross_premium,1222448000.0,1222448000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_marine_aviation gross_premium,1069493000.0,1069493000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_marine_aviation gross_premium,861822000.0,861822000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_motor gross_claims,1937000000.0,1936869000.0,-131000.0,1
+next_report,,2010,ASSINCO NL GAB nl_motor gross_claims,2211886000.0,2211886000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_motor gross_claims,1085726000.0,1085726000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_motor gross_claims,2108115000.0,2108115000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_motor gross_claims,1906152000.0,1906152000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_motor gross_claims,1080626000.0,1080626000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_motor gross_claims,1280428000.0,1280428000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_motor gross_earned_premium,3789000000.0,3789756000.0,756000.0,1
+next_report,,2010,ASSINCO NL GAB nl_motor gross_earned_premium,4488698000.0,4488698000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_motor gross_earned_premium,4238194000.0,4238194000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_motor gross_earned_premium,5275017000.0,5275017000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_motor gross_earned_premium,5366884000.0,5366884000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_motor gross_earned_premium,4652666000.0,4652666000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_motor gross_earned_premium,4879153000.0,4879153000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_motor gross_premium,3917000000.0,3916737000.0,-263000.0,1
+next_report,,2010,ASSINCO NL GAB nl_motor gross_premium,4489849000.0,4489849000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_motor gross_premium,4030193000.0,4030193000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_motor gross_premium,5397824000.0,5397824000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_motor gross_premium,5470432000.0,5470432000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_motor gross_premium,4298707000.0,4298707000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_motor gross_premium,4788856000.0,4788856000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_other gross_claims,15000000.0,15268000.0,268000.0,1
+next_report,,2010,ASSINCO NL GAB nl_other gross_claims,19540000.0,19540000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_other gross_claims,334712000.0,334712000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_other gross_claims,-113045000.0,-113045000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_other gross_claims,66944000.0,66944000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_other gross_claims,466038000.0,466038000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_other gross_claims,201062000.0,201062000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_other gross_earned_premium,729000000.0,712521000.0,-16479000.0,0
+next_report,,2010,ASSINCO NL GAB nl_other gross_earned_premium,1089044000.0,1089044000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_other gross_earned_premium,1273213000.0,1273213000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_other gross_earned_premium,1229921000.0,1229921000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_other gross_earned_premium,1400038000.0,1400038000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_other gross_earned_premium,2404366000.0,2404366000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_other gross_earned_premium,1866814000.0,1866814000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_other gross_premium,1275000000.0,1274775000.0,-225000.0,1
+next_report,,2010,ASSINCO NL GAB nl_other gross_premium,1293160000.0,1293160000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_other gross_premium,1138732000.0,1138732000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_other gross_premium,923936000.0,923936000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_other gross_premium,1494067000.0,1494067000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_other gross_premium,2406103000.0,2406103000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_other gross_premium,1103069000.0,1103069000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_property gross_claims,1747000000.0,1747033000.0,33000.0,1
+next_report,,2010,ASSINCO NL GAB nl_property gross_claims,584727000.0,584727000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_property gross_claims,1711016000.0,1711016000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_property gross_claims,1191103000.0,1191103000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_property gross_claims,613342000.0,613342000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_property gross_claims,1775184000.0,1775184000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_property gross_claims,4855869000.0,4855869000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_property gross_earned_premium,1162000000.0,1178563000.0,16563000.0,1
+next_report,,2010,ASSINCO NL GAB nl_property gross_earned_premium,1593570000.0,1593570000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_property gross_earned_premium,1519664000.0,1519664000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_property gross_earned_premium,1801899000.0,1801899000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_property gross_earned_premium,2546631000.0,2546631000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_property gross_earned_premium,4780169000.0,4780169000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_property gross_earned_premium,3929019000.0,3929019000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_property gross_premium,1202000000.0,1202084000.0,84000.0,1
+next_report,,2010,ASSINCO NL GAB nl_property gross_premium,1616109000.0,1616109000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_property gross_premium,1638897000.0,1638897000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_property gross_premium,1688218000.0,1688218000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_property gross_premium,2913876000.0,2913876000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_property gross_premium,4422216000.0,4422216000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_property gross_premium,3508941000.0,3508941000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total admitted_assets,13553000000.0,13413235000.0,-139765000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total admitted_assets,14257017000.0,14257017000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total admitted_assets,14880501000.0,14880501000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total admitted_assets,11584122000.0,11584122000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total admitted_assets,14695695000.0,14695695000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total admitted_assets,13267404000.0,13267404000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total admitted_assets,17008379000.0,17008379000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total ceded_premium,6531213000.0,6531213000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total claims,4529563000.0,4529563000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total commission,1510000000.0,1510552000.0,552000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total commission,1731509000.0,1731509000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total commission,1596093000.0,1596093000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total commission,2156448000.0,2156448000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total commission,2634806000.0,2634806000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total commission,2684380000.0,2684380000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total commission,2833734000.0,2833734000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total gross_claims,4772000000.0,4771663000.0,-337000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total gross_claims,3970723000.0,3970723000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total gross_claims,4473268000.0,4473268000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total gross_claims,4616760000.0,4616760000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total gross_claims,5570565000.0,5570565000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total gross_claims,7753085000.0,7753084000.0,-1000.0,1
+next_report,,2017,ASSINCO NL GAB nl_total gross_claims,10966523000.0,10966523000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total gross_earned_premium,9133000000.0,9133745000.0,745000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total gross_earned_premium,10609108000.0,10609108000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total gross_earned_premium,10339647000.0,10339647000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total gross_earned_premium,12837089000.0,12837089000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total gross_earned_premium,15825421000.0,15825421000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total gross_earned_premium,18655981000.0,18655981000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total gross_earned_premium,18973641000.0,18973641000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total gross_premium,9870000000.0,9869839000.0,-161000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total gross_premium,10879022000.0,10879022000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total gross_premium,10132458000.0,10132458000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total gross_premium,12551512000.0,12551512000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total gross_premium,16602959000.0,16602959000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total gross_premium,17637069000.0,17637069000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total gross_premium,17562777000.0,17562777000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total investment_income,630000000.0,630385000.0,385000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total investment_income,563442000.0,563442000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total investment_income,738150000.0,738150000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total investment_income,686059000.0,686059000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total investment_income,784191000.0,784191000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total investment_income,951512000.0,951512000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total investment_income,500221000.0,500221000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total management_expenses,1940000000.0,1940407000.0,407000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total management_expenses,2235976000.0,2235976000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total management_expenses,2620873000.0,2620873000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total management_expenses,2522631000.0,2522631000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total management_expenses,3255330000.0,3255330000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total management_expenses,3330858000.0,3330858000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total management_expenses,3587643000.0,3587643000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total net_earned_premium,11317409000.0,11317409000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total net_premium,11031564000.0,11031564000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total regulated_liabilities,14033000000.0,14033678000.0,678000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total regulated_liabilities,13429073000.0,13429073000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total regulated_liabilities,14039904000.0,14039904000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total regulated_liabilities,13100141000.0,13100141000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total regulated_liabilities,13576903000.0,13576903000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total regulated_liabilities,13695514000.0,13695514000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total regulated_liabilities,15899001000.0,15899001000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total solvency_available,3358000000.0,3358628000.0,628000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total solvency_available,3923135000.0,3923136000.0,1000.0,1
+next_report,,2011,ASSINCO NL GAB nl_total solvency_available,4231778000.0,4231778000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total solvency_available,4744175000.0,4744175000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total solvency_available,5070304000.0,5070304000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total solvency_available,5478037000.0,5478037000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total solvency_available,13134262000.0,13114262000.0,-20000000.0,1
+next_report,,2009,ASSINCO NL GAB nl_total solvency_required,1296000000.0,1296108000.0,108000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total solvency_required,1769447000.0,1769448000.0,1000.0,1
+next_report,,2011,ASSINCO NL GAB nl_total solvency_required,1175921000.0,1175921000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total solvency_required,1742875000.0,1742875000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total solvency_required,2523099000.0,2523099000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total solvency_required,1949809000.0,1949809000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total solvency_required,1768290000.0,1768290000.0,0.0,1
+next_report,,2009,ASSINCO NL GAB nl_total underwriting_result,416000000.0,416499000.0,499000.0,1
+next_report,,2010,ASSINCO NL GAB nl_total underwriting_result,841199000.0,841199000.0,0.0,1
+next_report,,2011,ASSINCO NL GAB nl_total underwriting_result,1344109000.0,1344109000.0,0.0,1
+next_report,,2012,ASSINCO NL GAB nl_total underwriting_result,1481891000.0,1481891000.0,0.0,1
+next_report,,2013,ASSINCO NL GAB nl_total underwriting_result,865382000.0,865382000.0,0.0,1
+next_report,,2014,ASSINCO NL GAB nl_total underwriting_result,1201722000.0,1201722000.0,0.0,1
+next_report,,2017,ASSINCO NL GAB nl_total underwriting_result,819228000.0,819228000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_accident_health gross_claims,325302000.0,325302000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_accident_health gross_claims,271630000.0,271630000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_accident_health gross_claims,328679000.0,328679000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_accident_health gross_claims,1132224000.0,1132225000.0,1000.0,1
+next_report,,2013,AXA NL GAB nl_accident_health gross_claims,1287760000.0,1287760000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_accident_health gross_claims,1848476000.0,1848476000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_accident_health gross_claims,888812000.0,888812000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_accident_health gross_earned_premium,850525000.0,850525000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_accident_health gross_earned_premium,1088613000.0,1088613000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_accident_health gross_earned_premium,1426994000.0,1426994000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_accident_health gross_earned_premium,2258715000.0,2258715000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_accident_health gross_earned_premium,3675511000.0,3675511000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_accident_health gross_earned_premium,3323567000.0,3323567000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_accident_health gross_earned_premium,3060051000.0,3060051000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_accident_health gross_premium,818049000.0,818049000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_accident_health gross_premium,1044408000.0,1044408000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_accident_health gross_premium,1387652000.0,1387652000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_accident_health gross_premium,2256297000.0,2256296000.0,-1000.0,1
+next_report,,2013,AXA NL GAB nl_accident_health gross_premium,3587714000.0,3587714000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_accident_health gross_premium,3323849000.0,3323849000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_accident_health gross_premium,3055701000.0,3055701000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_liability gross_claims,223075000.0,223075000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_liability gross_claims,140538000.0,140538000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_liability gross_claims,505540000.0,505540000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_liability gross_claims,1564104000.0,1564104000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_liability gross_claims,-496693000.0,-496693000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_liability gross_claims,242177000.0,242177000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_liability gross_claims,70811000.0,70811000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_liability gross_earned_premium,644325000.0,644325000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_liability gross_earned_premium,663940000.0,663940000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_liability gross_earned_premium,684040000.0,684040000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_liability gross_earned_premium,597618000.0,597618000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_liability gross_earned_premium,1185776000.0,1185776000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_liability gross_earned_premium,793149000.0,793149000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_liability gross_earned_premium,555920000.0,555920000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_liability gross_premium,660074000.0,660074000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_liability gross_premium,684870000.0,684870000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_liability gross_premium,684040000.0,684040000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_liability gross_premium,594723000.0,594723000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_liability gross_premium,868730000.0,868730000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_liability gross_premium,775632000.0,775632000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_liability gross_premium,460110000.0,460110000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_marine_aviation gross_claims,39499000.0,39499000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_marine_aviation gross_claims,872879000.0,828355000.0,-44524000.0,0
+next_report,,2011,AXA NL GAB nl_marine_aviation gross_claims,-14060000.0,-14060000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_marine_aviation gross_claims,-196873000.0,-196873000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_marine_aviation gross_claims,659817000.0,659817000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_marine_aviation gross_claims,122918000.0,122918000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_marine_aviation gross_claims,104859000.0,104859000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_marine_aviation gross_earned_premium,1813223000.0,1813223000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_marine_aviation gross_earned_premium,2383557000.0,2326840000.0,-56717000.0,0
+next_report,,2011,AXA NL GAB nl_marine_aviation gross_earned_premium,2130304000.0,2130304000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_marine_aviation gross_earned_premium,2196754000.0,2196754000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_marine_aviation gross_earned_premium,1925555000.0,1925555000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_marine_aviation gross_earned_premium,2707158000.0,2707158000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_marine_aviation gross_earned_premium,1430624000.0,1430624000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_marine_aviation gross_premium,1803353000.0,1803353000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_marine_aviation gross_premium,2297842000.0,2241125000.0,-56717000.0,0
+next_report,,2011,AXA NL GAB nl_marine_aviation gross_premium,2079034000.0,2079034000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_marine_aviation gross_premium,2212258000.0,2212258000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_marine_aviation gross_premium,1806985000.0,1806985000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_marine_aviation gross_premium,2780388000.0,2780388000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_marine_aviation gross_premium,1743317000.0,1743317000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_motor gross_claims,26348000.0,26348000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_motor gross_claims,1268533000.0,1268533000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_motor gross_claims,1344591000.0,1344591000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_motor gross_claims,1514573000.0,1514573000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_motor gross_claims,2566429000.0,2566429000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_motor gross_claims,2187487000.0,2187487000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_motor gross_claims,493297000.0,493297000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_motor gross_earned_premium,3565023000.0,3565023000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_motor gross_earned_premium,3896360000.0,3896360000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_motor gross_earned_premium,4540138000.0,4540138000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_motor gross_earned_premium,5107079000.0,5107079000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_motor gross_earned_premium,6667295000.0,6667295000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_motor gross_earned_premium,6987130000.0,6987130000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_motor gross_earned_premium,4129769000.0,4129769000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_motor gross_premium,3713892000.0,3713892000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_motor gross_premium,4047049000.0,4047049000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_motor gross_premium,4491534000.0,4491534000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_motor gross_premium,5032156000.0,5032156000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_motor gross_premium,6689537000.0,6689537000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_motor gross_premium,6702119000.0,6702119000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_motor gross_premium,3923902000.0,3923902000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_other gross_claims,-83112000.0,-83112000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_other gross_earned_premium,1827000.0,1827000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_other gross_premium,3512000.0,3512000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_property gross_claims,4413402000.0,4413402000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_property gross_claims,648914000.0,648914000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_property gross_claims,458853000.0,458853000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_property gross_claims,424243000.0,424243000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_property gross_claims,1177081000.0,1177081000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_property gross_claims,415940000.0,415940000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_property gross_claims,1377621000.0,1377621000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_property gross_earned_premium,2118940000.0,2118940000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_property gross_earned_premium,1458037000.0,1458037000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_property gross_earned_premium,1400801000.0,1400801000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_property gross_earned_premium,1370378000.0,1370378000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_property gross_earned_premium,2028787000.0,2028787000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_property gross_earned_premium,2169040000.0,2169040000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_property gross_earned_premium,2439444000.0,2439444000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_property gross_premium,2126505000.0,2126505000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_property gross_premium,1348801000.0,1348801000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_property gross_premium,1391197000.0,1391197000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_property gross_premium,1352687000.0,1352687000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_property gross_premium,2147892000.0,2147892000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_property gross_premium,2031428000.0,2031428000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_property gross_premium,2364208000.0,2364208000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total admitted_assets,16484163000.0,15468741000.0,-1015422000.0,0
+next_report,,2010,AXA NL GAB nl_total admitted_assets,14810516000.0,14810516000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total admitted_assets,15646415000.0,15646415000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total admitted_assets,17754821000.0,17754821000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total admitted_assets,19805303000.0,19805303000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total admitted_assets,21031075000.0,21031075000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total admitted_assets,19409982000.0,19409982000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total ceded_premium,4011208000.0,4011208000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total claims,823742000.0,823742000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total commission,1172610000.0,1172610000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total commission,1352881000.0,1352881000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total commission,1479877000.0,1479877000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total commission,1879965000.0,1879965000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total commission,2074940000.0,2074940000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total commission,2663545000.0,2663545000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total commission,1565473000.0,1565473000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total gross_claims,5027625000.0,5027625000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total gross_claims,3202494000.0,3202494000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total gross_claims,2540492000.0,2540492000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total gross_claims,4438271000.0,4438271000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total gross_claims,5194394000.0,5194394000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total gross_claims,4816999000.0,4816999000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total gross_claims,2935400000.0,2935400000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total gross_earned_premium,8992036000.0,8992036000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total gross_earned_premium,9490506000.0,9490506000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total gross_earned_premium,10191823000.0,10182278000.0,-9545000.0,1
+next_report,,2012,AXA NL GAB nl_total gross_earned_premium,11530543000.0,11530543000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total gross_earned_premium,15482925000.0,15482925000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total gross_earned_premium,15980045000.0,15980045000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total gross_earned_premium,11617635000.0,11617635000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total gross_premium,9121873000.0,9121873000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total gross_premium,9422969000.0,9422969000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total gross_premium,10043003000.0,10033458000.0,-9545000.0,1
+next_report,,2012,AXA NL GAB nl_total gross_premium,11448120000.0,11448120000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total gross_premium,15100858000.0,15100858000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total gross_premium,15613416000.0,15613416000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total gross_premium,11550750000.0,11550750000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total investment_income,501616000.0,501616000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total investment_income,448997000.0,448997000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total investment_income,533022000.0,533022000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total investment_income,710336000.0,710336000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total investment_income,779632000.0,779632000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total investment_income,767775000.0,767775000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total investment_income,630788000.0,630788000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total management_expenses,3165050000.0,3165050000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total management_expenses,3565719000.0,3565719000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total management_expenses,3573661000.0,3573661000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total management_expenses,3756321000.0,3756321000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total management_expenses,3977094000.0,3977094000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total management_expenses,4076660000.0,4076660000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total management_expenses,4468159000.0,4468159000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total net_earned_premium,7755210000.0,7755210000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total net_premium,7539542000.0,7539542000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total regulated_liabilities,17043442000.0,16948191000.0,-95251000.0,1
+next_report,,2010,AXA NL GAB nl_total regulated_liabilities,13635668000.0,13635668000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total regulated_liabilities,13735499000.0,13735499000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total regulated_liabilities,15598210000.0,15598210000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total regulated_liabilities,17329619000.0,17329619000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total regulated_liabilities,17373905000.0,17373905000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total regulated_liabilities,15825960000.0,15825960000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total solvency_available,4613544000.0,4613544000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total solvency_available,9630868000.0,9630868000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total solvency_available,9959811000.0,9959811000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total solvency_available,10298585000.0,10298585000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total solvency_available,10378551000.0,10378551000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total solvency_available,9513630000.0,9513630000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total solvency_available,9342336000.0,9342336000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total solvency_required,937952000.0,937952000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total solvency_required,966371000.0,966371000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total solvency_required,1852230000.0,1852230000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total solvency_required,1461141000.0,1461141000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total solvency_required,2390681000.0,2390681000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total solvency_required,2441476000.0,2441476000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total solvency_required,1220040000.0,1220040000.0,0.0,1
+next_report,,2009,AXA NL GAB nl_total underwriting_result,1351798000.0,1351798000.0,0.0,1
+next_report,,2010,AXA NL GAB nl_total underwriting_result,1024274000.0,1024274000.0,0.0,1
+next_report,,2011,AXA NL GAB nl_total underwriting_result,805153000.0,805153000.0,0.0,1
+next_report,,2012,AXA NL GAB nl_total underwriting_result,699650000.0,699650000.0,0.0,1
+next_report,,2013,AXA NL GAB nl_total underwriting_result,1547471000.0,1547471000.0,0.0,1
+next_report,,2014,AXA NL GAB nl_total underwriting_result,1615106000.0,1615106000.0,0.0,1
+next_report,,2017,AXA NL GAB nl_total underwriting_result,1870383000.0,1870383000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB group_death claims,124265000.0,124265000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB group_death claims,45000000.0,42433000.0,-2567000.0,0
+next_report,,2012,NSIA LIFE GAB group_death claims,36856000.0,36856000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB group_death claims,9614000.0,9614000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB group_death claims,7230000.0,7230000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB group_death claims,23364000.0,23364000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB group_death gross_premium,277300000.0,277300000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB group_death gross_premium,379901000.0,390516000.0,10615000.0,0
+next_report,,2012,NSIA LIFE GAB group_death gross_premium,390372000.0,390372000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB group_death gross_premium,258855000.0,258855000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB group_death gross_premium,813168000.0,813168000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB group_death gross_premium,345539000.0,345539000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB group_life claims,163200000.0,163200000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB group_life claims,53000000.0,42433000.0,-10567000.0,0
+next_report,,2012,NSIA LIFE GAB group_life claims,36856000.0,36856000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB group_life claims,9614000.0,9614000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB group_life claims,7230000.0,7230000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB group_life claims,23364000.0,23364000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB group_life gross_premium,491811000.0,491811000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB group_life gross_premium,743343000.0,390516000.0,-352827000.0,0
+next_report,,2012,NSIA LIFE GAB group_life gross_premium,390372000.0,390372000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB group_life gross_premium,258855000.0,258855000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB group_life gross_premium,813168000.0,813168000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB group_life gross_premium,345539000.0,345539000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB individual_life claims,205685000.0,205685000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB individual_life claims,192000000.0,193253000.0,1253000.0,1
+next_report,,2012,NSIA LIFE GAB individual_life claims,306957000.0,306957000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB individual_life claims,240120000.0,240120000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB individual_life claims,279576000.0,279576000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB individual_life claims,961034000.0,961034000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB individual_life gross_premium,957252000.0,957252000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB individual_life gross_premium,1559367000.0,1547376000.0,-11991000.0,1
+next_report,,2012,NSIA LIFE GAB individual_life gross_premium,1439417000.0,1439417000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB individual_life gross_premium,551985000.0,551985000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB individual_life gross_premium,1351116000.0,1351116000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB individual_life gross_premium,1381748000.0,1381748000.0,0.0,1
+next_report,,2012,NSIA LIFE GAB investments claims,926000.0,926000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB investments claims,1358000.0,1358000.0,0.0,1
+next_report,,2012,NSIA LIFE GAB investments gross_premium,1555000.0,1555000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB investments gross_premium,18899000.0,18899000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB other_life claims,8450000.0,8450000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB other_life claims,6096000.0,6096000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB other_life gross_premium,23077000.0,23077000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB other_life gross_premium,68477000.0,68477000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB pensions claims,25000000.0,25000000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB pensions claims,12000000.0,16189000.0,4189000.0,0
+next_report,,2012,NSIA LIFE GAB pensions claims,115441000.0,115441000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB pensions claims,166355000.0,166355000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB pensions claims,414652000.0,414652000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB pensions claims,36487000.0,36487000.0,0.0,1
+next_report,,2012,NSIA LIFE GAB pensions gross_premium,282046000.0,282046000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB pensions gross_premium,200259000.0,200259000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB pensions gross_premium,294518000.0,294518000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total admitted_assets,1181260000.0,1181260000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total admitted_assets,1830037000.0,1830037000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total admitted_assets,1684000000.0,2527836000.0,843836000.0,0
+next_report,,2012,NSIA LIFE GAB total admitted_assets,3327759000.0,3327759000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total admitted_assets,3774418000.0,3815568000.0,41150000.0,1
+next_report,,2014,NSIA LIFE GAB total admitted_assets,3726512000.0,3726586000.0,74000.0,1
+next_report,,2017,NSIA LIFE GAB total admitted_assets,3321946000.0,3321946000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total ceded_premium,20827000.0,20827000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total claims,117422000.0,117422000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total claims,393886000.0,393886000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total claims,257000000.0,256845000.0,-155000.0,1
+next_report,,2012,NSIA LIFE GAB total claims,460180000.0,460180000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total claims,417448000.0,417448000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total claims,709908000.0,709908000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total claims,1026981000.0,1026981000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total commission,158282000.0,158282000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total commission,73943000.0,73943000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total commission,106000000.0,105689000.0,-311000.0,1
+next_report,,2012,NSIA LIFE GAB total commission,100606000.0,100606000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total commission,52222000.0,52222000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total commission,55479000.0,55479000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total commission,55168000.0,55168000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total gross_premium,1437743000.0,1437743000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total gross_premium,1515269000.0,1449064000.0,-66205000.0,0
+next_report,,2011,NSIA LIFE GAB total gross_premium,2302710000.0,2303720000.0,1010000.0,1
+next_report,,2012,NSIA LIFE GAB total gross_premium,2113390000.0,2113390000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total gross_premium,1029997000.0,1029997000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total gross_premium,2187361000.0,2187361000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total gross_premium,2090282000.0,2090282000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total investment_income,13940000.0,13940000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total investment_income,56423000.0,56407000.0,-16000.0,1
+next_report,,2011,NSIA LIFE GAB total investment_income,81000000.0,75114000.0,-5886000.0,0
+next_report,,2012,NSIA LIFE GAB total investment_income,94963000.0,94963000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total investment_income,129527000.0,129527000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total investment_income,121536000.0,121536000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total investment_income,151705000.0,151705000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total management_expenses,590486000.0,590486000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total management_expenses,724630000.0,725000000.0,370000.0,1
+next_report,,2011,NSIA LIFE GAB total management_expenses,782000000.0,793715000.0,11715000.0,1
+next_report,,2012,NSIA LIFE GAB total management_expenses,857019000.0,857019000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total management_expenses,886254000.0,886254000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total management_expenses,979711000.0,979711000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total management_expenses,922665000.0,922665000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total net_premium,2069455000.0,2069455000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total regulated_liabilities,1363150000.0,1363150000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total regulated_liabilities,1919274000.0,1919274000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total regulated_liabilities,1919274000.0,2920387000.0,1001113000.0,0
+next_report,,2012,NSIA LIFE GAB total regulated_liabilities,3511594000.0,3511594000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total regulated_liabilities,3314005000.0,3309867000.0,-4138000.0,1
+next_report,,2014,NSIA LIFE GAB total regulated_liabilities,4008405000.0,4008405000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total regulated_liabilities,5841940000.0,5841940000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total solvency_available,233234000.0,233245000.0,11000.0,1
+next_report,,2010,NSIA LIFE GAB total solvency_available,211709000.0,211709000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total solvency_available,407000000.0,366903000.0,-40097000.0,0
+next_report,,2012,NSIA LIFE GAB total solvency_available,546397000.0,546397000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total solvency_available,874913000.0,874913000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total solvency_available,515908000.0,515908000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total solvency_available,-675389000.0,-675389000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total solvency_required,62098000.0,62098000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total solvency_required,83114000.0,83114000.0,0.0,1
+next_report,,2011,NSIA LIFE GAB total solvency_required,113000000.0,131251000.0,18251000.0,0
+next_report,,2012,NSIA LIFE GAB total solvency_required,156034000.0,156034000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total solvency_required,150545000.0,150545000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total solvency_required,190239000.0,190239000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total solvency_required,273779000.0,273779000.0,0.0,1
+next_report,,2009,NSIA LIFE GAB total underwriting_result,-2713489000.0,-2713489000.0,0.0,1
+next_report,,2010,NSIA LIFE GAB total underwriting_result,-74706000.0,-28000000.0,46706000.0,0
+next_report,,2011,NSIA LIFE GAB total underwriting_result,116431000.0,209524000.0,93093000.0,0
+next_report,,2012,NSIA LIFE GAB total underwriting_result,199470000.0,199470000.0,0.0,1
+next_report,,2013,NSIA LIFE GAB total underwriting_result,-105557000.0,-105557000.0,0.0,1
+next_report,,2014,NSIA LIFE GAB total underwriting_result,-269686000.0,-269686000.0,0.0,1
+next_report,,2017,NSIA LIFE GAB total underwriting_result,272427000.0,272427000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_accident_health gross_claims,1651495000.0,1651495000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_accident_health gross_claims,2336333000.0,2336333000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_accident_health gross_claims,2767000000.0,2670274000.0,-96726000.0,0
+next_report,,2012,NSIA NL GAB nl_accident_health gross_claims,2532828000.0,2532828000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_accident_health gross_claims,3459843000.0,3459843000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_accident_health gross_claims,4344943000.0,4344943000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_accident_health gross_claims,1966785000.0,1966785000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_accident_health gross_earned_premium,3596713000.0,3596713000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_accident_health gross_earned_premium,3819931000.0,3748542000.0,-71389000.0,1
+next_report,,2011,NSIA NL GAB nl_accident_health gross_earned_premium,4100000000.0,4036932000.0,-63068000.0,1
+next_report,,2012,NSIA NL GAB nl_accident_health gross_earned_premium,4092835000.0,4092835000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_accident_health gross_earned_premium,4130059000.0,4130059000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_accident_health gross_earned_premium,6264005000.0,6264005000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_accident_health gross_earned_premium,2260451000.0,2260451000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_accident_health gross_premium,3532306000.0,3532306000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_accident_health gross_premium,3858134000.0,3858134000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_accident_health gross_premium,4179000000.0,4178717000.0,-283000.0,1
+next_report,,2012,NSIA NL GAB nl_accident_health gross_premium,3944107000.0,3944107000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_accident_health gross_premium,4066873000.0,4066873000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_accident_health gross_premium,6264005000.0,6264005000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_accident_health gross_premium,2259492000.0,2259492000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_liability gross_claims,190566000.0,190566000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_liability gross_claims,289503000.0,289503000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_liability gross_claims,187000000.0,230246000.0,43246000.0,0
+next_report,,2012,NSIA NL GAB nl_liability gross_claims,320470000.0,320470000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_liability gross_claims,263390000.0,263390000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_liability gross_claims,292190000.0,292190000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_liability gross_claims,229559000.0,229559000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_liability gross_earned_premium,1227104000.0,1227104000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_liability gross_earned_premium,1317535000.0,1317535000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_liability gross_earned_premium,1378000000.0,1435418000.0,57418000.0,0
+next_report,,2012,NSIA NL GAB nl_liability gross_earned_premium,1237457000.0,1237457000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_liability gross_earned_premium,1442338000.0,1442338000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_liability gross_earned_premium,869629000.0,869629000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_liability gross_earned_premium,618638000.0,618638000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_liability gross_premium,1239377000.0,1239377000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_liability gross_premium,1318160000.0,1318160000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_liability gross_premium,1407000000.0,1406554000.0,-446000.0,1
+next_report,,2012,NSIA NL GAB nl_liability gross_premium,1221903000.0,1221903000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_liability gross_premium,1874207000.0,1874207000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_liability gross_premium,869629000.0,869629000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_liability gross_premium,468162000.0,468162000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_marine_aviation gross_claims,85448000.0,85448000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_marine_aviation gross_claims,79722000.0,79722000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_marine_aviation gross_claims,180000000.0,202490000.0,22490000.0,0
+next_report,,2012,NSIA NL GAB nl_marine_aviation gross_claims,-45147000.0,-45147000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_marine_aviation gross_claims,184774000.0,184774000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_marine_aviation gross_claims,369873000.0,369873000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_marine_aviation gross_claims,-129758000.0,-129758000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_marine_aviation gross_earned_premium,739935000.0,739935000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_marine_aviation gross_earned_premium,1043925000.0,1043925000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_marine_aviation gross_earned_premium,1021000000.0,939330000.0,-81670000.0,0
+next_report,,2012,NSIA NL GAB nl_marine_aviation gross_earned_premium,896652000.0,896652000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_marine_aviation gross_earned_premium,1313723000.0,1313723000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_marine_aviation gross_earned_premium,987231000.0,987231000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_marine_aviation gross_earned_premium,303017000.0,303017000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_marine_aviation gross_premium,812662000.0,812662000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_marine_aviation gross_premium,973785000.0,973785000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_marine_aviation gross_premium,980000000.0,980270000.0,270000.0,1
+next_report,,2012,NSIA NL GAB nl_marine_aviation gross_premium,1015763000.0,1015763000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_marine_aviation gross_premium,1173746000.0,1173746000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_marine_aviation gross_premium,987231000.0,987231000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_marine_aviation gross_premium,290100000.0,290100000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_motor gross_claims,1858415000.0,1858415000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_motor gross_claims,1405918000.0,1405918000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_motor gross_claims,1910000000.0,2628568000.0,718568000.0,0
+next_report,,2012,NSIA NL GAB nl_motor gross_claims,2478361000.0,2478361000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_motor gross_claims,2925190000.0,2925190000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_motor gross_claims,2668186000.0,2668186000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_motor gross_claims,2358150000.0,2358150000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_motor gross_earned_premium,4892208000.0,4892208000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_motor gross_earned_premium,6254999000.0,6254999000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_motor gross_earned_premium,7047000000.0,6697765000.0,-349235000.0,0
+next_report,,2012,NSIA NL GAB nl_motor gross_earned_premium,6701124000.0,6701124000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_motor gross_earned_premium,7249482000.0,7249482000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_motor gross_earned_premium,7920496000.0,7920496000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_motor gross_earned_premium,4545373000.0,4545373000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_motor gross_premium,4843766000.0,4843766000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_motor gross_premium,6397021000.0,6397021000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_motor gross_premium,6872000000.0,6872488000.0,488000.0,1
+next_report,,2012,NSIA NL GAB nl_motor gross_premium,6809677000.0,6809677000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_motor gross_premium,7231934000.0,7231934000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_motor gross_premium,7920496000.0,7920496000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_motor gross_premium,4466430000.0,4466430000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_other gross_claims,118148000.0,118148000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_other gross_claims,-24607000.0,-24607000.0,0.0,1
+next_report,,2012,NSIA NL GAB nl_other gross_claims,-33125000.0,-33125000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_other gross_claims,127007000.0,127007000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_other gross_claims,408156000.0,408460000.0,304000.0,1
+next_report,,2017,NSIA NL GAB nl_other gross_claims,203608000.0,203608000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_other gross_earned_premium,593912000.0,593912000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_other gross_earned_premium,676842000.0,676842000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_other gross_earned_premium,693000000.0,616431000.0,-76569000.0,0
+next_report,,2012,NSIA NL GAB nl_other gross_earned_premium,608091000.0,608091000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_other gross_earned_premium,758386000.0,758386000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_other gross_earned_premium,450231000.0,450231000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_other gross_premium,593379000.0,593379000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_other gross_premium,686751000.0,686751000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_other gross_premium,655000000.0,654939000.0,-61000.0,1
+next_report,,2012,NSIA NL GAB nl_other gross_premium,645971000.0,645971000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_other gross_premium,801401000.0,801401000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_other gross_premium,226229000.0,226229000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_property gross_claims,2246667000.0,2246667000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_property gross_claims,1110887000.0,1110887000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_property gross_claims,627000000.0,638553000.0,11553000.0,1
+next_report,,2012,NSIA NL GAB nl_property gross_claims,2089749000.0,2089749000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_property gross_claims,1020232000.0,1020232000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_property gross_claims,357112000.0,357112000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_property gross_claims,-51984000.0,-51984000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_property gross_earned_premium,2078869000.0,2078869000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_property gross_earned_premium,2726212000.0,2726212000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_property gross_earned_premium,675716000.0,3363208000.0,2687492000.0,0
+next_report,,2012,NSIA NL GAB nl_property gross_earned_premium,3186031000.0,3186031000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_property gross_earned_premium,3316501000.0,3316501000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_property gross_earned_premium,5171586000.0,5171586000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_property gross_earned_premium,1907171000.0,1907171000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_property gross_premium,2028967000.0,2028967000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_property gross_premium,2653857000.0,2653857000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_property gross_premium,3376000000.0,3375941000.0,-59000.0,1
+next_report,,2012,NSIA NL GAB nl_property gross_premium,3382527000.0,3382527000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_property gross_premium,3508276000.0,3508276000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_property gross_premium,5171586000.0,5171586000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_property gross_premium,1114253000.0,1114253000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total admitted_assets,7361684000.0,7361684000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total admitted_assets,9011890000.0,8735124000.0,-276766000.0,0
+next_report,,2011,NSIA NL GAB nl_total admitted_assets,8964000000.0,10324905000.0,1360905000.0,0
+next_report,,2012,NSIA NL GAB nl_total admitted_assets,10727583000.0,10762426000.0,34843000.0,1
+next_report,,2013,NSIA NL GAB nl_total admitted_assets,14043043000.0,14043043000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total admitted_assets,14988706000.0,14957755000.0,-30951000.0,1
+next_report,,2017,NSIA NL GAB nl_total admitted_assets,9997092000.0,9997092000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total ceded_premium,1830154000.0,1830154000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total claims,3372271000.0,3372271000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total commission,2251636000.0,2251636000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total commission,2832480000.0,2832480000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_total commission,2819000000.0,2819348000.0,348000.0,1
+next_report,,2012,NSIA NL GAB nl_total commission,2673307000.0,2673307000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total commission,2673846000.0,2673846000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total commission,3200055000.0,3200055000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total commission,1398717000.0,1398717000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total gross_claims,6150739000.0,6150739000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total gross_claims,5197757000.0,5197756000.0,-1000.0,1
+next_report,,2011,NSIA NL GAB nl_total gross_claims,5671000000.0,6370132000.0,699132000.0,0
+next_report,,2012,NSIA NL GAB nl_total gross_claims,7343136000.0,7343136000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total gross_claims,7980436000.0,7980436000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total gross_claims,8440460000.0,8440764000.0,304000.0,1
+next_report,,2017,NSIA NL GAB nl_total gross_claims,4576360000.0,4576360000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total gross_earned_premium,13128740000.0,13128740000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total gross_earned_premium,15839445000.0,15768055000.0,-71390000.0,1
+next_report,,2011,NSIA NL GAB nl_total gross_earned_premium,14914716000.0,17089085000.0,2174369000.0,0
+next_report,,2012,NSIA NL GAB nl_total gross_earned_premium,16722189000.0,16722189000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total gross_earned_premium,18210489000.0,18210489000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total gross_earned_premium,21212947000.0,21212947000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total gross_earned_premium,10084881000.0,10084881000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total gross_premium,13050458000.0,13050458000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total gross_premium,15887709000.0,15887709000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_total gross_premium,17469000000.0,17468910000.0,-90000.0,1
+next_report,,2012,NSIA NL GAB nl_total gross_premium,17019950000.0,17019950000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total gross_premium,18656437000.0,18656437000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total gross_premium,21212947000.0,21212947000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total gross_premium,8824667000.0,8824667000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total investment_income,314158000.0,314158000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total investment_income,276018000.0,336734000.0,60716000.0,0
+next_report,,2011,NSIA NL GAB nl_total investment_income,716000000.0,666704000.0,-49296000.0,0
+next_report,,2012,NSIA NL GAB nl_total investment_income,378502000.0,378502000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total investment_income,251296000.0,251296000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total investment_income,491716000.0,491716000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total investment_income,3121000.0,3121000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total management_expenses,2841458000.0,2841458000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total management_expenses,2985403000.0,2985000000.0,-403000.0,1
+next_report,,2011,NSIA NL GAB nl_total management_expenses,3014000000.0,2991009000.0,-22991000.0,1
+next_report,,2012,NSIA NL GAB nl_total management_expenses,3316782000.0,3316782000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total management_expenses,3636297000.0,3636297000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total management_expenses,4149643000.0,4149643000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total management_expenses,3176722000.0,3176722000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total net_earned_premium,7228838000.0,7228838000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total net_premium,6994513000.0,6994513000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total regulated_liabilities,10380204000.0,10380204000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total regulated_liabilities,7917731000.0,7917731000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_total regulated_liabilities,6811000000.0,8648795000.0,1837795000.0,0
+next_report,,2012,NSIA NL GAB nl_total regulated_liabilities,10166606000.0,10166606000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total regulated_liabilities,12205786000.0,12205786000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total regulated_liabilities,11858971000.0,11858971000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total regulated_liabilities,8737099000.0,8737099000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total solvency_available,4289381000.0,4552296000.0,262915000.0,0
+next_report,,2010,NSIA NL GAB nl_total solvency_available,5498627000.0,5498627000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_total solvency_available,5552000000.0,5678186000.0,126186000.0,0
+next_report,,2012,NSIA NL GAB nl_total solvency_available,6108804000.0,6108804000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total solvency_available,7089030000.0,7089030000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total solvency_available,8751650000.0,7592661000.0,-1158989000.0,0
+next_report,,2017,NSIA NL GAB nl_total solvency_available,2834811000.0,2834811000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total solvency_required,1488678000.0,1559391000.0,70713000.0,0
+next_report,,2010,NSIA NL GAB nl_total solvency_required,2887803000.0,2887803000.0,0.0,1
+next_report,,2011,NSIA NL GAB nl_total solvency_required,3098000000.0,3028498000.0,-69502000.0,0
+next_report,,2012,NSIA NL GAB nl_total solvency_required,2362453000.0,2362453000.0,0.0,1
+next_report,,2013,NSIA NL GAB nl_total solvency_required,2911357000.0,3078961000.0,167604000.0,0
+next_report,,2014,NSIA NL GAB nl_total solvency_required,3750044000.0,3750044000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total solvency_required,1436515000.0,1436515000.0,0.0,1
+next_report,,2009,NSIA NL GAB nl_total underwriting_result,804883000.0,804883000.0,0.0,1
+next_report,,2010,NSIA NL GAB nl_total underwriting_result,1961886000.0,1450000000.0,-511886000.0,0
+next_report,,2011,NSIA NL GAB nl_total underwriting_result,1404000000.0,2407656000.0,1003656000.0,0
+next_report,,2012,NSIA NL GAB nl_total underwriting_result,1491953000.0,4442226000.0,2950273000.0,0
+next_report,,2013,NSIA NL GAB nl_total underwriting_result,-171271000.0,-171271000.0,0.0,1
+next_report,,2014,NSIA NL GAB nl_total underwriting_result,2081719000.0,2081719000.0,0.0,1
+next_report,,2017,NSIA NL GAB nl_total underwriting_result,-707106000.0,-707106000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB group_death claims,112627000.0,112627000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB group_death claims,420407000.0,420407000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB group_death claims,213407000.0,213407000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB group_death claims,249306000.0,249306000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB group_death claims,234887000.0,303190000.0,68303000.0,0
+next_report,,2014,OGAR LIFE GAB group_death claims,159631000.0,159631000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB group_death claims,677671000.0,677671000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB group_death gross_premium,2177753000.0,2195074000.0,17321000.0,1
+next_report,,2010,OGAR LIFE GAB group_death gross_premium,2406730000.0,2406730000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB group_death gross_premium,2219203000.0,2219203000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB group_death gross_premium,2683437000.0,2683437000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB group_death gross_premium,2403105000.0,2291549000.0,-111556000.0,0
+next_report,,2014,OGAR LIFE GAB group_death gross_premium,2396990000.0,2396990000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB group_death gross_premium,2661653000.0,2661653000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB group_life claims,115627000.0,115627000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB group_life claims,423534000.0,423534000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB group_life claims,213407000.0,213407000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB group_life claims,249306000.0,249306000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB group_life claims,234887000.0,538077000.0,303190000.0,0
+next_report,,2014,OGAR LIFE GAB group_life claims,159631000.0,159631000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB group_life claims,677671000.0,677671000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB group_life gross_premium,2221079000.0,2238542000.0,17463000.0,1
+next_report,,2010,OGAR LIFE GAB group_life gross_premium,2506303000.0,2506303000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB group_life gross_premium,2288028000.0,2219203000.0,-68825000.0,0
+next_report,,2012,OGAR LIFE GAB group_life gross_premium,2683437000.0,2683437000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB group_life gross_premium,2403105000.0,7058820000.0,4655715000.0,0
+next_report,,2014,OGAR LIFE GAB group_life gross_premium,2396990000.0,2396990000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB group_life gross_premium,2661653000.0,2661653000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB individual_life claims,4078000.0,4078000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB individual_life claims,4477000.0,4477000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB individual_life claims,21630000.0,21630000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB individual_life claims,9947000.0,2093739000.0,2083792000.0,0
+next_report,,2014,OGAR LIFE GAB individual_life claims,6159000.0,6159000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB individual_life claims,64293000.0,64293000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB individual_life gross_premium,181213000.0,226633000.0,45420000.0,0
+next_report,,2010,OGAR LIFE GAB individual_life gross_premium,304244000.0,304244000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB individual_life gross_premium,389569000.0,458394000.0,68825000.0,0
+next_report,,2012,OGAR LIFE GAB individual_life gross_premium,253346000.0,253346000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB individual_life gross_premium,237437000.0,2512588000.0,2275151000.0,0
+next_report,,2014,OGAR LIFE GAB individual_life gross_premium,131639000.0,131639000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB individual_life gross_premium,180212000.0,180212000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB investments claims,2911813000.0,2083237000.0,-828576000.0,0
+next_report,,2010,OGAR LIFE GAB investments claims,2638345000.0,2638345000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB investments claims,1703062000.0,1703062000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB investments claims,2961412000.0,2961412000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB investments claims,3209833000.0,3209833000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB investments claims,4786893000.0,4786893000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB investments gross_premium,4491991000.0,2722485000.0,-1769506000.0,0
+next_report,,2010,OGAR LIFE GAB investments gross_premium,2496330000.0,2496330000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB investments gross_premium,5292207000.0,5292207000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB investments gross_premium,4911071000.0,4911071000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB investments gross_premium,6017717000.0,6017717000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB investments gross_premium,6975576000.0,6975576000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB pensions claims,522961000.0,522961000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB pensions gross_premium,1628331000.0,1628331000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total admitted_assets,19472683000.0,19472683000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB total admitted_assets,21070043000.0,21070043000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total admitted_assets,26808283000.0,26808292000.0,9000.0,1
+next_report,,2012,OGAR LIFE GAB total admitted_assets,33949991000.0,33949991000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total admitted_assets,37066751000.0,37066751000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total admitted_assets,39901373000.0,39901373000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total admitted_assets,40129301000.0,40129301000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total ceded_premium,391665000.0,391665000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total claims,3027440000.0,3027440000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB total claims,3588918000.0,3588918000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total claims,1920946000.0,1920946000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total claims,3232348000.0,3232348000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total claims,2639416000.0,2631816000.0,-7600000.0,1
+next_report,,2014,OGAR LIFE GAB total claims,3375623000.0,3375623000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total claims,5528857000.0,5528857000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total commission,217128000.0,217128000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB total commission,217439000.0,217439000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total commission,236764000.0,236764000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total commission,215399000.0,215399000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total commission,203159000.0,203159000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total commission,119101000.0,119101000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total commission,309267000.0,309267000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total gross_premium,6894283000.0,6957166000.0,62883000.0,1
+next_report,,2010,OGAR LIFE GAB total gross_premium,6935208000.0,6935208000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total gross_premium,7969803000.0,7969804000.0,1000.0,1
+next_report,,2012,OGAR LIFE GAB total gross_premium,7847854000.0,7847854000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total gross_premium,9571409000.0,9571408000.0,-1000.0,1
+next_report,,2014,OGAR LIFE GAB total gross_premium,8546346000.0,8546346000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total gross_premium,9817441000.0,9817441000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total investment_income,760089000.0,760089000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB total investment_income,826372000.0,826372000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total investment_income,1198108000.0,1198108000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total investment_income,1393579000.0,1380189000.0,-13390000.0,1
+next_report,,2013,OGAR LIFE GAB total investment_income,1527585000.0,1527585000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total investment_income,1693670000.0,1693670000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total investment_income,1364865000.0,1364865000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total management_expenses,1249269000.0,1179697000.0,-69572000.0,0
+next_report,,2010,OGAR LIFE GAB total management_expenses,1637218000.0,1637218000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total management_expenses,1821968000.0,1821968000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total management_expenses,1756670000.0,1756670000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total management_expenses,1822595000.0,1726881000.0,-95714000.0,0
+next_report,,2014,OGAR LIFE GAB total management_expenses,2060383000.0,2060383000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total management_expenses,2398501000.0,2398501000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total net_premium,9425776000.0,9425776000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total regulated_liabilities,18232785000.0,18338731000.0,105946000.0,1
+next_report,,2010,OGAR LIFE GAB total regulated_liabilities,19272478000.0,19272478000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total regulated_liabilities,23280176000.0,23280176000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total regulated_liabilities,25825111000.0,25825111000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total regulated_liabilities,30489870000.0,30489870000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total regulated_liabilities,33098208000.0,33098208000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total regulated_liabilities,37333730000.0,37333730000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total solvency_available,1960093000.0,2160093000.0,200000000.0,0
+next_report,,2010,OGAR LIFE GAB total solvency_available,2580339000.0,2580349000.0,10000.0,1
+next_report,,2011,OGAR LIFE GAB total solvency_available,2639690000.0,2639690000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total solvency_available,8096756000.0,8096756000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total solvency_available,5858943000.0,5858943000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total solvency_available,5521176000.0,5521176000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total solvency_available,6632676000.0,6632676000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total solvency_required,810285000.0,814810000.0,4525000.0,1
+next_report,,2010,OGAR LIFE GAB total solvency_required,882174000.0,875048000.0,-7126000.0,1
+next_report,,2011,OGAR LIFE GAB total solvency_required,1068549000.0,1068549000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total solvency_required,1187425000.0,1187425000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total solvency_required,1406255000.0,1406255000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total solvency_required,1567765000.0,1567765000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total solvency_required,1865599000.0,1865599000.0,0.0,1
+next_report,,2009,OGAR LIFE GAB total underwriting_result,1044302000.0,1044302000.0,0.0,1
+next_report,,2010,OGAR LIFE GAB total underwriting_result,1029301000.0,1029301000.0,0.0,1
+next_report,,2011,OGAR LIFE GAB total underwriting_result,1111052000.0,1111052000.0,0.0,1
+next_report,,2012,OGAR LIFE GAB total underwriting_result,999054000.0,999054000.0,0.0,1
+next_report,,2013,OGAR LIFE GAB total underwriting_result,1462888000.0,1462888000.0,0.0,1
+next_report,,2014,OGAR LIFE GAB total underwriting_result,1724358000.0,1724358000.0,0.0,1
+next_report,,2017,OGAR LIFE GAB total underwriting_result,300045000.0,300045000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_accident_health gross_claims,2885402000.0,2885402000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_accident_health gross_claims,2394091000.0,2394091000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_accident_health gross_claims,2750953000.0,2750953000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_accident_health gross_claims,2387391000.0,2387391000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_accident_health gross_claims,1765486000.0,1765486000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_accident_health gross_claims,2033157000.0,2033157000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_accident_health gross_claims,3357806000.0,3357806000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_accident_health gross_earned_premium,3839616000.0,3839616000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_accident_health gross_earned_premium,4661254000.0,4661254000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_accident_health gross_earned_premium,4469295000.0,4469296000.0,1000.0,1
+next_report,,2012,OGAR NL GAB nl_accident_health gross_earned_premium,4231836000.0,4231836000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_accident_health gross_earned_premium,3374572000.0,3374572000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_accident_health gross_earned_premium,4729072000.0,4729072000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_accident_health gross_earned_premium,4654251000.0,4654251000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_accident_health gross_premium,3926496000.0,3926496000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_accident_health gross_premium,4749594000.0,4749594000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_accident_health gross_premium,4395737000.0,4395737000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_accident_health gross_premium,4216949000.0,4216949000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_accident_health gross_premium,3529742000.0,3529742000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_accident_health gross_premium,4449906000.0,4449906000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_accident_health gross_premium,4506840000.0,4506840000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_liability gross_claims,858510000.0,858510000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_liability gross_claims,569031000.0,569031000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_liability gross_claims,443375000.0,443375000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_liability gross_claims,-311336000.0,-311336000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_liability gross_claims,154244000.0,154244000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_liability gross_claims,49631000.0,49631000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_liability gross_claims,128950000.0,128950000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_liability gross_earned_premium,514364000.0,514364000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_liability gross_earned_premium,430009000.0,430009000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_liability gross_earned_premium,515087000.0,515087000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_liability gross_earned_premium,500474000.0,500474000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_liability gross_earned_premium,411775000.0,411775000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_liability gross_earned_premium,454495000.0,454495000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_liability gross_earned_premium,313021000.0,313021000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_liability gross_premium,542476000.0,542476000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_liability gross_premium,418090000.0,418090000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_liability gross_premium,654397000.0,654397000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_liability gross_premium,382764000.0,382764000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_liability gross_premium,441218000.0,441218000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_liability gross_premium,431155000.0,431155000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_liability gross_premium,322039000.0,322039000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_marine_aviation gross_claims,226029000.0,226029000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_marine_aviation gross_claims,280546000.0,280546000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_marine_aviation gross_claims,-70627000.0,-70627000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_marine_aviation gross_claims,146026000.0,146026000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_marine_aviation gross_claims,369292000.0,369292000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_marine_aviation gross_claims,260484000.0,260484000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_marine_aviation gross_claims,-536745000.0,-536745000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_marine_aviation gross_earned_premium,11092493000.0,11092493000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_marine_aviation gross_earned_premium,11897107000.0,11897107000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_marine_aviation gross_earned_premium,12771260000.0,12771260000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_marine_aviation gross_earned_premium,13525253000.0,13525253000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_marine_aviation gross_earned_premium,14425338000.0,14425338000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_marine_aviation gross_earned_premium,13555052000.0,13555052000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_marine_aviation gross_earned_premium,10113909000.0,10113909000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_marine_aviation gross_premium,11150111000.0,11150111000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_marine_aviation gross_premium,11907303000.0,11907303000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_marine_aviation gross_premium,12790708000.0,12790708000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_marine_aviation gross_premium,13486729000.0,13486729000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_marine_aviation gross_premium,14405610000.0,14405610000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_marine_aviation gross_premium,13744202000.0,13744202000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_marine_aviation gross_premium,10070406000.0,10070406000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_motor gross_claims,252156000.0,252156000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_motor gross_claims,1307841000.0,1307841000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_motor gross_claims,1923045000.0,1923045000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_motor gross_claims,1373075000.0,1373075000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_motor gross_claims,850171000.0,850171000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_motor gross_claims,2268633000.0,2268633000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_motor gross_claims,1412765000.0,1412765000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_motor gross_earned_premium,4129624000.0,4129624000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_motor gross_earned_premium,3685976000.0,3685976000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_motor gross_earned_premium,4651421000.0,4651421000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_motor gross_earned_premium,4699323000.0,4699323000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_motor gross_earned_premium,5332793000.0,5332793000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_motor gross_earned_premium,6157807000.0,6157807000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_motor gross_earned_premium,3559610000.0,3559610000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_motor gross_premium,4151136000.0,4151136000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_motor gross_premium,3661920000.0,3661920000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_motor gross_premium,5037964000.0,5037964000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_motor gross_premium,5300952000.0,5300952000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_motor gross_premium,5262263000.0,5262263000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_motor gross_premium,6042288000.0,6042288000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_motor gross_premium,3423723000.0,3423723000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_other gross_claims,99338000.0,99338000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_other gross_claims,-66704000.0,-66704000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_other gross_claims,64863000.0,64863000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_other gross_claims,29062000.0,29062000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_other gross_claims,95289000.0,95289000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_other gross_claims,661252000.0,661252000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_other gross_claims,88306000.0,88306000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_other gross_earned_premium,502169000.0,502169000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_other gross_earned_premium,353548000.0,353548000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_other gross_earned_premium,400845000.0,400845000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_other gross_earned_premium,375280000.0,375280000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_other gross_earned_premium,281736000.0,281736000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_other gross_earned_premium,321274000.0,321274000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_other gross_earned_premium,257131000.0,257131000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_other gross_premium,513850000.0,513850000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_other gross_premium,335757000.0,335757000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_other gross_premium,415537000.0,415537000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_other gross_premium,364761000.0,364761000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_other gross_premium,290775000.0,290775000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_other gross_premium,321454000.0,321454000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_other gross_premium,257969000.0,257969000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_property gross_claims,6590969000.0,6590969000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_property gross_claims,-602628000.0,-602628000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_property gross_claims,497364000.0,497365000.0,1000.0,1
+next_report,,2012,OGAR NL GAB nl_property gross_claims,1068207000.0,1068207000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_property gross_claims,3491445000.0,3491445000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_property gross_claims,-257238000.0,-257238000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_property gross_claims,847129000.0,847129000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_property gross_earned_premium,3875990000.0,3875990000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_property gross_earned_premium,3580423000.0,3580423000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_property gross_earned_premium,3791383000.0,3791383000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_property gross_earned_premium,4909427000.0,4909427000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_property gross_earned_premium,4417705000.0,4417705000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_property gross_earned_premium,5257880000.0,5257880000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_property gross_earned_premium,2610559000.0,2610559000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_property gross_premium,3860050000.0,3860050000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_property gross_premium,3629922000.0,3629922000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_property gross_premium,3753341000.0,3753341000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_property gross_premium,4987982000.0,4987982000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_property gross_premium,4492746000.0,4492746000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_property gross_premium,5085539000.0,5085539000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_property gross_premium,2585515000.0,2585515000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total admitted_assets,13926744000.0,13926744000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total admitted_assets,14698416000.0,14698416000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total admitted_assets,22134284000.0,22134284000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total admitted_assets,23624535000.0,23624535000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total admitted_assets,25346224000.0,25346224000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total admitted_assets,25869289000.0,25869289000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total admitted_assets,21504791000.0,21504791000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total ceded_premium,12133189000.0,12133189000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total claims,1163343000.0,1163343000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total commission,2879474000.0,2879474000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total commission,2743245000.0,2743245000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total commission,2792380000.0,2792380000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total commission,3234453000.0,3234453000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total commission,2870344000.0,2870344000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total commission,3230989000.0,3230989000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total commission,2119640000.0,2119640000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total gross_claims,10912404000.0,10912404000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total gross_claims,3882177000.0,3882177000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total gross_claims,5608974000.0,5608974000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total gross_claims,4692425000.0,4692425000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total gross_claims,6725927000.0,6725927000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total gross_claims,5015919000.0,5015919000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total gross_claims,5298212000.0,5298212000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total gross_earned_premium,23954256000.0,23954256000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total gross_earned_premium,24608317000.0,24608317000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total gross_earned_premium,26599291000.0,26599292000.0,1000.0,1
+next_report,,2012,OGAR NL GAB nl_total gross_earned_premium,28241593000.0,28241593000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total gross_earned_premium,28243919000.0,28243919000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total gross_earned_premium,30475581000.0,30475581000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total gross_earned_premium,21508482000.0,21508482000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total gross_premium,24144119000.0,24144119000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total gross_premium,24702586000.0,24702586000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total gross_premium,27047684000.0,27047684000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total gross_premium,28740137000.0,28740137000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total gross_premium,28422354000.0,28422354000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total gross_premium,30074544000.0,30074544000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total gross_premium,21166492000.0,21166492000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total investment_income,845094000.0,845094000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total investment_income,461594000.0,461594000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total investment_income,934706000.0,934706000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total investment_income,988308000.0,988308000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total investment_income,1717339000.0,1717896000.0,557000.0,1
+next_report,,2014,OGAR NL GAB nl_total investment_income,1591472000.0,1591472000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total investment_income,664876000.0,664876000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total management_expenses,4632901000.0,4632901000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total management_expenses,4067226000.0,4067226000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total management_expenses,4111603000.0,4111603000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total management_expenses,4444753000.0,4444753000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total management_expenses,4590728000.0,4590728000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total management_expenses,4926608000.0,4926608000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total management_expenses,4876802000.0,4876802000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total net_earned_premium,9626377000.0,9626377000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total net_premium,9033303000.0,9033303000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total regulated_liabilities,15208793000.0,15208793000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total regulated_liabilities,12963441000.0,12963441000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total regulated_liabilities,14449604000.0,14449604000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total regulated_liabilities,13994689000.0,13994689000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total regulated_liabilities,14781209000.0,14781209000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total regulated_liabilities,17315281000.0,17315281000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total regulated_liabilities,14039586000.0,14039586000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total solvency_available,1386250000.0,1386250000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total solvency_available,2482030000.0,2482030000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total solvency_available,3683489000.0,3683489000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total solvency_available,8064822000.0,8064822000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total solvency_available,6621131000.0,6621131000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total solvency_available,9497417000.0,9497417000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total solvency_available,7464700000.0,7464700000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total solvency_required,1399057000.0,1399057000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total solvency_required,2654923000.0,2654923000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total solvency_required,2641483000.0,2639942000.0,-1541000.0,1
+next_report,,2012,OGAR NL GAB nl_total solvency_required,2450477000.0,2450477000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total solvency_required,2124685000.0,2124685000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total solvency_required,3508393000.0,3508393000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total solvency_required,2116649000.0,2116649000.0,0.0,1
+next_report,,2009,OGAR NL GAB nl_total underwriting_result,-78185000.0,-78185000.0,0.0,1
+next_report,,2010,OGAR NL GAB nl_total underwriting_result,1385086000.0,1385086000.0,0.0,1
+next_report,,2011,OGAR NL GAB nl_total underwriting_result,1678886000.0,1678886000.0,0.0,1
+next_report,,2012,OGAR NL GAB nl_total underwriting_result,1835329000.0,1835329000.0,0.0,1
+next_report,,2013,OGAR NL GAB nl_total underwriting_result,2612073000.0,2612073000.0,0.0,1
+next_report,,2014,OGAR NL GAB nl_total underwriting_result,3171319000.0,3171319000.0,0.0,1
+next_report,,2017,OGAR NL GAB nl_total underwriting_result,2154731000.0,2154731000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB group_death claims,68152000.0,68152000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB group_death gross_premium,83062000.0,83062000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB group_life claims,68152000.0,68152000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB group_life gross_premium,83062000.0,83062000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB individual_life gross_premium,5174000.0,5174000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB investments gross_premium,5005000.0,5005000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total admitted_assets,606587000.0,606587000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total ceded_premium,39190000.0,39190000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total claims,68152000.0,68152000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total commission,3807000.0,3807000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total gross_premium,93241000.0,93241000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total investment_income,0.0,0.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total management_expenses,122606000.0,122606000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total net_premium,54051000.0,54051000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total regulated_liabilities,61683000.0,61683000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total solvency_available,777209000.0,777209000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total solvency_required,568000.0,568000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ LIFE GAB total underwriting_result,-109368000.0,-109368000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_accident_health gross_claims,2129415000.0,2129415000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_accident_health gross_claims,2107257000.0,2107257000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_accident_health gross_claims,4531137000.0,4531137000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_accident_health gross_claims,3983319000.0,3983319000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_accident_health gross_claims,828845000.0,828845000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,962372000.0,962372000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,2350942000.0,2349472000.0,-1470000.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,3672285000.0,3672285000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,3588369000.0,3588369000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,5459688000.0,5459688000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,4904551000.0,4904551000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_accident_health gross_earned_premium,1204690000.0,1204690000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,1035515000.0,1035515000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,2254724000.0,2254724000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,3560269000.0,3560269000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,3448729000.0,3448729000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,5797380000.0,5797380000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,4313537000.0,4313537000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_accident_health gross_premium,1214426000.0,1214426000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_liability gross_claims,38685000.0,38685000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_liability gross_claims,71497000.0,71497000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_liability gross_claims,37993000.0,37993000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_liability gross_claims,4987000.0,4987000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_liability gross_claims,122636000.0,122636000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,191350000.0,191350000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,752980000.0,716593000.0,-36387000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,997515000.0,997515000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,1355123000.0,1355123000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,1390614000.0,1390614000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,2826984000.0,2826984000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_liability gross_earned_premium,1373421000.0,1373421000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_liability gross_premium,195645000.0,195645000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_liability gross_premium,817239000.0,816989000.0,-250000.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_liability gross_premium,985014000.0,985015000.0,1000.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_liability gross_premium,1289032000.0,1289032000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_liability gross_premium,1507457000.0,1507457000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_liability gross_premium,2772324000.0,2772324000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_liability gross_premium,1343289000.0,1343289000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_marine_aviation gross_claims,109986000.0,109986000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_marine_aviation gross_claims,72258000.0,72258000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_marine_aviation gross_claims,247160000.0,247160000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_marine_aviation gross_claims,58944000.0,58944000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_marine_aviation gross_claims,142649000.0,142649000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,916172000.0,916172000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,1108072000.0,1040091000.0,-67981000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,2650051000.0,2650051000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,2364330000.0,2364330000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,2160064000.0,2160064000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,3686328000.0,3686328000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_marine_aviation gross_earned_premium,3779663000.0,3779663000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,1010624000.0,1010624000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,1032805000.0,1021843000.0,-10962000.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,2623291000.0,2623291000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,3058380000.0,3058380000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,2650126000.0,2650126000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,2661257000.0,2661257000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_marine_aviation gross_premium,3613460000.0,3613460000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_motor gross_claims,1389667000.0,1389667000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_motor gross_claims,1626164000.0,1626164000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_motor gross_claims,2723598000.0,2723598000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_motor gross_claims,1153465000.0,1153465000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_motor gross_claims,3082639000.0,3082639000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,2060654000.0,2060654000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,2677512000.0,2540940000.0,-136572000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,2951557000.0,2951557000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,3526974000.0,3526974000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,5433553000.0,5433553000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,4425053000.0,4425053000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_motor gross_earned_premium,3647201000.0,3647201000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_motor gross_premium,2120045000.0,2120045000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_motor gross_premium,2766948000.0,2577020000.0,-189928000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_motor gross_premium,3020812000.0,3020810000.0,-2000.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_motor gross_premium,3690488000.0,3690488000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_motor gross_premium,4973128000.0,4973128000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_motor gross_premium,5294842000.0,5294842000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_motor gross_premium,3722292000.0,3722292000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_other gross_claims,7833000.0,7833000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_other gross_claims,560348000.0,560348000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_other gross_claims,650448000.0,650448000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_other gross_claims,-222304000.0,-222304000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,283518000.0,283518000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,606073000.0,314777000.0,-291296000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,714197000.0,714197000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,1426651000.0,1426651000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,1192273000.0,1192273000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,934453000.0,934453000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_other gross_earned_premium,306932000.0,306932000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_other gross_premium,247065000.0,247065000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_other gross_premium,759994000.0,544348000.0,-215646000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_other gross_premium,673506000.0,673506000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_other gross_premium,1414300000.0,1414300000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_other gross_premium,1218947000.0,1218947000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_other gross_premium,864804000.0,864804000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_other gross_premium,292963000.0,292963000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_property gross_claims,319884000.0,319884000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_property gross_claims,1333283000.0,1333283000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_property gross_claims,-302795000.0,-302795000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_property gross_claims,938135000.0,938135000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_property gross_claims,261887000.0,261887000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,2037945000.0,2037945000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,2664875000.0,2594857000.0,-70018000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,1434301000.0,1434301000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,1328340000.0,1328340000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,2056727000.0,2056727000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,1975965000.0,1975965000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_property gross_earned_premium,1477072000.0,1477072000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_property gross_premium,2056160000.0,2056160000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_property gross_premium,2773577000.0,2773578000.0,1000.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_property gross_premium,1368699000.0,1368699000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_property gross_premium,1307417000.0,1307417000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_property gross_premium,2125012000.0,2125012000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_property gross_premium,1967673000.0,1967673000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_property gross_premium,1422575000.0,1422575000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total admitted_assets,2991468000.0,2991468000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total admitted_assets,4008581000.0,3117687000.0,-890894000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total admitted_assets,3319804000.0,3319804000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total admitted_assets,5970792000.0,5970792000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total admitted_assets,8799690000.0,8799690000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total admitted_assets,8843524000.0,8843524000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total admitted_assets,9796525000.0,9796525000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total ceded_premium,7016267000.0,7016267000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total claims,3036621000.0,3036621000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total commission,973533000.0,973533000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total commission,1433249000.0,1433249000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total commission,1610131000.0,1610131000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total commission,1114771000.0,1114771000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total commission,2239586000.0,2239586000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total commission,2057757000.0,2057757000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total commission,1413846000.0,1413846000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total gross_claims,103860000.0,3855316000.0,3751456000.0,0
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total gross_claims,103860000.0,3201415000.0,3097555000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total gross_claims,3987637000.0,3987637000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total gross_claims,5218292000.0,5218292000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total gross_claims,7797442000.0,7797442000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total gross_claims,6789297000.0,6789297000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total gross_claims,4216353000.0,4216353000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,6452011000.0,6452011000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,10160454000.0,9556729000.0,-603725000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,12419906000.0,12419906000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,13589787000.0,13589787000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,17692919000.0,17692919000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,18753335000.0,18753335000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total gross_earned_premium,11788980000.0,11788980000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total gross_premium,6665054000.0,6665054000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total gross_premium,10405287000.0,9988501000.0,-416786000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total gross_premium,12231592000.0,12231591000.0,-1000.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total gross_premium,14208346000.0,14208346000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total gross_premium,18272050000.0,18272050000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total gross_premium,17874437000.0,17874437000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total gross_premium,11609004000.0,11609004000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total investment_income,58914000.0,58914000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total investment_income,58302000.0,72372000.0,14070000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total investment_income,96893000.0,96893000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total investment_income,76633000.0,76633000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total investment_income,89051000.0,89051000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total investment_income,124109000.0,124109000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total investment_income,-232417000.0,-232417000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total management_expenses,1207554000.0,1207554000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total management_expenses,1367503000.0,1367503000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total management_expenses,1683752000.0,1683752000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total management_expenses,2138729000.0,2138729000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total management_expenses,2482295000.0,2482295000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total management_expenses,2930168000.0,2930168000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total management_expenses,2728306000.0,2728306000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total net_earned_premium,4397258000.0,4397258000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total net_premium,4592737000.0,4592737000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,5953073000.0,5953073000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,4637281000.0,4637281000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,5071910000.0,5071910000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,7612031000.0,7612031000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,8100117000.0,8100117000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,8237091000.0,8237091000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total regulated_liabilities,9992118000.0,9992118000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total solvency_available,1111393000.0,1055857000.0,-55536000.0,0
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total solvency_available,1694584000.0,1694584000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total solvency_available,2073455000.0,2073455000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total solvency_available,2572096000.0,2572096000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total solvency_available,3951347000.0,3951347000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total solvency_available,4749058000.0,4749058000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total solvency_available,704959000.0,704959000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total solvency_required,906136000.0,906136000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total solvency_required,753996000.0,1711575000.0,957579000.0,0
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total solvency_required,2271945000.0,2271945000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total solvency_required,2048066000.0,2048065000.0,-1000.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total solvency_required,3050004000.0,3050004000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total solvency_required,3018723000.0,3018723000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total solvency_required,1991547000.0,1991547000.0,0.0,1
+next_report,,2009,SANLAMALLIANZ NL GAB nl_total underwriting_result,610220000.0,610220000.0,0.0,1
+next_report,,2010,SANLAMALLIANZ NL GAB nl_total underwriting_result,583233000.0,583233000.0,0.0,1
+next_report,,2011,SANLAMALLIANZ NL GAB nl_total underwriting_result,586161000.0,586161000.0,0.0,1
+next_report,,2012,SANLAMALLIANZ NL GAB nl_total underwriting_result,667054000.0,667054000.0,0.0,1
+next_report,,2013,SANLAMALLIANZ NL GAB nl_total underwriting_result,1083488000.0,1083488000.0,0.0,1
+next_report,,2014,SANLAMALLIANZ NL GAB nl_total underwriting_result,1428780000.0,1428780000.0,0.0,1
+next_report,,2017,SANLAMALLIANZ NL GAB nl_total underwriting_result,-2975404000.0,-2975404000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB group_death claims,572924000.0,572924000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB group_death claims,202975000.0,202975000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB group_death claims,1055796000.0,1055796000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB group_death claims,597456000.0,597456000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB group_death claims,455706000.0,455706000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB group_death gross_premium,2195954000.0,2195954000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB group_death gross_premium,2488372000.0,2488372000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB group_death gross_premium,2317995000.0,2317995000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB group_death gross_premium,2676744000.0,2676744000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB group_death gross_premium,2498419000.0,2498419000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB group_life claims,572924000.0,572924000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB group_life claims,407345000.0,407345000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB group_life claims,1818492000.0,1818492000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB group_life claims,1114207000.0,1114207000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB group_life claims,764500000.0,764500000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB group_life gross_premium,2195954000.0,2195954000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB group_life gross_premium,2488372000.0,2488372000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB group_life gross_premium,3021600000.0,3021600000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB group_life gross_premium,3227872000.0,3227872000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB group_life gross_premium,2523317000.0,2523317000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB individual_life claims,125867000.0,125867000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB individual_life claims,176239000.0,176239000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB individual_life claims,106380000.0,106380000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB individual_life claims,133575000.0,133575000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB individual_life claims,71446000.0,71446000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB individual_life gross_premium,74835000.0,74835000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB individual_life gross_premium,65241000.0,65241000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB individual_life gross_premium,340703000.0,340703000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB individual_life gross_premium,58528000.0,58528000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB individual_life gross_premium,30322000.0,30322000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB investments claims,624178000.0,624178000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB investments claims,652421000.0,652421000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB investments claims,683864000.0,683864000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB investments claims,535940000.0,535940000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB investments claims,1019082000.0,1019082000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB investments gross_premium,399867000.0,399867000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB investments gross_premium,624742000.0,624742000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB investments gross_premium,818486000.0,818486000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB investments gross_premium,503118000.0,503118000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB investments gross_premium,1241790000.0,1241790000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB other_life claims,66249000.0,66249000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB other_life claims,57285000.0,57285000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB other_life claims,116342000.0,116342000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB other_life claims,55169000.0,55169000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB other_life claims,372766000.0,372766000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB other_life gross_premium,242805000.0,242805000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB other_life gross_premium,301760000.0,301760000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB other_life gross_premium,321088000.0,321088000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB other_life gross_premium,448425000.0,448425000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB other_life gross_premium,1345708000.0,1345708000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB pensions claims,1095952000.0,1095952000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB pensions claims,1895196000.0,1895196000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB pensions claims,1567708000.0,1567708000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB pensions claims,1509686000.0,1509686000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB pensions claims,4565354000.0,4565354000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB pensions gross_premium,1193216000.0,1193216000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB pensions gross_premium,1745978000.0,1745978000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB pensions gross_premium,2722675000.0,2722675000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB pensions gross_premium,3127545000.0,3127545000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB pensions gross_premium,5568894000.0,5568894000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total admitted_assets,14968089000.0,14968089000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total admitted_assets,15696874000.0,15696874000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total admitted_assets,16637909000.0,16637909000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total admitted_assets,23862508000.0,23862508000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total admitted_assets,26056823000.0,26056823000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total admitted_assets,34001175000.0,34001175000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total ceded_premium,2692454000.0,2692454000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total claims,2382234000.0,2382234000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total claims,2485170000.0,2485170000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total claims,3188485000.0,3188485000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total claims,4292786000.0,4292786000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total claims,3348577000.0,3348577000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total claims,6793147000.0,6793147000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total commission,246026000.0,246026000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total commission,299584000.0,299584000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total commission,327553000.0,327553000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total commission,250304000.0,250304000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total commission,236178000.0,236178000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total commission,663540000.0,663540000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total gross_premium,3970083000.0,3970083000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total gross_premium,4106677000.0,4106677000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total gross_premium,5226092000.0,5226092000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total gross_premium,7224554000.0,7224554000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total gross_premium,7365488000.0,7365488000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total gross_premium,10710031000.0,10710031000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total investment_income,676099000.0,676099000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total investment_income,739204000.0,739204000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total investment_income,848829000.0,848829000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total investment_income,1065350000.0,1065350000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total investment_income,845527000.0,845527000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total investment_income,1223173000.0,1223173000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total management_expenses,933996000.0,933996000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total management_expenses,997876000.0,997876000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total management_expenses,1090990000.0,1090990000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total management_expenses,1353004000.0,1353004000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total management_expenses,1519417000.0,1519417000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total management_expenses,1931703000.0,1931703000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total net_premium,8017577000.0,8017577000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total regulated_liabilities,14378840000.0,14378840000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total regulated_liabilities,15099383000.0,15099383000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total regulated_liabilities,16824077000.0,16824077000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total regulated_liabilities,23555522000.0,23555522000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total regulated_liabilities,26047841000.0,26047841000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total regulated_liabilities,32413573000.0,32413573000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total solvency_available,1459507000.0,1459507000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total solvency_available,1525197000.0,1525197000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total solvency_available,1712286000.0,1712286000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total solvency_available,1136519000.0,1136519000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total solvency_available,1257820000.0,1252114000.0,-5706000.0,1
+next_report,,2017,SUNU LIFE GAB total solvency_available,1883321000.0,1883321000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total solvency_required,544685000.0,589347000.0,44662000.0,0
+next_report,,2010,SUNU LIFE GAB total solvency_required,631788000.0,631788000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total solvency_required,703396000.0,703396000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total solvency_required,948682000.0,948682000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total solvency_required,922937000.0,922937000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total solvency_required,1201106000.0,1201106000.0,0.0,1
+next_report,,2009,SUNU LIFE GAB total underwriting_result,625805000.0,625805000.0,0.0,1
+next_report,,2010,SUNU LIFE GAB total underwriting_result,352306000.0,352306000.0,0.0,1
+next_report,,2011,SUNU LIFE GAB total underwriting_result,125581000.0,125581000.0,0.0,1
+next_report,,2013,SUNU LIFE GAB total underwriting_result,484643000.0,484643000.0,0.0,1
+next_report,,2014,SUNU LIFE GAB total underwriting_result,626215000.0,626215000.0,0.0,1
+next_report,,2017,SUNU LIFE GAB total underwriting_result,157663000.0,157663000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_accident_health gross_claims,231812000.0,231812000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_accident_health gross_earned_premium,428268000.0,428268000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_accident_health gross_premium,447305000.0,447305000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_liability gross_claims,6911000.0,6911000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_liability gross_earned_premium,38999000.0,38999000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_liability gross_premium,54470000.0,54470000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_marine_aviation gross_claims,8669000.0,8669000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_marine_aviation gross_earned_premium,528041000.0,528041000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_marine_aviation gross_premium,598880000.0,598880000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_motor gross_claims,506423000.0,506423000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_motor gross_earned_premium,1013681000.0,1013681000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_motor gross_premium,1297377000.0,1297377000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_property gross_claims,7200428000.0,7200428000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_property gross_earned_premium,169009000.0,169009000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_property gross_premium,197319000.0,197319000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total admitted_assets,874455000.0,874455000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total ceded_premium,1130083000.0,1130083000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total claims,625202000.0,625202000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total commission,316429000.0,316429000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total gross_claims,7954243000.0,7954243000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total gross_earned_premium,2177997000.0,2177997000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total gross_premium,2595350000.0,2595350000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total investment_income,45866000.0,45866000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total management_expenses,1424918000.0,1424918000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total net_earned_premium,1170732000.0,1170732000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total net_premium,1465267000.0,1465267000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total regulated_liabilities,7184122000.0,7184122000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total solvency_available,-101574000.0,-101574000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total solvency_required,994280000.0,994280000.0,0.0,1
+next_report,,2017,SUNU NL GAB nl_total underwriting_result,-1149952000.0,-1149952000.0,0.0,1
+next_report,,2011,_MARKET group_death gross_premium,5552000000.0,5552000000.0,0.0,1
+next_report,,2012,_MARKET group_death gross_premium,5354000000.0,5354000000.0,0.0,1
+next_report,,2013,_MARKET group_death gross_premium,5625000000.0,4980000000.0,-645000000.0,0
+next_report,,2014,_MARKET group_death gross_premium,5074000000.0,5074000000.0,0.0,1
+next_report,,2015,_MARKET group_death gross_premium,5284000000.0,5284000000.0,0.0,1
+next_report,,2016,_MARKET group_death gross_premium,5495000000.0,5495000000.0,0.0,1
+next_report,,2017,_MARKET group_death gross_premium,5589000000.0,5589000000.0,0.0,1
+next_report,,2018,_MARKET group_death gross_premium,6001000000.0,6001000000.0,0.0,1
+next_report,,2019,_MARKET group_death gross_premium,5780000000.0,5780000000.0,0.0,1
+next_report,,2020,_MARKET group_death gross_premium,5815000000.0,5815000000.0,0.0,1
+next_report,,2021,_MARKET group_death gross_premium,6881000000.0,6881000000.0,0.0,1
+next_report,,2011,_MARKET group_life gross_premium,5621000000.0,5621000000.0,0.0,1
+next_report,,2012,_MARKET group_life gross_premium,8100000000.0,8100000000.0,0.0,1
+next_report,,2013,_MARKET group_life gross_premium,6329000000.0,5684000000.0,-645000000.0,0
+next_report,,2014,_MARKET group_life gross_premium,5625000000.0,5625000000.0,0.0,1
+next_report,,2015,_MARKET group_life gross_premium,5803000000.0,5803000000.0,0.0,1
+next_report,,2016,_MARKET group_life gross_premium,4928000000.0,4928000000.0,0.0,1
+next_report,,2017,_MARKET group_life gross_premium,5614000000.0,5614000000.0,0.0,1
+next_report,,2018,_MARKET group_life gross_premium,5934000000.0,5934000000.0,0.0,1
+next_report,,2019,_MARKET group_life gross_premium,5684000000.0,5684000000.0,0.0,1
+next_report,,2020,_MARKET group_life gross_premium,5849000000.0,5849000000.0,0.0,1
+next_report,,2021,_MARKET group_life gross_premium,6889000000.0,6889000000.0,0.0,1
+next_report,,2011,_MARKET individual_life gross_premium,1548000000.0,1548000000.0,0.0,1
+next_report,,2012,_MARKET individual_life gross_premium,1906000000.0,1906000000.0,0.0,1
+next_report,,2013,_MARKET individual_life gross_premium,485000000.0,1130000000.0,645000000.0,0
+next_report,,2014,_MARKET individual_life gross_premium,1541000000.0,1541000000.0,0.0,1
+next_report,,2015,_MARKET individual_life gross_premium,1447000000.0,1447000000.0,0.0,1
+next_report,,2016,_MARKET individual_life gross_premium,1583000000.0,1583000000.0,0.0,1
+next_report,,2017,_MARKET individual_life gross_premium,1597000000.0,1597000000.0,0.0,1
+next_report,,2018,_MARKET individual_life gross_premium,710000000.0,710000000.0,0.0,1
+next_report,,2019,_MARKET individual_life gross_premium,861000000.0,861000000.0,0.0,1
+next_report,,2020,_MARKET individual_life gross_premium,1413000000.0,1413000000.0,0.0,1
+next_report,,2021,_MARKET individual_life gross_premium,1131000000.0,1131000000.0,0.0,1
+next_report,,2011,_MARKET investments gross_premium,5919000000.0,5919000000.0,0.0,1
+next_report,,2012,_MARKET investments gross_premium,4913000000.0,4913000000.0,0.0,1
+next_report,,2013,_MARKET investments gross_premium,7802000000.0,7802000000.0,0.0,1
+next_report,,2014,_MARKET investments gross_premium,6521000000.0,6521000000.0,0.0,1
+next_report,,2015,_MARKET investments gross_premium,6627000000.0,6627000000.0,0.0,1
+next_report,,2016,_MARKET investments gross_premium,7353000000.0,7353000000.0,0.0,1
+next_report,,2017,_MARKET investments gross_premium,8222000000.0,8223000000.0,1000000.0,1
+next_report,,2018,_MARKET investments gross_premium,7897000000.0,7897000000.0,0.0,1
+next_report,,2019,_MARKET investments gross_premium,9451000000.0,9451000000.0,0.0,1
+next_report,,2020,_MARKET investments gross_premium,9987000000.0,9958000000.0,-29000000.0,1
+next_report,,2021,_MARKET investments gross_premium,11382000000.0,11382000000.0,0.0,1
+next_report,,2010,_MARKET nl_accident_health gross_premium,14014000000.0,14014000000.0,0.0,1
+next_report,,2011,_MARKET nl_accident_health gross_premium,15596000000.0,15596000000.0,0.0,1
+next_report,,2012,_MARKET nl_accident_health gross_premium,16426000000.0,16426000000.0,0.0,1
+next_report,,2013,_MARKET nl_accident_health gross_premium,21919000000.0,21919000000.0,0.0,1
+next_report,,2014,_MARKET nl_accident_health gross_premium,22923000000.0,22923000000.0,0.0,1
+next_report,,2015,_MARKET nl_accident_health gross_premium,22037000000.0,22037000000.0,0.0,1
+next_report,,2016,_MARKET nl_accident_health gross_premium,19116000000.0,19116000000.0,0.0,1
+next_report,,2017,_MARKET nl_accident_health gross_premium,19266000000.0,19266000000.0,0.0,1
+next_report,,2018,_MARKET nl_accident_health gross_premium,19231000000.0,19231000000.0,0.0,1
+next_report,,2019,_MARKET nl_accident_health gross_premium,21266000000.0,21266000000.0,0.0,1
+next_report,,2020,_MARKET nl_accident_health gross_premium,21279000000.0,21279000000.0,0.0,1
+next_report,,2021,_MARKET nl_accident_health gross_premium,24047000000.0,24047000000.0,0.0,1
+next_report,,2010,_MARKET nl_liability gross_premium,3518000000.0,3518000000.0,0.0,1
+next_report,,2011,_MARKET nl_liability gross_premium,4100000000.0,4100000000.0,0.0,1
+next_report,,2012,_MARKET nl_liability gross_premium,4058000000.0,4058000000.0,0.0,1
+next_report,,2013,_MARKET nl_liability gross_premium,5301000000.0,5301000000.0,0.0,1
+next_report,,2014,_MARKET nl_liability gross_premium,5718000000.0,5718000000.0,0.0,1
+next_report,,2015,_MARKET nl_liability gross_premium,6158000000.0,6158000000.0,0.0,1
+next_report,,2016,_MARKET nl_liability gross_premium,4679000000.0,4679000000.0,0.0,1
+next_report,,2017,_MARKET nl_liability gross_premium,3357000000.0,3357000000.0,0.0,1
+next_report,,2018,_MARKET nl_liability gross_premium,5007000000.0,5007000000.0,0.0,1
+next_report,,2019,_MARKET nl_liability gross_premium,4982000000.0,4982000000.0,0.0,1
+next_report,,2020,_MARKET nl_liability gross_premium,7199000000.0,7199000000.0,0.0,1
+next_report,,2021,_MARKET nl_liability gross_premium,5226000000.0,5226000000.0,0.0,1
+next_report,,2010,_MARKET nl_marine_aviation gross_premium,17248000000.0,17248000000.0,0.0,1
+next_report,,2011,_MARKET nl_marine_aviation gross_premium,19300000000.0,19300000000.0,0.0,1
+next_report,,2012,_MARKET nl_marine_aviation gross_premium,21003000000.0,21003000000.0,0.0,1
+next_report,,2013,_MARKET nl_marine_aviation gross_premium,21259000000.0,21259000000.0,0.0,1
+next_report,,2014,_MARKET nl_marine_aviation gross_premium,21243000000.0,21243000000.0,0.0,1
+next_report,,2015,_MARKET nl_marine_aviation gross_premium,23422000000.0,23422000000.0,0.0,1
+next_report,,2016,_MARKET nl_marine_aviation gross_premium,17288000000.0,17288000000.0,0.0,1
+next_report,,2017,_MARKET nl_marine_aviation gross_premium,17268000000.0,17268000000.0,0.0,1
+next_report,,2018,_MARKET nl_marine_aviation gross_premium,12546000000.0,12546000000.0,0.0,1
+next_report,,2019,_MARKET nl_marine_aviation gross_premium,13903000000.0,13903000000.0,0.0,1
+next_report,,2020,_MARKET nl_marine_aviation gross_premium,11911000000.0,11911000000.0,0.0,1
+next_report,,2021,_MARKET nl_marine_aviation gross_premium,11308000000.0,11308000000.0,0.0,1
+next_report,,2010,_MARKET nl_motor gross_premium,21363000000.0,21363000000.0,0.0,1
+next_report,,2011,_MARKET nl_motor gross_premium,23502000000.0,23502000000.0,0.0,1
+next_report,,2012,_MARKET nl_motor gross_premium,26297000000.0,26297000000.0,0.0,1
+next_report,,2013,_MARKET nl_motor gross_premium,29627000000.0,29627000000.0,0.0,1
+next_report,,2014,_MARKET nl_motor gross_premium,30258000000.0,30258000000.0,0.0,1
+next_report,,2015,_MARKET nl_motor gross_premium,27754000000.0,27754000000.0,0.0,1
+next_report,,2016,_MARKET nl_motor gross_premium,23776000000.0,23776000000.0,0.0,1
+next_report,,2017,_MARKET nl_motor gross_premium,23536000000.0,23536000000.0,0.0,1
+next_report,,2018,_MARKET nl_motor gross_premium,22237000000.0,22237000000.0,0.0,1
+next_report,,2019,_MARKET nl_motor gross_premium,20267000000.0,20267000000.0,0.0,1
+next_report,,2020,_MARKET nl_motor gross_premium,20484000000.0,20484000000.0,0.0,1
+next_report,,2021,_MARKET nl_motor gross_premium,19591000000.0,19591000000.0,0.0,1
+next_report,,2010,_MARKET nl_other gross_premium,3209000000.0,3209000000.0,0.0,1
+next_report,,2011,_MARKET nl_other gross_premium,2892000000.0,2892000000.0,0.0,1
+next_report,,2012,_MARKET nl_other gross_premium,3346000000.0,3346000000.0,0.0,1
+next_report,,2013,_MARKET nl_other gross_premium,3658000000.0,3658000000.0,0.0,1
+next_report,,2014,_MARKET nl_other gross_premium,4529000000.0,4529000000.0,0.0,1
+next_report,,2015,_MARKET nl_other gross_premium,5346000000.0,5346000000.0,0.0,1
+next_report,,2016,_MARKET nl_other gross_premium,3283000000.0,3283000000.0,0.0,1
+next_report,,2017,_MARKET nl_other gross_premium,1883000000.0,1883000000.0,0.0,1
+next_report,,2018,_MARKET nl_other gross_premium,2451000000.0,2451000000.0,0.0,1
+next_report,,2019,_MARKET nl_other gross_premium,2605000000.0,2605000000.0,0.0,1
+next_report,,2020,_MARKET nl_other gross_premium,2780000000.0,2780000000.0,0.0,1
+next_report,,2021,_MARKET nl_other gross_premium,1867000000.0,1867000000.0,0.0,1
+next_report,,2010,_MARKET nl_property gross_premium,12022000000.0,12022000000.0,0.0,1
+next_report,,2011,_MARKET nl_property gross_premium,11682000000.0,11682000000.0,0.0,1
+next_report,,2012,_MARKET nl_property gross_premium,12886000000.0,12886000000.0,0.0,1
+next_report,,2013,_MARKET nl_property gross_premium,15335000000.0,15335000000.0,0.0,1
+next_report,,2014,_MARKET nl_property gross_premium,18678000000.0,18678000000.0,0.0,1
+next_report,,2015,_MARKET nl_property gross_premium,16566000000.0,16566000000.0,0.0,1
+next_report,,2016,_MARKET nl_property gross_premium,14620000000.0,14620000000.0,0.0,1
+next_report,,2017,_MARKET nl_property gross_premium,11372000000.0,11372000000.0,0.0,1
+next_report,,2018,_MARKET nl_property gross_premium,15442000000.0,15442000000.0,0.0,1
+next_report,,2019,_MARKET nl_property gross_premium,17425000000.0,17425000000.0,0.0,1
+next_report,,2020,_MARKET nl_property gross_premium,18023000000.0,18023000000.0,0.0,1
+next_report,,2021,_MARKET nl_property gross_premium,18001000000.0,18001000000.0,0.0,1
+next_report,,2010,_MARKET nl_total admitted_assets,56786000000.0,56786000000.0,0.0,1
+next_report,,2011,_MARKET nl_total admitted_assets,66848000000.0,66848000000.0,0.0,1
+next_report,,2012,_MARKET nl_total admitted_assets,69662000000.0,69662000000.0,0.0,1
+next_report,,2013,_MARKET nl_total admitted_assets,84052000000.0,84052000000.0,0.0,1
+next_report,,2014,_MARKET nl_total admitted_assets,84000000000.0,84000000000.0,0.0,1
+next_report,,2015,_MARKET nl_total admitted_assets,78636000000.0,78636000000.0,0.0,1
+next_report,,2016,_MARKET nl_total admitted_assets,79766000000.0,79766000000.0,0.0,1
+next_report,,2017,_MARKET nl_total admitted_assets,79261000000.0,79261000000.0,0.0,1
+next_report,,2018,_MARKET nl_total admitted_assets,73953000000.0,73953000000.0,0.0,1
+next_report,,2019,_MARKET nl_total admitted_assets,72980000000.0,72980000000.0,0.0,1
+next_report,,2020,_MARKET nl_total admitted_assets,68753000000.0,68753000000.0,0.0,1
+next_report,,2021,_MARKET nl_total admitted_assets,68910000000.0,68910000000.0,0.0,1
+next_report,,2023,_MARKET nl_total admitted_assets,51764145000.0,51764145000.0,0.0,1
+next_report,,2010,_MARKET nl_total ceded_premium,31193081000.0,31193081000.0,0.0,1
+next_report,,2011,_MARKET nl_total ceded_premium,32245771000.0,32239099000.0,-6672000.0,1
+next_report,,2012,_MARKET nl_total ceded_premium,40224322000.0,40224322000.0,0.0,1
+next_report,,2013,_MARKET nl_total ceded_premium,45989337000.0,45989337000.0,0.0,1
+next_report,,2014,_MARKET nl_total ceded_premium,50541018000.0,50541018000.0,0.0,1
+next_report,,2017,_MARKET nl_total ceded_premium,33145034000.0,33145034000.0,0.0,1
+next_report,,2023,_MARKET nl_total ceded_premium,45466756000.0,45466756000.0,0.0,1
+next_report,,2017,_MARKET nl_total claims,16623614000.0,16623614000.0,0.0,1
+next_report,,2023,_MARKET nl_total claims,18972694000.0,18972694000.0,0.0,1
+next_report,,2010,_MARKET nl_total commission,10093000000.0,10093000000.0,0.0,1
+next_report,,2011,_MARKET nl_total commission,10298000000.0,10298000000.0,0.0,1
+next_report,,2012,_MARKET nl_total commission,11571000000.0,11571000000.0,0.0,1
+next_report,,2013,_MARKET nl_total commission,12494000000.0,12494000000.0,0.0,1
+next_report,,2014,_MARKET nl_total commission,13837000000.0,13837000000.0,0.0,1
+next_report,,2015,_MARKET nl_total commission,12827000000.0,12827000000.0,0.0,1
+next_report,,2016,_MARKET nl_total commission,10958000000.0,10958000000.0,0.0,1
+next_report,,2017,_MARKET nl_total commission,10348000000.0,10348000000.0,0.0,1
+next_report,,2018,_MARKET nl_total commission,10301000000.0,10301000000.0,0.0,1
+next_report,,2019,_MARKET nl_total commission,10396000000.0,10396000000.0,0.0,1
+next_report,,2020,_MARKET nl_total commission,10306000000.0,10306000000.0,0.0,1
+next_report,,2021,_MARKET nl_total commission,10741000000.0,10741000000.0,0.0,1
+next_report,,2023,_MARKET nl_total commission,12387690000.0,12387690000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_claims,19359000000.0,19359000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_claims,23594000000.0,23594000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_claims,26319000000.0,26319000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_claims,33268000000.0,33268000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_claims,32688000000.0,32688000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_claims,34755000000.0,34755000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_claims,29583000000.0,29583000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_claims,39105000000.0,39105000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_claims,29845000000.0,29845000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_claims,28272000000.0,28272000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_claims,27015000000.0,27015000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_claims,30256000000.0,30256000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_claims,33179059000.0,33179059000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_earned_premium,70686000000.0,70686000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_earned_premium,76724000000.0,76724000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_earned_premium,82790000000.0,82790000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_earned_premium,95500000000.0,95500000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_earned_premium,105759000000.0,105759000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_earned_premium,100497000000.0,100497000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_earned_premium,83169000000.0,83169000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_earned_premium,79702000000.0,79702000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_earned_premium,76632000000.0,76632000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_earned_premium,81386000000.0,81386000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_earned_premium,80014000000.0,80014000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_earned_premium,84083000000.0,84083000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_earned_premium,97341242000.0,97341242000.0,0.0,1
+next_report,,2010,_MARKET nl_total gross_premium,71374000000.0,71374000000.0,0.0,1
+next_report,,2011,_MARKET nl_total gross_premium,77072000000.0,77072000000.0,0.0,1
+next_report,,2012,_MARKET nl_total gross_premium,84015000000.0,84015000000.0,0.0,1
+next_report,,2013,_MARKET nl_total gross_premium,97098000000.0,97098000000.0,0.0,1
+next_report,,2014,_MARKET nl_total gross_premium,103350000000.0,103350000000.0,0.0,1
+next_report,,2015,_MARKET nl_total gross_premium,101283000000.0,101283000000.0,0.0,1
+next_report,,2016,_MARKET nl_total gross_premium,82762000000.0,82762000000.0,0.0,1
+next_report,,2017,_MARKET nl_total gross_premium,76682000000.0,76682000000.0,0.0,1
+next_report,,2018,_MARKET nl_total gross_premium,76914000000.0,76914000000.0,0.0,1
+next_report,,2019,_MARKET nl_total gross_premium,80448000000.0,80448000000.0,0.0,1
+next_report,,2020,_MARKET nl_total gross_premium,81675000000.0,81675000000.0,0.0,1
+next_report,,2021,_MARKET nl_total gross_premium,80039000000.0,80039000000.0,0.0,1
+next_report,,2023,_MARKET nl_total gross_premium,101040908000.0,101040908000.0,0.0,1
+next_report,,2010,_MARKET nl_total investment_income,1595000000.0,1595000000.0,0.0,1
+next_report,,2011,_MARKET nl_total investment_income,2855000000.0,2855000000.0,0.0,1
+next_report,,2012,_MARKET nl_total investment_income,2707000000.0,2707000000.0,0.0,1
+next_report,,2013,_MARKET nl_total investment_income,3536000000.0,3536000000.0,0.0,1
+next_report,,2014,_MARKET nl_total investment_income,3863000000.0,3863000000.0,0.0,1
+next_report,,2015,_MARKET nl_total investment_income,3942000000.0,3942000000.0,0.0,1
+next_report,,2016,_MARKET nl_total investment_income,2396000000.0,2396000000.0,0.0,1
+next_report,,2017,_MARKET nl_total investment_income,1862000000.0,1862000000.0,0.0,1
+next_report,,2018,_MARKET nl_total investment_income,1789000000.0,1789000000.0,0.0,1
+next_report,,2019,_MARKET nl_total investment_income,2025000000.0,2025000000.0,0.0,1
+next_report,,2020,_MARKET nl_total investment_income,1458000000.0,1458000000.0,0.0,1
+next_report,,2021,_MARKET nl_total investment_income,1526000000.0,1526000000.0,0.0,1
+next_report,,2023,_MARKET nl_total investment_income,3029219000.0,3029219000.0,0.0,1
+next_report,,2011,_MARKET nl_total management_expenses,14866000000.0,14866000000.0,0.0,1
+next_report,,2012,_MARKET nl_total management_expenses,16029000000.0,16029000000.0,0.0,1
+next_report,,2013,_MARKET nl_total management_expenses,17834000000.0,17834000000.0,0.0,1
+next_report,,2014,_MARKET nl_total management_expenses,18314000000.0,18314000000.0,0.0,1
+next_report,,2015,_MARKET nl_total management_expenses,20387000000.0,20387000000.0,0.0,1
+next_report,,2016,_MARKET nl_total management_expenses,19915000000.0,19915000000.0,0.0,1
+next_report,,2017,_MARKET nl_total management_expenses,20940000000.0,20940000000.0,0.0,1
+next_report,,2018,_MARKET nl_total management_expenses,21326000000.0,21326000000.0,0.0,1
+next_report,,2019,_MARKET nl_total management_expenses,19507000000.0,19507000000.0,0.0,1
+next_report,,2020,_MARKET nl_total management_expenses,20981000000.0,20981000000.0,0.0,1
+next_report,,2021,_MARKET nl_total management_expenses,21625000000.0,21625000000.0,0.0,1
+next_report,,2023,_MARKET nl_total management_expenses,23137278000.0,23137278000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_earned_premium,44508820000.0,44508820000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_earned_premium,53529641000.0,53529641000.0,0.0,1
+next_report,,2010,_MARKET nl_total net_premium,40089919000.0,40089939000.0,20000.0,1
+next_report,,2011,_MARKET nl_total net_premium,44677965000.0,44675091000.0,-2874000.0,1
+next_report,,2012,_MARKET nl_total net_premium,43743754000.0,43743742000.0,-12000.0,1
+next_report,,2013,_MARKET nl_total net_premium,51065321000.0,51065321000.0,0.0,1
+next_report,,2014,_MARKET nl_total net_premium,52808595000.0,52808595000.0,0.0,1
+next_report,,2017,_MARKET nl_total net_premium,43537060000.0,43537060000.0,0.0,1
+next_report,,2023,_MARKET nl_total net_premium,55574152000.0,55574152000.0,0.0,1
+next_report,,2023,_MARKET nl_total profit_after_tax,3227594000.0,3227594000.0,0.0,1
+next_report,,2010,_MARKET nl_total regulated_liabilities,52583000000.0,52583000000.0,0.0,1
+next_report,,2011,_MARKET nl_total regulated_liabilities,55946000000.0,55946000000.0,0.0,1
+next_report,,2012,_MARKET nl_total regulated_liabilities,60470000000.0,60470000000.0,0.0,1
+next_report,,2013,_MARKET nl_total regulated_liabilities,65994000000.0,65994000000.0,0.0,1
+next_report,,2014,_MARKET nl_total regulated_liabilities,68481000000.0,68481000000.0,0.0,1
+next_report,,2015,_MARKET nl_total regulated_liabilities,72697000000.0,72697000000.0,0.0,1
+next_report,,2016,_MARKET nl_total regulated_liabilities,74772000000.0,74772000000.0,0.0,1
+next_report,,2017,_MARKET nl_total regulated_liabilities,72031000000.0,72031000000.0,0.0,1
+next_report,,2018,_MARKET nl_total regulated_liabilities,72644000000.0,72644000000.0,0.0,1
+next_report,,2019,_MARKET nl_total regulated_liabilities,69726000000.0,69726000000.0,0.0,1
+next_report,,2020,_MARKET nl_total regulated_liabilities,62784000000.0,62784000000.0,0.0,1
+next_report,,2021,_MARKET nl_total regulated_liabilities,68522000000.0,68522000000.0,0.0,1
+next_report,,2023,_MARKET nl_total regulated_liabilities,65018499000.0,65018499000.0,0.0,1
+next_report,,2009,_MARKET nl_total solvency_available,14758566000.0,14758567000.0,1000.0,1
+next_report,,2010,_MARKET nl_total solvency_available,23623045000.0,23229245000.0,-393800000.0,1
+next_report,,2011,_MARKET nl_total solvency_available,25500531000.0,25543407000.0,42876000.0,1
+next_report,,2012,_MARKET nl_total solvency_available,31788482000.0,31788482000.0,0.0,1
+next_report,,2013,_MARKET nl_total solvency_available,33110362000.0,33110362000.0,0.0,1
+next_report,,2014,_MARKET nl_total solvency_available,36830803000.0,36830803000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_available,30990324000.0,30990324000.0,0.0,1
+next_report,,2023,_MARKET nl_total solvency_available,16526419000.0,24620577000.0,8094158000.0,0
+next_report,,2009,_MARKET nl_total solvency_required,6027822000.0,6027823000.0,1000.0,1
+next_report,,2010,_MARKET nl_total solvency_required,8694898000.0,9990120000.0,1295222000.0,0
+next_report,,2011,_MARKET nl_total solvency_required,11039579000.0,11138269000.0,98690000.0,1
+next_report,,2012,_MARKET nl_total solvency_required,10065013000.0,10065012000.0,-1000.0,1
+next_report,,2013,_MARKET nl_total solvency_required,12999825000.0,12999825000.0,0.0,1
+next_report,,2014,_MARKET nl_total solvency_required,14668445000.0,14668445000.0,0.0,1
+next_report,,2017,_MARKET nl_total solvency_required,10139996000.0,8919535000.0,-1220461000.0,0
+next_report,,2023,_MARKET nl_total solvency_required,14256485000.0,16825459000.0,2568974000.0,0
+next_report,,2011,_MARKET other_life gross_premium,302000000.0,302000000.0,0.0,1
+next_report,,2012,_MARKET other_life gross_premium,328000000.0,328000000.0,0.0,1
+next_report,,2013,_MARKET other_life gross_premium,321000000.0,321000000.0,0.0,1
+next_report,,2014,_MARKET other_life gross_premium,472000000.0,472000000.0,0.0,1
+next_report,,2015,_MARKET other_life gross_premium,554000000.0,554000000.0,0.0,1
+next_report,,2016,_MARKET other_life gross_premium,1941000000.0,1941000000.0,0.0,1
+next_report,,2017,_MARKET other_life gross_premium,1414000000.0,1414000000.0,0.0,1
+next_report,,2018,_MARKET other_life gross_premium,1238000000.0,1238000000.0,0.0,1
+next_report,,2019,_MARKET other_life gross_premium,633000000.0,633000000.0,0.0,1
+next_report,,2020,_MARKET other_life gross_premium,667000000.0,667000000.0,0.0,1
+next_report,,2021,_MARKET other_life gross_premium,442000000.0,442000000.0,0.0,1
+next_report,,2011,_MARKET pensions gross_premium,2109000000.0,2109000000.0,0.0,1
+next_report,,2012,_MARKET pensions gross_premium,282000000.0,282000000.0,0.0,1
+next_report,,2013,_MARKET pensions gross_premium,2923000000.0,2923000000.0,0.0,1
+next_report,,2014,_MARKET pensions gross_premium,3941000000.0,3941000000.0,0.0,1
+next_report,,2015,_MARKET pensions gross_premium,3132000000.0,3132000000.0,0.0,1
+next_report,,2016,_MARKET pensions gross_premium,3864000000.0,3864000000.0,0.0,1
+next_report,,2017,_MARKET pensions gross_premium,5863000000.0,5863000000.0,0.0,1
+next_report,,2018,_MARKET pensions gross_premium,4634000000.0,4634000000.0,0.0,1
+next_report,,2019,_MARKET pensions gross_premium,4191000000.0,4191000000.0,0.0,1
+next_report,,2020,_MARKET pensions gross_premium,4465000000.0,4465000000.0,0.0,1
+next_report,,2021,_MARKET pensions gross_premium,5433000000.0,5433000000.0,0.0,1
+next_report,,2009,_MARKET total admitted_assets,36396564000.0,35622032000.0,-774532000.0,0
+next_report,,2010,_MARKET total admitted_assets,38596954000.0,38596954000.0,0.0,1
+next_report,,2011,_MARKET total admitted_assets,45130192000.0,45033003000.0,-97189000.0,1
+next_report,,2012,_MARKET total admitted_assets,54775781000.0,54775781000.0,0.0,1
+next_report,,2015,_MARKET total admitted_assets,72521000000.0,68550000000.0,-3971000000.0,0
+next_report,,2016,_MARKET total admitted_assets,73884000000.0,73884000000.0,0.0,1
+next_report,,2017,_MARKET total admitted_assets,78059000000.0,78059000000.0,0.0,1
+next_report,,2018,_MARKET total admitted_assets,76425000000.0,76425000000.0,0.0,1
+next_report,,2019,_MARKET total admitted_assets,82246000000.0,82246000000.0,0.0,1
+next_report,,2020,_MARKET total admitted_assets,89741000000.0,89741000000.0,0.0,1
+next_report,,2021,_MARKET total admitted_assets,97089000000.0,97089000000.0,0.0,1
+next_report,,2023,_MARKET total admitted_assets,104458201000.0,104458201000.0,0.0,1
+next_report,,2010,_MARKET total benefits,8582000000.0,8582000000.0,0.0,1
+next_report,,2011,_MARKET total benefits,11446000000.0,11446000000.0,0.0,1
+next_report,,2012,_MARKET total benefits,10494000000.0,10494000000.0,0.0,1
+next_report,,2013,_MARKET total benefits,14193000000.0,14193000000.0,0.0,1
+next_report,,2014,_MARKET total benefits,12611000000.0,12611000000.0,0.0,1
+next_report,,2015,_MARKET total benefits,15026000000.0,15026000000.0,0.0,1
+next_report,,2016,_MARKET total benefits,14523000000.0,14523000000.0,0.0,1
+next_report,,2017,_MARKET total benefits,17264000000.0,17264000000.0,0.0,1
+next_report,,2018,_MARKET total benefits,15434000000.0,15434000000.0,0.0,1
+next_report,,2019,_MARKET total benefits,15418000000.0,15418000000.0,0.0,1
+next_report,,2020,_MARKET total benefits,16709000000.0,16709000000.0,0.0,1
+next_report,,2021,_MARKET total benefits,19072000000.0,19072000000.0,0.0,1
+next_report,,2010,_MARKET total ceded_premium,815834000.0,815834000.0,0.0,1
+next_report,,2011,_MARKET total ceded_premium,851794000.0,436678000.0,-415116000.0,0
+next_report,,2012,_MARKET total ceded_premium,144684000.0,144684000.0,0.0,1
+next_report,,2013,_MARKET total ceded_premium,1306278000.0,1306278000.0,0.0,1
+next_report,,2014,_MARKET total ceded_premium,5840401000.0,5840401000.0,0.0,1
+next_report,,2017,_MARKET total ceded_premium,3144137000.0,3144137000.0,0.0,1
+next_report,,2023,_MARKET total ceded_premium,656720000.0,656720000.0,0.0,1
+next_report,,2009,_MARKET total claims,5409674000.0,5409675000.0,1000.0,1
+next_report,,2010,_MARKET total claims,6108865000.0,6108864000.0,-1000.0,1
+next_report,,2011,_MARKET total claims,5117431000.0,4831414000.0,-286017000.0,0
+next_report,,2012,_MARKET total claims,5268974000.0,5268974000.0,0.0,1
+next_report,,2013,_MARKET total claims,7349650000.0,7349650000.0,0.0,1
+next_report,,2014,_MARKET total claims,7434109000.0,7434109000.0,0.0,1
+next_report,,2017,_MARKET total claims,13417137000.0,13417137000.0,0.0,1
+next_report,,2023,_MARKET total claims,17419473000.0,17419473000.0,0.0,1
+next_report,,2010,_MARKET total commission,591000000.0,591000000.0,0.0,1
+next_report,,2011,_MARKET total commission,670000000.0,670000000.0,0.0,1
+next_report,,2012,_MARKET total commission,687000000.0,687000000.0,0.0,1
+next_report,,2013,_MARKET total commission,506000000.0,506000000.0,0.0,1
+next_report,,2014,_MARKET total commission,411000000.0,411000000.0,0.0,1
+next_report,,2015,_MARKET total commission,756000000.0,756000000.0,0.0,1
+next_report,,2016,_MARKET total commission,893000000.0,893000000.0,0.0,1
+next_report,,2017,_MARKET total commission,1032000000.0,1032000000.0,0.0,1
+next_report,,2018,_MARKET total commission,1137000000.0,1137000000.0,0.0,1
+next_report,,2019,_MARKET total commission,1220000000.0,1220000000.0,0.0,1
+next_report,,2020,_MARKET total commission,1144000000.0,1144000000.0,0.0,1
+next_report,,2021,_MARKET total commission,1391000000.0,1391000000.0,0.0,1
+next_report,,2023,_MARKET total commission,1317631000.0,1317631000.0,0.0,1
+next_report,,2011,_MARKET total gross_premium,15500000000.0,15500000000.0,0.0,1
+next_report,,2012,_MARKET total gross_premium,15530000000.0,15530000000.0,0.0,1
+next_report,,2013,_MARKET total gross_premium,17826000000.0,17826000000.0,0.0,1
+next_report,,2014,_MARKET total gross_premium,18099000000.0,18099000000.0,0.0,1
+next_report,,2015,_MARKET total gross_premium,17563000000.0,17563000000.0,0.0,1
+next_report,,2016,_MARKET total gross_premium,19669000000.0,19669000000.0,0.0,1
+next_report,,2017,_MARKET total gross_premium,22711000000.0,22711000000.0,0.0,1
+next_report,,2018,_MARKET total gross_premium,20483000000.0,20483000000.0,0.0,1
+next_report,,2019,_MARKET total gross_premium,20884000000.0,20884000000.0,0.0,1
+next_report,,2020,_MARKET total gross_premium,22352000000.0,22352000000.0,0.0,1
+next_report,,2021,_MARKET total gross_premium,25277000000.0,25277000000.0,0.0,1
+next_report,,2023,_MARKET total gross_premium,31628388000.0,31628388000.0,0.0,1
+next_report,,2010,_MARKET total investment_income,1616000000.0,1616000000.0,0.0,1
+next_report,,2011,_MARKET total investment_income,2094000000.0,2094000000.0,0.0,1
+next_report,,2012,_MARKET total investment_income,2350000000.0,2350000000.0,0.0,1
+next_report,,2013,_MARKET total investment_income,2711000000.0,2711000000.0,0.0,1
+next_report,,2014,_MARKET total investment_income,2653000000.0,2653000000.0,0.0,1
+next_report,,2015,_MARKET total investment_income,2853000000.0,2853000000.0,0.0,1
+next_report,,2016,_MARKET total investment_income,2693000000.0,2693000000.0,0.0,1
+next_report,,2017,_MARKET total investment_income,2590000000.0,2590000000.0,0.0,1
+next_report,,2018,_MARKET total investment_income,2706000000.0,2706000000.0,0.0,1
+next_report,,2019,_MARKET total investment_income,2434000000.0,2434000000.0,0.0,1
+next_report,,2020,_MARKET total investment_income,2476000000.0,2476000000.0,0.0,1
+next_report,,2021,_MARKET total investment_income,3314000000.0,3314000000.0,0.0,1
+next_report,,2023,_MARKET total investment_income,3473563000.0,3473563000.0,0.0,1
+next_report,,2011,_MARKET total management_expenses,3678000000.0,3678000000.0,0.0,1
+next_report,,2012,_MARKET total management_expenses,3866000000.0,3866000000.0,0.0,1
+next_report,,2013,_MARKET total management_expenses,4022000000.0,4022000000.0,0.0,1
+next_report,,2014,_MARKET total management_expenses,4524000000.0,4524000000.0,0.0,1
+next_report,,2015,_MARKET total management_expenses,4866000000.0,4866000000.0,0.0,1
+next_report,,2016,_MARKET total management_expenses,5130000000.0,5130000000.0,0.0,1
+next_report,,2017,_MARKET total management_expenses,5342000000.0,5342000000.0,0.0,1
+next_report,,2018,_MARKET total management_expenses,6193000000.0,6193000000.0,0.0,1
+next_report,,2019,_MARKET total management_expenses,5223000000.0,5223000000.0,0.0,1
+next_report,,2020,_MARKET total management_expenses,5641000000.0,5641000000.0,0.0,1
+next_report,,2021,_MARKET total management_expenses,5924000000.0,5924000000.0,0.0,1
+next_report,,2023,_MARKET total management_expenses,6745266000.0,6745266000.0,0.0,1
+next_report,,2010,_MARKET total net_premium,11741318000.0,11741319000.0,1000.0,1
+next_report,,2011,_MARKET total net_premium,14646811000.0,15062937000.0,416126000.0,0
+next_report,,2012,_MARKET total net_premium,15383453000.0,15383454000.0,1000.0,1
+next_report,,2013,_MARKET total net_premium,16519680000.0,16519680000.0,0.0,1
+next_report,,2014,_MARKET total net_premium,12277350000.0,12277350000.0,0.0,1
+next_report,,2017,_MARKET total net_premium,19566858000.0,19566858000.0,0.0,1
+next_report,,2023,_MARKET total net_premium,30971668000.0,30971668000.0,0.0,1
+next_report,,2023,_MARKET total profit_after_tax,1187984000.0,1187984000.0,0.0,1
+next_report,,2009,_MARKET total regulated_liabilities,33853584000.0,22081685000.0,-11771899000.0,0
+next_report,,2010,_MARKET total regulated_liabilities,23543932000.0,35914412000.0,12370480000.0,0
+next_report,,2011,_MARKET total regulated_liabilities,43022655000.0,43729518000.0,706863000.0,1
+next_report,,2012,_MARKET total regulated_liabilities,48191054000.0,48191054000.0,0.0,1
+next_report,,2015,_MARKET total regulated_liabilities,68550000000.0,68550000000.0,0.0,1
+next_report,,2016,_MARKET total regulated_liabilities,71605000000.0,71605000000.0,0.0,1
+next_report,,2017,_MARKET total regulated_liabilities,75651000000.0,75651000000.0,0.0,1
+next_report,,2018,_MARKET total regulated_liabilities,74830000000.0,74830000000.0,0.0,1
+next_report,,2019,_MARKET total regulated_liabilities,76950000000.0,76950000000.0,0.0,1
+next_report,,2020,_MARKET total regulated_liabilities,82098000000.0,82098000000.0,0.0,1
+next_report,,2021,_MARKET total regulated_liabilities,89068000000.0,89068000000.0,0.0,1
+next_report,,2023,_MARKET total regulated_liabilities,100150287000.0,100150287000.0,0.0,1
+next_report,,2009,_MARKET total solvency_available,3652835000.0,3652835000.0,0.0,1
+next_report,,2010,_MARKET total solvency_available,4317245000.0,4317245000.0,0.0,1
+next_report,,2011,_MARKET total solvency_available,4758976000.0,4718879000.0,-40097000.0,1
+next_report,,2012,_MARKET total solvency_available,9797767000.0,9797767000.0,0.0,1
+next_report,,2013,_MARKET total solvency_available,7870375000.0,7870375000.0,0.0,1
+next_report,,2014,_MARKET total solvency_available,7695412000.0,7695412000.0,0.0,1
+next_report,,2017,_MARKET total solvency_available,8617817000.0,8617817000.0,0.0,1
+next_report,,2023,_MARKET total solvency_available,10678755000.0,10934825000.0,256070000.0,0
+next_report,,2009,_MARKET total solvency_required,1421593000.0,1421593000.0,0.0,1
+next_report,,2010,_MARKET total solvency_required,1597076000.0,1597076000.0,0.0,1
+next_report,,2011,_MARKET total solvency_required,1884945000.0,1903195000.0,18250000.0,1
+next_report,,2012,_MARKET total solvency_required,2159191000.0,2159191000.0,0.0,1
+next_report,,2013,_MARKET total solvency_required,2505482000.0,2505482000.0,0.0,1
+next_report,,2014,_MARKET total solvency_required,2680941000.0,2680941000.0,0.0,1
+next_report,,2017,_MARKET total solvency_required,3341051000.0,3261479000.0,-79572000.0,0
+next_report,,2023,_MARKET total solvency_required,4531162000.0,4681508000.0,150346000.0,0

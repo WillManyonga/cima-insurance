@@ -1,0 +1,4 @@
+company_id,display_name,stream_id,segment,group,status,notes
+star_life_tcd,STAR Vie,star_life_tcd,life,STAR,,
+saar_nl_tcd,SAAR,saar_nl_tcd,non_life,SAAR,,
+star_nl_tcd,STAR Nationale,star_nl_tcd,non_life,STAR,,

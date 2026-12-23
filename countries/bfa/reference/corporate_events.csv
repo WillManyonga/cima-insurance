@@ -1,0 +1,4 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2018,rename,allianz_life_bfa,allianz_life_bfa,allianz_life_bfa,Allianz Vie is printed as 'Sunu Vie (ex. Allianz)' next to the existing Sunu Vie,FANAF yearbooks
+2020,merger,allianz_life_bfa,sunu_life_bfa,sunu_life_bfa,Inferred: the former Allianz Vie stops and Sunu Vie rises from CFAF 4.2bn (2018) to 11.1bn (2020),FANAF yearbooks
+2018,rename,raynal_nl_bfa,raynal_nl_bfa,raynal_nl_bfa,"Raynal is printed as Sunu for 2013 to 2017 and as Raynal again from 2018, with the same premium under both names; Sunu's name moves to the former Allianz",FANAF yearbooks

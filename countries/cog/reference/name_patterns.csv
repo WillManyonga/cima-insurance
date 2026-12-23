@@ -1,0 +1,11 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^AGC LIFE COG$,agc_life_cog,,,ids are resolved in tools/build_figures.py
+20,^NSIA LIFE COG$,nsia_life_cog,,,ids are resolved in tools/build_figures.py
+30,^ALLIANZ NL COG$,allianz_nl_cog,,,ids are resolved in tools/build_figures.py
+40,^AMC NL COG$,amc_nl_cog,,,ids are resolved in tools/build_figures.py
+50,^ARC NL COG$,arc_nl_cog,,,ids are resolved in tools/build_figures.py
+60,^AGC NL COG$,agc_nl_cog,,,ids are resolved in tools/build_figures.py
+70,^AFRICAINE NL COG$,africaine_nl_cog,,,ids are resolved in tools/build_figures.py
+80,^NSIA NL COG$,nsia_nl_cog,,,ids are resolved in tools/build_figures.py
+90,^SANLAMALLIANZ NL COG$,sanlamallianz_nl_cog,,,ids are resolved in tools/build_figures.py
+100,^SUNU NL COG$,sunu_nl_cog,,,ids are resolved in tools/build_figures.py

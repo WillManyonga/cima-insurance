@@ -1,0 +1,2 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2022,sale,allianz_nl_cog,sunu_nl_cog,sunu_nl_cog,Inferred: Allianz last appears for 2021 and Sunu first appears for 2022 with a similar premium,FANAF yearbooks

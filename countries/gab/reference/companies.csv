@@ -1,0 +1,12 @@
+company_id,display_name,stream_id,segment,group,status,notes
+nsia_life_gab,NSIA,nsia_life_gab,life,NSIA,,
+ogar_life_gab,OGAR Vie,ogar_life_gab,life,OGAR,,
+sanlamallianz_life_gab,"SanlamAllianz (formerly Colina, Saham, Sanlam)",sanlamallianz_life_gab,life,SanlamAllianz,,
+sunu_life_gab,Sunu Vie (formerly UAG Vie),sunu_life_gab,life,Sunu,,
+adg_nl_gab,Assurances du Gabon,adg_nl_gab,non_life,,,
+assinco_nl_gab,ASSINCO,assinco_nl_gab,non_life,,,
+axa_nl_gab,AXA,axa_nl_gab,non_life,AXA,,
+sanlamallianz_nl_gab,"SanlamAllianz (formerly Colina, Saham, Sanlam)",sanlamallianz_nl_gab,non_life,SanlamAllianz,,
+nsia_nl_gab,NSIA,nsia_nl_gab,non_life,NSIA,,
+ogar_nl_gab,OGAR,ogar_nl_gab,non_life,OGAR,,
+sunu_nl_gab,Sunu,sunu_nl_gab,non_life,Sunu,,

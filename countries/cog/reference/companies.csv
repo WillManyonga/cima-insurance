@@ -1,0 +1,11 @@
+company_id,display_name,stream_id,segment,group,status,notes
+agc_life_cog,AGC Vie,agc_life_cog,life,AGC,,
+nsia_life_cog,NSIA,nsia_life_cog,life,NSIA,,
+allianz_nl_cog,Allianz (formerly AGF),allianz_nl_cog,non_life,SanlamAllianz,,
+amc_nl_cog,AMC Congo,amc_nl_cog,non_life,,,
+arc_nl_cog,ARC,arc_nl_cog,non_life,,,
+agc_nl_cog,AGC,agc_nl_cog,non_life,AGC,,
+africaine_nl_cog,L'Africaine des Assurances,africaine_nl_cog,non_life,L'Africaine,,
+nsia_nl_cog,NSIA,nsia_nl_cog,non_life,NSIA,,
+sanlamallianz_nl_cog,"SanlamAllianz (formerly Colina, Saham, Sanlam)",sanlamallianz_nl_cog,non_life,SanlamAllianz,,
+sunu_nl_cog,Sunu,sunu_nl_cog,non_life,Sunu,,

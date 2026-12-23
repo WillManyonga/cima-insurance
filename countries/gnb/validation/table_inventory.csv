@@ -1,0 +1,47 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/cima_report_2019.pdf,2019,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,2,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2019.pdf,2019,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,1,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2019.pdf,2019,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,2,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2019.pdf,2019,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,1,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2019.pdf,2019,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,1,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2019.pdf,2019,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,1,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,1,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,1,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,1,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,1,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),1,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,4,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2020.pdf,2020,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,2,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2020.pdf,2020,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,4,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2020.pdf,2020,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,2,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2020.pdf,2020,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,2,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2020.pdf,2020,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,2,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,2,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,2,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,2,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,2,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),2,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2021.pdf,2021,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2021.pdf,2021,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2021.pdf,2021,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2021.pdf,2021,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2021.pdf,2021,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA,1,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2022.pdf,2022,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2022.pdf,2022,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2022.pdf,2022,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2022.pdf,2022,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2022.pdf,2022,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA,1,tableau_n_38_evolution_des_primes_emises,figures

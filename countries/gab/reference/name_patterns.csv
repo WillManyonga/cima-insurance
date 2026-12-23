@@ -1,0 +1,12 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^NSIA LIFE GAB$,nsia_life_gab,,,ids are resolved in tools/build_figures.py
+20,^OGAR LIFE GAB$,ogar_life_gab,,,ids are resolved in tools/build_figures.py
+30,^SANLAMALLIANZ LIFE GAB$,sanlamallianz_life_gab,,,ids are resolved in tools/build_figures.py
+40,^SUNU LIFE GAB$,sunu_life_gab,,,ids are resolved in tools/build_figures.py
+50,^ADG NL GAB$,adg_nl_gab,,,ids are resolved in tools/build_figures.py
+60,^ASSINCO NL GAB$,assinco_nl_gab,,,ids are resolved in tools/build_figures.py
+70,^AXA NL GAB$,axa_nl_gab,,,ids are resolved in tools/build_figures.py
+80,^SANLAMALLIANZ NL GAB$,sanlamallianz_nl_gab,,,ids are resolved in tools/build_figures.py
+90,^NSIA NL GAB$,nsia_nl_gab,,,ids are resolved in tools/build_figures.py
+100,^OGAR NL GAB$,ogar_nl_gab,,,ids are resolved in tools/build_figures.py
+110,^SUNU NL GAB$,sunu_nl_gab,,,ids are resolved in tools/build_figures.py

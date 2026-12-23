@@ -1,0 +1,467 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/cima_report_2010.pdf,2010,4,17,Tableau n°2: Evolution des primes émises en assurances non vie par marchés-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2010.pdf,2010,4,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2010.pdf,2010,4,21,Tableau n°5:: Evolution des produits financiers nets en assurances non vie par marché-zone zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2010.pdf,2010,4,23,Tableau n°6: Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2010.pdf,2010,4,28,"Tableau n°10: Evolution du chiffre d'affaires de la branche ""Accidents corporels et maladie"" par marchés-zone CIMA",3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2010.pdf,2010,4,30,Tableau 12: Evolution du chiffres d'affaires de la branche ''Automobile'' par marché-Zone CIMA,3,tableau_12_evolution_du_chiffres_d_affai,figures
+data/raw/cima_report_2010.pdf,2010,4,32,"Tableau n°14:Evolution du chiffre d'affaires de la branche ""Incendie et autres dommages aux biens"" par marché-zone CIMA",3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2010.pdf,2010,4,34,"Tableau n°16: Evolution du chiffre d'affaires de la branche ""Responsabilité civile générale"" par marché-zone CIMA",3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2010.pdf,2010,4,36,"Tableau n°18: Evolution du chiffre d'affaires de la branche ""Transport"" par marché-zone CIMA",3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2010.pdf,2010,4,38,"Tableau n°20: Evolution du chiffre d'affaires de la branche ""Autres risques directs dommages"" par marché-zone CIMA and 1 other table(s)",3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2010.pdf,2010,4,49,Tableau n°30: Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché-zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2010.pdf,2010,4,50,Tableau n°31:: Evolution des produits financiers nets en assurances vie et capitalisation par marchés--zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2010.pdf,2010,4,52,Tableau n°32: Evolution des commissions en assurances vie et capitalisation par marché-zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2010.pdf,2010,4,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_63_evolution_des_engagements_r,figures
+data/raw/cima_report_2011.pdf,2011,4,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2011.pdf,2011,4,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2011.pdf,2011,4,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2011.pdf,2011,4,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2011.pdf,2011,4,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2011.pdf,2011,4,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2011.pdf,2011,4,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2011.pdf,2011,4,48,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2011.pdf,2011,4,51,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2011.pdf,2011,4,52,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2011.pdf,2011,4,54,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2011.pdf,2011,4,55,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2011.pdf,2011,4,61,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 1 other table(s),1,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,61,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 2 other table(s),2,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,63,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA,2,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,63,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 1 other table(s),2,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,63,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 4 other table(s),2,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,67,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),2,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,81,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),2,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2011.pdf,2011,4,87,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,2,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2012.pdf,2012,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2012.pdf,2012,4,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2012.pdf,2012,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2012.pdf,2012,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2012.pdf,2012,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2012.pdf,2012,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2012.pdf,2012,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2012.pdf,2012,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2012.pdf,2012,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2012.pdf,2012,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2012.pdf,2012,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2012.pdf,2012,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 2 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 1 other table(s),3,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 4 other table(s),3,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,66,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,80,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2012.pdf,2012,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2013.pdf,2013,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2013.pdf,2013,4,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2013.pdf,2013,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2013.pdf,2013,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2013.pdf,2013,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2013.pdf,2013,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2013.pdf,2013,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2013.pdf,2013,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2013.pdf,2013,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2013.pdf,2013,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2013.pdf,2013,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2013.pdf,2013,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 2 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 1 other table(s),3,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA and 4 other table(s),3,tableau_n_40_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,66,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,80,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2013.pdf,2013,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,2,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2014.pdf,2014,4,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2014.pdf,2014,4,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2014.pdf,2014,4,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2014.pdf,2014,4,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2014.pdf,2014,4,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2014.pdf,2014,4,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2014.pdf,2014,4,48,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2014.pdf,2014,4,51,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2014.pdf,2014,4,52,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2014.pdf,2014,4,54,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2014.pdf,2014,4,55,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2014.pdf,2014,4,61,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,67,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,75,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,77,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,81,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2014.pdf,2014,4,87,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2015.pdf,2015,4,106,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2015.pdf,2015,4,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2015.pdf,2015,4,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2015.pdf,2015,4,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2015.pdf,2015,4,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2015.pdf,2015,4,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2015.pdf,2015,4,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2015.pdf,2015,4,49,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2015.pdf,2015,4,52,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2015.pdf,2015,4,53,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2015.pdf,2015,4,55,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2015.pdf,2015,4,56,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2015.pdf,2015,4,62,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,68,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,76,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,78,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,82,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2015.pdf,2015,4,88,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2016.pdf,2016,4,105,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,5,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2016.pdf,2016,4,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2016.pdf,2016,4,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2016.pdf,2016,4,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2016.pdf,2016,4,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2016.pdf,2016,4,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2016.pdf,2016,4,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2016.pdf,2016,4,49,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2016.pdf,2016,4,52,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2016.pdf,2016,4,53,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2016.pdf,2016,4,55,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2016.pdf,2016,4,56,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2016.pdf,2016,4,62,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,67,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,75,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,77,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,81,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2016.pdf,2016,4,87,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2017.pdf,2017,4,103,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2017.pdf,2017,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2017.pdf,2017,4,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2017.pdf,2017,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2017.pdf,2017,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2017.pdf,2017,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2017.pdf,2017,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2017.pdf,2017,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2017.pdf,2017,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2017.pdf,2017,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2017.pdf,2017,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2017.pdf,2017,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2017.pdf,2017,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA,1,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),2,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,75,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,79,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2017.pdf,2017,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2018.pdf,2018,4,105,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2018.pdf,2018,4,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2018.pdf,2018,4,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2018.pdf,2018,4,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2018.pdf,2018,4,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2018.pdf,2018,4,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2018.pdf,2018,4,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2018.pdf,2018,4,49,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2018.pdf,2018,4,52,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2018.pdf,2018,4,53,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2018.pdf,2018,4,55,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2018.pdf,2018,4,56,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2018.pdf,2018,4,62,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,67,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,75,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,77,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,81,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2018.pdf,2018,4,87,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2019.pdf,2019,4,103,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2019.pdf,2019,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2019.pdf,2019,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2019.pdf,2019,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2019.pdf,2019,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2019.pdf,2019,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2019.pdf,2019,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2019.pdf,2019,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2019.pdf,2019,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2019.pdf,2019,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2019.pdf,2019,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2019.pdf,2019,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2019.pdf,2019,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,75,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,79,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2019.pdf,2019,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2020.pdf,2020,4,103,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2020.pdf,2020,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2020.pdf,2020,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2020.pdf,2020,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2020.pdf,2020,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2020.pdf,2020,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2020.pdf,2020,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2020.pdf,2020,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2020.pdf,2020,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,2,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2020.pdf,2020,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2020.pdf,2020,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2020.pdf,2020,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2020.pdf,2020,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,75,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,79,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2020.pdf,2020,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2021.pdf,2021,4,103,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2021.pdf,2021,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2021.pdf,2021,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2021.pdf,2021,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2021.pdf,2021,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2021.pdf,2021,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2021.pdf,2021,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2021.pdf,2021,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2021.pdf,2021,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2021.pdf,2021,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2021.pdf,2021,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2021.pdf,2021,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2021.pdf,2021,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,75,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,79,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2021.pdf,2021,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures,6,tableau_n_82_evolution_des_engagements_r,figures
+data/raw/cima_report_2022.pdf,2022,4,103,Tableau n° 86 : Evolution des engagements réglementés et de leurs couvertures en assurances vie et capitalisation par marché de la zone CIMA,6,tableau_n_86_evolution_des_engagements_r,figures
+data/raw/cima_report_2022.pdf,2022,4,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA,3,tableau_n_2_evolution_des_primes_emises_,figures
+data/raw/cima_report_2022.pdf,2022,4,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA,6,tableau_n_4_evolution_des_charges_de_sin,figures
+data/raw/cima_report_2022.pdf,2022,4,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA,3,tableau_n_5_evolution_des_produits_finan,figures
+data/raw/cima_report_2022.pdf,2022,4,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA,3,tableau_n_6_evolution_des_commissions_en,figures
+data/raw/cima_report_2022.pdf,2022,4,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA,3,tableau_n_7_evolution_des_autres_charges,figures
+data/raw/cima_report_2022.pdf,2022,4,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA,3,tableau_n_10_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA,3,tableau_n_12_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA,3,tableau_n_14_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA,3,tableau_n_16_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA,3,tableau_n_18_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s),3,tableau_n_20_evolution_du_chiffre_d_affa,figures
+data/raw/cima_report_2022.pdf,2022,4,47,Tableau n° 28 : Evolution des primes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_28_evolution_des_primes_en_ass,figures
+data/raw/cima_report_2022.pdf,2022,4,50,Tableau n° 30 : Evolution des charges de prestations et provisions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_30_evolution_des_charges_de_pr,figures
+data/raw/cima_report_2022.pdf,2022,4,51,Tableau n° 31 : Evolution des produits financiers nets en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_31_evolution_des_produits_fina,figures
+data/raw/cima_report_2022.pdf,2022,4,53,Tableau n° 32 : Evolution des commissions en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_32_evolution_des_commissions_e,figures
+data/raw/cima_report_2022.pdf,2022,4,54,Tableau n° 33 : Evolution des autres charges nettes en assurances vie et capitalisation par marché- zone CIMA,3,tableau_n_33_evolution_des_autres_charge,figures
+data/raw/cima_report_2022.pdf,2022,4,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 3 other table(s),3,tableau_n_38_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,65,Tableau n° 44 : Evolution des primes émises de la branche ''Epargne'' en assurances individuelles par marché-zone CIMA and 1 other table(s),3,tableau_n_44_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA and 3 other table(s),3,tableau_n_52_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,75,Tableau n° 54 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché- zone CIMA,3,tableau_n_54_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,79,Tableau n° 58 : Evolution des primes émises de la branche ''Epargne'' en assurances collectives par marché- Zone CIMA and 1 other table(s),3,tableau_n_58_evolution_des_primes_emises,figures
+data/raw/cima_report_2022.pdf,2022,4,85,Tableau n° 64 : Evolution des primes émises de la branche ''Acceptations vie'' par marché -Zone CIMA,3,tableau_n_64_evolution_des_primes_emises,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 1284,"FANAF market study: total, direct business",1,fanaf_market_study_total_direct_business,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2134,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2153,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2189,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2206,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2225,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 2278,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2019_2023.md,2019,4,line 3045,"FANAF market study: total, direct business",1,fanaf_market_study_total_direct_business,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 1871,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 1890,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 1926,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 1943,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 1962,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2020,4,line 2015,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 1871,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 1890,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 1926,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 1943,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 1962,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2021,4,line 2015,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 1871,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 1890,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 1926,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 1943,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 1962,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2022,4,line 2015,"FANAF market study, section 2.3: table by class",2,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 1871,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 1890,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 1926,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 1943,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 1962,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2023,4,line 2015,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 1871,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 1890,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 1926,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 1943,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 1962,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_markets_2020_2024.md,2024,4,line 2015,"FANAF market study, section 2.3: table by class",3,fanaf_market_study_section_2_3_table_by_,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,156,Le marche de l'assurance: PRIMES EMISES (AFFAIRES DIRECTES),4,le_marche_de_l_assurance_primes_emises_a,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,156,Le marche de l'assurance: RESULTATS ET MARGE (NON VIE),14,le_marche_de_l_assurance_resultats_et_ma,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,156,Le marche de l'assurance: RESULTATS ET MARGE (VIE),4,le_marche_de_l_assurance_resultats_et_ma,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,157,A - Emissions nettes,32,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,157,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2007.pdf,2007,4,157,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,166,Le marche de l'assurance: MARCHE NON VIE,4,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,166,Le marche de l'assurance: MARCHE VIE,3,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,167,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,167,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,167,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,168,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,168,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2009.pdf,2009,4,168,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,177,Le marche de l'assurance: MARCHE NON VIE,8,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,177,Le marche de l'assurance: MARCHE VIE,6,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,178,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,178,B - Sinistralite,15,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,178,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,179,A - Emissions nettes,39,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,179,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2010.pdf,2010,4,179,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,179,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,179,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,179,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,180,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,180,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2011.pdf,2011,4,180,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,175,A - Emissions nettes,28,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,175,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,175,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,176,A - Emissions nettes,38,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,176,B - Sinistralite,16,b_sinistralite,figures
+data/raw/fanaf_yearbook_2012.pdf,2012,4,176,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,185,A - Emissions nettes,3,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,185,B - Prestations versees,4,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,185,C - Autres chiffres cles,8,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,186,A - Emissions nettes,26,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,186,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,186,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,187,A - Emissions nettes,39,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,187,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2013.pdf,2013,4,187,C - Autres chiffres cles,14,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,193,Le marche de l'assurance: MARCHE NON VIE,8,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,193,Le marche de l'assurance: MARCHE VIE,6,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,194,A - Emissions nettes,6,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,194,B - Prestations versees,7,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,194,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,195,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,195,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,195,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,196,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,196,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2014.pdf,2014,4,196,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,193,Le marche de l'assurance: MARCHE NON VIE,8,le_marche_de_l_assurance_marche_non_vie,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,193,Le marche de l'assurance: MARCHE VIE,10,le_marche_de_l_assurance_marche_vie,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,194,A - Emissions nettes,7,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,194,B - Prestations versees,6,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,194,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,195,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,195,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,195,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,196,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,196,B - Sinistralite,17,b_sinistralite,figures
+data/raw/fanaf_yearbook_2015.pdf,2015,4,196,C - Autres chiffres cles,16,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,208,Le marche de l'assurance: CHIFFRES CLES,10,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,209,A - Emissions nettes,8,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,209,B - Prestations versees,9,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,209,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,210,Le marche de l'assurance: CHIFFRES CLES,12,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,211,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,211,B - Sinistralite,13,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,211,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,212,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,212,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2017.pdf,2017,4,212,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,173,Le marche de l'assurance: CHIFFRES CLES,12,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,174,A - Emissions nettes,11,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,174,B - Prestations versees,8,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,174,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,175,Le marche de l'assurance: CHIFFRES CLES,14,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,176,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,176,B - Sinistralite,20,b_sinistralite,figures
+data/raw/fanaf_yearbook_2018.pdf,2018,4,176,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,194,Le marche de l'assurance: CHIFFRES CLES,12,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,195,A - Emissions nettes,11,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,195,B - Prestations versees,11,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,195,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,196,Le marche de l'assurance: CHIFFRES CLES,14,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,197,A - Emissions nettes,24,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,197,B - Sinistralite,12,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,197,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,198,A - Emissions nettes,43,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,198,B - Sinistralite,21,b_sinistralite,figures
+data/raw/fanaf_yearbook_2021.pdf,2021,4,198,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,156,Le marche de l'assurance: CHIFFRES CLES,18,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,157,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,157,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,157,C - Autres chiffres cles,20,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,158,Le marche de l'assurance: CHIFFRES CLES,22,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,159,A - Emissions nettes,34,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,159,B - Sinistralite,14,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,159,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,160,A - Emissions nettes,40,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,160,B - Sinistralite,18,b_sinistralite,figures
+data/raw/fanaf_yearbook_2023.pdf,2023,4,160,C - Autres chiffres cles,24,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,185,Le marche de l'assurance: CHIFFRES CLES,26,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,186,A - Emissions nettes,14,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,186,B - Prestations versees,14,b_prestations_versees,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,186,C - Autres chiffres cles,22,c_autres_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,187,Le marche de l'assurance: CHIFFRES CLES,32,le_marche_de_l_assurance_chiffres_cles,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,188,A - Emissions nettes,42,a_emissions_nettes,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,188,B - Sinistralite,19,b_sinistralite,figures
+data/raw/fanaf_yearbook_2024.pdf,2024,4,188,C - Autres chiffres cles,26,c_autres_chiffres_cles,figures
+several,2013,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",2,derived_benefits_paid_over_premium_insur,figures
+several,2014,4,,"derived: benefits paid over premium, insurers that filed (96% of the market)",2,derived_benefits_paid_over_premium_insur,figures
+several,2015,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",1,derived_benefits_paid_over_premium_insur,figures
+several,2016,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",3,derived_benefits_paid_over_premium_insur,figures
+several,2017,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",3,derived_benefits_paid_over_premium_insur,figures
+several,2018,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",3,derived_benefits_paid_over_premium_insur,figures
+several,2020,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",3,derived_benefits_paid_over_premium_insur,figures
+several,2021,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",4,derived_benefits_paid_over_premium_insur,figures
+several,2022,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",4,derived_benefits_paid_over_premium_insur,figures
+several,2023,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",4,derived_benefits_paid_over_premium_insur,figures
+several,2023,4,,derived: sum of the insurers that filed (100% of the market),4,derived_sum_of_the_insurers_that_filed_1,figures
+several,2024,4,,"derived: benefits paid over premium, insurers that filed (100% of the market)",4,derived_benefits_paid_over_premium_insur,figures
+several,2024,4,,derived: sum of the insurers that filed (100% of the market),4,derived_sum_of_the_insurers_that_filed_1,figures

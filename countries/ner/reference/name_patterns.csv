@@ -1,0 +1,9 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^CNAV LIFE NER$,cnav_life_ner,,,ids are resolved in tools/build_figures.py
+20,^SUNU LIFE NER$,sunu_life_ner,,,ids are resolved in tools/build_figures.py
+30,^SNAR NL NER$,snar_nl_ner,,,ids are resolved in tools/build_figures.py
+40,^SANLAMALLIANZ NL NER$,sanlamallianz_nl_ner,,,ids are resolved in tools/build_figures.py
+50,^CAREN NL NER$,caren_nl_ner,,,ids are resolved in tools/build_figures.py
+60,^NIA NL NER$,nia_nl_ner,,,ids are resolved in tools/build_figures.py
+70,^MBA NL NER$,mba_nl_ner,,,ids are resolved in tools/build_figures.py
+80,^SUNU NL NER$,sunu_nl_ner,,,ids are resolved in tools/build_figures.py

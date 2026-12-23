@@ -1,0 +1,976 @@
+report,year,quarter,segment,company_id,printed_name,product,line,measure,value,file,page,table
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,4718210000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,123481000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,660701000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,2465131000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,238891000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,227286000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,868519000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,134202000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,942287000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,4684000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,322333000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,577245000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_claims,5599000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,1607000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,30818000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,39134000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,202651000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1027402000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,1016275000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1173466000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1301091000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,2516879000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2009,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,3116048000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,7056440000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,138117000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,1141244000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,2858749000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,288330000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,220069000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,1761579000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,648352000.0,data/raw/fanaf_yearbook_2010.pdf,118,A - Emissions nettes
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1497560000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,17450000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,667526000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,577256000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_claims,5200000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,180291000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,49837000.0,data/raw/fanaf_yearbook_2010.pdf,118,B - Sinistralite
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,17561000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,472988000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1428875000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,1523634000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1314539000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1587017000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,3373428000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2010,2010,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,3560278000.0,data/raw/fanaf_yearbook_2010.pdf,118,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,7056440000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,138117000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,1141244000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,2858749000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,288330000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,220069000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,1761579000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,648352000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1497560000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,17450000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,667526000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,577256000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_claims,5200000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,180291000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,49837000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,17561000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,472988000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1428875000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,1565885000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1314539000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1587017000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,3373428000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2010,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,3560278000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,8086184000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,155502000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,999546000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3813936000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,369271000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,298578000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,1875366000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,573984000.0,data/raw/fanaf_yearbook_2011.pdf,122,A - Emissions nettes
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1588456000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,2830000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,542619000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,738742000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_claims,3706000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,1625000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,123160000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,175775000.0,data/raw/fanaf_yearbook_2011.pdf,122,B - Sinistralite
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,55210000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,935884000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1713120000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2218277000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1177974000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1879196000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,4182734000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2011,2011,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,4438957000.0,data/raw/fanaf_yearbook_2011.pdf,122,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,8086184000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,155502000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,999546000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Automobile,nl_motor,gross_premium,3813936000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,369271000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,298578000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,1875366000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,573984000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1588456000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,2830000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,542619000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Automobile,nl_motor,gross_claims,738742000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_claims,3706000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,1625000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,123160000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,175775000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,55210000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,935884000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1713120000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2218277000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1177974000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1879196000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,4182734000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2011,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,4438957000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,9905877000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_premium,272170000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_premium,951055000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Automobile,nl_motor,gross_premium,3784529000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,351511000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,357654000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,784698000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,3404260000.0,data/raw/fanaf_yearbook_2012.pdf,117,A - Emissions nettes
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,2642682000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels,nl_accident_health,gross_claims,12123000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Maladie,nl_accident_health,gross_claims,248944000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Automobile,nl_motor,gross_claims,878094000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,10416000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,390639000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,1102466000.0,data/raw/fanaf_yearbook_2012.pdf,117,B - Sinistralite
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,182848000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,1033568000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,2308646000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,1835860000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1113797000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,1928057000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,4155281000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2012,2012,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,4438957000.0,data/raw/fanaf_yearbook_2012.pdf,117,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,9905877000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,1223225000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3784529000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,351511000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,357654000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_premium,784698000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,3404260000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,2187972000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,363593000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,982711000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,85070000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Transports Aériens,nl_marine_aviation,gross_claims,379639000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,376959000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,182848000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,962566000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,2064746000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2818174000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1113797000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2163917000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,4155281000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2012,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,6319847000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,10769730000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,1792737000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3358566000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,1454427000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,371048000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_premium,434021000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,3358930000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_earned_premium,11064676000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,1552671000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,3331381000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,1772705000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_earned_premium,578105000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_earned_premium,304879000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_earned_premium,3524935000.0,data/raw/fanaf_yearbook_2013.pdf,127,A - Emissions nettes
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1319832000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,214691000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,955274000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,31707000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Aériens,nl_marine_aviation,gross_claims,34867000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,83293000.0,data/raw/fanaf_yearbook_2013.pdf,127,B - Sinistralite
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,235068000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,870912000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1894206000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2927599000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,1776326000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2404950000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,6663455000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2013,2013,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,8938411000.0,data/raw/fanaf_yearbook_2013.pdf,127,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_premium,2725130000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_premium,472881000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_premium,461913000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_premium,281246000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_premium,342873000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_premium,256191000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_premium,76172000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_premium,833854000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_earned_premium,2444847000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,454929000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,501833000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_earned_premium,293974000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,349422000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_earned_premium,214499000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_earned_premium,67898000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_earned_premium,562292000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_claims,498722000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_claims,205160000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_claims,4332000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_claims,107533000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_claims,28923000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_claims,96727000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_claims,56047000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,investment income,nl_total,investment_income,128193000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,commission,nl_total,commission,409640000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,management expenses,nl_total,management_expenses,594472000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,underwriting result,nl_total,underwriting_result,452964000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency required,nl_total,solvency_required,489028000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency available,nl_total,solvency_available,1275850000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,regulated liabilities,nl_total,regulated_liabilities,1707995000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,admitted assets,nl_total,admitted_assets,2356634000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_premium,3026160000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_premium,564833000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_premium,245930000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_premium,594323000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_premium,395503000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_premium,306797000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_premium,99955000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_premium,818819000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_earned_premium,3113064000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,609292000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,308597000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_earned_premium,467660000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,380951000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_earned_premium,343566000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_earned_premium,9548000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_earned_premium,89937000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_earned_premium,903512000.0,data/raw/fanaf_yearbook_2014.pdf,128,A - Emissions nettes
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_claims,689483000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_claims,171239000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_claims,103583000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_claims,137727000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_claims,66004000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_claims,171244000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_claims,25825000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_claims,13861000.0,data/raw/fanaf_yearbook_2014.pdf,128,B - Sinistralite
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,investment income,nl_total,investment_income,139195000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,commission,nl_total,commission,505372000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,management expenses,nl_total,management_expenses,610660000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,underwriting result,nl_total,underwriting_result,731168000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency required,nl_total,solvency_required,452360000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency available,nl_total,solvency_available,1684142000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,regulated liabilities,nl_total,regulated_liabilities,2686530000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,admitted assets,nl_total,admitted_assets,3074678000.0,data/raw/fanaf_yearbook_2014.pdf,128,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,10769730000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,1792737000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3358566000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,1454427000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,371048000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_premium,434021000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,3358930000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_earned_premium,11064676000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,1552671000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,3331381000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,1772705000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_earned_premium,578105000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_earned_premium,304879000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_earned_premium,3524935000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1319772000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,214691000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,955274000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,31707000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Transports Aériens,nl_marine_aviation,gross_claims,34867000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,83233000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,235068000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,870912000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1894206000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2927599000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,751736000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2404950000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,6663455000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2013,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,8938411000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,9638986000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,1940292000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3017312000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,745395000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Transports Maritimes,nl_marine_aviation,gross_premium,288375000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_premium,3647611000.0,data/raw/fanaf_yearbook_2014.pdf,129,A - Emissions nettes
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1615228000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,269315000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,1012274000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,55102000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Transports Aériens,nl_marine_aviation,gross_claims,73183000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,205354000.0,data/raw/fanaf_yearbook_2014.pdf,129,B - Sinistralite
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,121174000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,933507000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,2033745000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2620902000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,2487607000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2487607000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,5895186000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2014,2014,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,6802348000.0,data/raw/fanaf_yearbook_2014.pdf,129,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,9638986000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,1940292000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,3017312000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,3647611000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,745395000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,288375000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_earned_premium,6032153000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,1190764000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,2271751000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,2293408000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_earned_premium,276231000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,1614958000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,269045000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,1012274000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,55102000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,73183000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,205354000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,121174000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,293000000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,2033745000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,2520902000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,751736000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2487607000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,5895186000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,6802348000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_premium,8357444000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_premium,2363872000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_premium,2365586000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_premium,3099983000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_premium,335581000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_premium,192422000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_earned_premium,5676240000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,1539721000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,2033453000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,1708064000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_earned_premium,260068000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_earned_premium,134934000.0,data/raw/fanaf_yearbook_2015.pdf,125,A - Emissions nettes
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Ensemble,nl_total,gross_claims,2712324000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Accidents corporels et maladie,nl_accident_health,gross_claims,397752000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Automobile : Responsabilité Civile,nl_motor,gross_claims,1048505000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,RC Générale,nl_liability,gross_claims,154957000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Autres Transports,nl_marine_aviation,gross_claims,1003355000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,Autres Risques,nl_other,gross_claims,107755000.0,data/raw/fanaf_yearbook_2015.pdf,125,B - Sinistralite
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,investment income,nl_total,investment_income,172326000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,commission,nl_total,commission,889820000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,management expenses,nl_total,management_expenses,1851325000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,underwriting result,nl_total,underwriting_result,1998870000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,solvency required,nl_total,solvency_required,887308000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,solvency available,nl_total,solvency_available,2602221000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,regulated liabilities,nl_total,regulated_liabilities,5021641000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2015,4,non_life,egico_nl_gnq,EGICO SA,admitted assets,nl_total,admitted_assets,5959291000.0,data/raw/fanaf_yearbook_2015.pdf,125,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_premium,3026160000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_premium,564833000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_premium,245930000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_premium,594323000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_premium,395503000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_premium,306797000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_premium,99955000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_premium,818819000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_earned_premium,3113064000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,609292000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,308597000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_earned_premium,467660000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,380951000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_earned_premium,343566000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_earned_premium,9548000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_earned_premium,89937000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_earned_premium,903512000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_claims,689073000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_claims,171239000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_claims,103583000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_claims,137317000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_claims,66004000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_claims,171244000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_claims,25825000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_claims,13861000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,investment income,nl_total,investment_income,139195000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,commission,nl_total,commission,505372000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,management expenses,nl_total,management_expenses,610650000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,underwriting result,nl_total,underwriting_result,731168000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency required,nl_total,solvency_required,452360000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency available,nl_total,solvency_available,1572423000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,regulated liabilities,nl_total,regulated_liabilities,2686530000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2014,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,admitted assets,nl_total,admitted_assets,3074238000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_premium,3351256000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_premium,474698000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_premium,194320000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_premium,366229000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_premium,339588000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_premium,245247000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_premium,150737000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_premium,29110000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_premium,1551327000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_earned_premium,3411004000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_earned_premium,517065000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_earned_premium,243527000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_earned_premium,500420000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_earned_premium,363778000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_earned_premium,246229000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Transports Maritimes,nl_marine_aviation,gross_earned_premium,110917000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_earned_premium,36429000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_earned_premium,1392639000.0,data/raw/fanaf_yearbook_2015.pdf,126,A - Emissions nettes
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Ensemble,nl_total,gross_claims,2532745000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Accidents corporels et maladie,nl_accident_health,gross_claims,387773000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Responsabilité Civile,nl_motor,gross_claims,-2979000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Automobile : Autres risques,nl_motor,gross_claims,67793000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Incendie et autres dommages aux biens,nl_property,gross_claims,-36371000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,RC Générale,nl_liability,gross_claims,-18480000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Transports,nl_marine_aviation,gross_claims,15510000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,Autres Risques,nl_other,gross_claims,2119499000.0,data/raw/fanaf_yearbook_2015.pdf,126,B - Sinistralite
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,investment income,nl_total,investment_income,248183000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,commission,nl_total,commission,379333000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,management expenses,nl_total,management_expenses,730805000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,underwriting result,nl_total,underwriting_result,638169000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency required,nl_total,solvency_required,335126000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,solvency available,nl_total,solvency_available,1868589000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,regulated liabilities,nl_total,regulated_liabilities,3963356000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2015,2015,4,non_life,africaine_nl_gnq,L'AFRICAINE DES ASSURANCES,admitted assets,nl_total,admitted_assets,4050023000.0,data/raw/fanaf_yearbook_2015.pdf,126,C - Autres chiffres cles
+2010,2008,4,non_life,_market,,Tableau n°2,nl_total,gross_premium,5780000000.0,data/raw/cima_report_2010.pdf,17,Tableau n°2: Evolution des primes émises en assurances non vie par marchés-zone CIMA
+2010,2009,4,non_life,_market,,Tableau n°2,nl_total,gross_premium,6927000000.0,data/raw/cima_report_2010.pdf,17,Tableau n°2: Evolution des primes émises en assurances non vie par marchés-zone CIMA
+2010,2010,4,non_life,_market,,Tableau n°2,nl_total,gross_premium,10794000000.0,data/raw/cima_report_2010.pdf,17,Tableau n°2: Evolution des primes émises en assurances non vie par marchés-zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°4,nl_total,gross_claims,849000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°4,nl_total,gross_earned_premium,5167000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2009,4,non_life,_market,,Tableau n°4,nl_total,gross_claims,1833000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2009,4,non_life,_market,,Tableau n°4,nl_total,gross_earned_premium,6993000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2010,4,non_life,_market,,Tableau n°4,nl_total,gross_claims,2313000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2010,4,non_life,_market,,Tableau n°4,nl_total,gross_earned_premium,10636000000.0,data/raw/cima_report_2010.pdf,20,Tableau n°4: Evolution des charges de sinistres en assurances dommage par marché-zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°5,nl_total,investment_income,53000000.0,data/raw/cima_report_2010.pdf,21,Tableau n°5:: Evolution des produits financiers nets en assurances non vie par marché-zone zone CIMA
+2010,2009,4,non_life,_market,,Tableau n°5,nl_total,investment_income,25000000.0,data/raw/cima_report_2010.pdf,21,Tableau n°5:: Evolution des produits financiers nets en assurances non vie par marché-zone zone CIMA
+2010,2010,4,non_life,_market,,Tableau n°5,nl_total,investment_income,-135000000.0,data/raw/cima_report_2010.pdf,21,Tableau n°5:: Evolution des produits financiers nets en assurances non vie par marché-zone zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°6,nl_total,commission,491000000.0,data/raw/cima_report_2010.pdf,23,Tableau n°6: Evolution des commissions en assurances non vie par marché-zone CIMA
+2010,2009,4,non_life,_market,,Tableau n°6,nl_total,commission,512000000.0,data/raw/cima_report_2010.pdf,23,Tableau n°6: Evolution des commissions en assurances non vie par marché-zone CIMA
+2010,2010,4,non_life,_market,,Tableau n°6,nl_total,commission,993000000.0,data/raw/cima_report_2010.pdf,23,Tableau n°6: Evolution des commissions en assurances non vie par marché-zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°10,nl_accident_health,gross_premium,709000000.0,data/raw/cima_report_2010.pdf,28,"Tableau n°10: Evolution du chiffre d'affaires de la branche ""Accidents corporels et maladie"" par marchés-zone CIMA"
+2010,2009,4,non_life,_market,,Tableau n°10,nl_accident_health,gross_premium,968000000.0,data/raw/cima_report_2010.pdf,28,"Tableau n°10: Evolution du chiffre d'affaires de la branche ""Accidents corporels et maladie"" par marchés-zone CIMA"
+2010,2010,4,non_life,_market,,Tableau n°10,nl_accident_health,gross_premium,1588000000.0,data/raw/cima_report_2010.pdf,28,"Tableau n°10: Evolution du chiffre d'affaires de la branche ""Accidents corporels et maladie"" par marchés-zone CIMA"
+2010,2008,4,non_life,_market,,Tableau 12,nl_motor,gross_premium,2643000000.0,data/raw/cima_report_2010.pdf,30,Tableau 12: Evolution du chiffres d'affaires de la branche ''Automobile'' par marché-Zone CIMA
+2010,2009,4,non_life,_market,,Tableau 12,nl_motor,gross_premium,3037000000.0,data/raw/cima_report_2010.pdf,30,Tableau 12: Evolution du chiffres d'affaires de la branche ''Automobile'' par marché-Zone CIMA
+2010,2010,4,non_life,_market,,Tableau 12,nl_motor,gross_premium,3731000000.0,data/raw/cima_report_2010.pdf,30,Tableau 12: Evolution du chiffres d'affaires de la branche ''Automobile'' par marché-Zone CIMA
+2010,2008,4,non_life,_market,,Tableau n°14,nl_property,gross_premium,365000000.0,data/raw/cima_report_2010.pdf,32,"Tableau n°14:Evolution du chiffre d'affaires de la branche ""Incendie et autres dommages aux biens"" par marché-zone CIMA"
+2010,2009,4,non_life,_market,,Tableau n°14,nl_property,gross_premium,672000000.0,data/raw/cima_report_2010.pdf,32,"Tableau n°14:Evolution du chiffre d'affaires de la branche ""Incendie et autres dommages aux biens"" par marché-zone CIMA"
+2010,2010,4,non_life,_market,,Tableau n°14,nl_property,gross_premium,729000000.0,data/raw/cima_report_2010.pdf,32,"Tableau n°14:Evolution du chiffre d'affaires de la branche ""Incendie et autres dommages aux biens"" par marché-zone CIMA"
+2010,2008,4,non_life,_market,,Tableau n°16,nl_liability,gross_premium,293000000.0,data/raw/cima_report_2010.pdf,34,"Tableau n°16: Evolution du chiffre d'affaires de la branche ""Responsabilité civile générale"" par marché-zone CIMA"
+2010,2009,4,non_life,_market,,Tableau n°16,nl_liability,gross_premium,303000000.0,data/raw/cima_report_2010.pdf,34,"Tableau n°16: Evolution du chiffre d'affaires de la branche ""Responsabilité civile générale"" par marché-zone CIMA"
+2010,2010,4,non_life,_market,,Tableau n°16,nl_liability,gross_premium,317000000.0,data/raw/cima_report_2010.pdf,34,"Tableau n°16: Evolution du chiffre d'affaires de la branche ""Responsabilité civile générale"" par marché-zone CIMA"
+2010,2008,4,non_life,_market,,Tableau n°18,nl_marine_aviation,gross_premium,395000000.0,data/raw/cima_report_2010.pdf,36,"Tableau n°18: Evolution du chiffre d'affaires de la branche ""Transport"" par marché-zone CIMA"
+2010,2009,4,non_life,_market,,Tableau n°18,nl_marine_aviation,gross_premium,1226000000.0,data/raw/cima_report_2010.pdf,36,"Tableau n°18: Evolution du chiffre d'affaires de la branche ""Transport"" par marché-zone CIMA"
+2010,2010,4,non_life,_market,,Tableau n°18,nl_marine_aviation,gross_premium,3431000000.0,data/raw/cima_report_2010.pdf,36,"Tableau n°18: Evolution du chiffre d'affaires de la branche ""Transport"" par marché-zone CIMA"
+2010,2008,4,non_life,_market,,Tableau n°20,nl_other,gross_premium,1375000000.0,data/raw/cima_report_2010.pdf,38,"Tableau n°20: Evolution du chiffre d'affaires de la branche ""Autres risques directs dommages"" par marché-zone CIMA"
+2010,2009,4,non_life,_market,,Tableau n°20,nl_other,gross_premium,721000000.0,data/raw/cima_report_2010.pdf,38,"Tableau n°20: Evolution du chiffre d'affaires de la branche ""Autres risques directs dommages"" par marché-zone CIMA"
+2010,2010,4,non_life,_market,,Tableau n°20,nl_other,gross_premium,999000000.0,data/raw/cima_report_2010.pdf,38,"Tableau n°20: Evolution du chiffre d'affaires de la branche ""Autres risques directs dommages"" par marché-zone CIMA"
+2010,2008,4,non_life,_market,,Tableau n°63,nl_total,regulated_liabilities,2932000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2010,2008,4,non_life,_market,,Tableau n°63,nl_total,admitted_assets,4220000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2010,2009,4,non_life,_market,,Tableau n°63,nl_total,regulated_liabilities,3333000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2010,2009,4,non_life,_market,,Tableau n°63,nl_total,admitted_assets,3969000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2010,2010,4,non_life,_market,,Tableau n°63,nl_total,regulated_liabilities,4270000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2010,2010,4,non_life,_market,,Tableau n°63,nl_total,admitted_assets,4365000000.0,data/raw/cima_report_2010.pdf,83,Tableau n°63: Evolution des engagements réglementés et de leurs couvertures
+2011,2009,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,6927000000.0,data/raw/cima_report_2011.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,10794000000.0,data/raw/cima_report_2011.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11838000000.0,data/raw/cima_report_2011.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1833000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,6993000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2313000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,10636000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2486000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11856000000.0,data/raw/cima_report_2011.pdf,22,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,25000000.0,data/raw/cima_report_2011.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,-135000000.0,data/raw/cima_report_2011.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,53000000.0,data/raw/cima_report_2011.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 6,nl_total,commission,512000000.0,data/raw/cima_report_2011.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 6,nl_total,commission,993000000.0,data/raw/cima_report_2011.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 6,nl_total,commission,1181000000.0,data/raw/cima_report_2011.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,1803000000.0,data/raw/cima_report_2011.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2072000000.0,data/raw/cima_report_2011.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2521000000.0,data/raw/cima_report_2011.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,968000000.0,data/raw/cima_report_2011.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1588000000.0,data/raw/cima_report_2011.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1664000000.0,data/raw/cima_report_2011.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3037000000.0,data/raw/cima_report_2011.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3731000000.0,data/raw/cima_report_2011.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4795000000.0,data/raw/cima_report_2011.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,672000000.0,data/raw/cima_report_2011.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,729000000.0,data/raw/cima_report_2011.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,816000000.0,data/raw/cima_report_2011.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,303000000.0,data/raw/cima_report_2011.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,317000000.0,data/raw/cima_report_2011.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,441000000.0,data/raw/cima_report_2011.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1226000000.0,data/raw/cima_report_2011.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3431000000.0,data/raw/cima_report_2011.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,2622000000.0,data/raw/cima_report_2011.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,721000000.0,data/raw/cima_report_2011.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2011,2010,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,999000000.0,data/raw/cima_report_2011.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2011,2011,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1501000000.0,data/raw/cima_report_2011.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2011,2011,4,life,_market,,Tableau n° 38,individual_life,gross_premium,0.0,data/raw/cima_report_2011.pdf,61,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA and 1 other table(s)
+2011,2011,4,life,_market,,Tableau n° 40,group_life,gross_premium,0.0,data/raw/cima_report_2011.pdf,63,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2011,2011,4,life,_market,,Tableau n° 40,group_death,gross_premium,0.0,data/raw/cima_report_2011.pdf,63,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2011,2009,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,3333000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2011,2009,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,3969000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2011,2010,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,4270000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2011,2010,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,4365000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2011,2011,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5724000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2011,2011,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,6139000000.0,data/raw/cima_report_2011.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2010,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,10794000000.0,data/raw/cima_report_2012.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11838000000.0,data/raw/cima_report_2012.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,14044000000.0,data/raw/cima_report_2012.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2313000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,10636000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2486000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11856000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2399000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,13590000000.0,data/raw/cima_report_2012.pdf,21,Tableau n° 4 : Evolution des charges de sinistres en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,-135000000.0,data/raw/cima_report_2012.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,53000000.0,data/raw/cima_report_2012.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,40000000.0,data/raw/cima_report_2012.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 6,nl_total,commission,993000000.0,data/raw/cima_report_2012.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 6,nl_total,commission,1181000000.0,data/raw/cima_report_2012.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 6,nl_total,commission,1328000000.0,data/raw/cima_report_2012.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2072000000.0,data/raw/cima_report_2012.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2521000000.0,data/raw/cima_report_2012.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2986000000.0,data/raw/cima_report_2012.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1588000000.0,data/raw/cima_report_2012.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1664000000.0,data/raw/cima_report_2012.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1767000000.0,data/raw/cima_report_2012.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3731000000.0,data/raw/cima_report_2012.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4795000000.0,data/raw/cima_report_2012.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4710000000.0,data/raw/cima_report_2012.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,729000000.0,data/raw/cima_report_2012.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,816000000.0,data/raw/cima_report_2012.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1351000000.0,data/raw/cima_report_2012.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,317000000.0,data/raw/cima_report_2012.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,441000000.0,data/raw/cima_report_2012.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,580000000.0,data/raw/cima_report_2012.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3431000000.0,data/raw/cima_report_2012.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,2622000000.0,data/raw/cima_report_2012.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,264000000.0,data/raw/cima_report_2012.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,999000000.0,data/raw/cima_report_2012.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2012,2011,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1501000000.0,data/raw/cima_report_2012.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2012,2012,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,5372000000.0,data/raw/cima_report_2012.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2012,2010,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,4270000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2010,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,4365000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2011,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5724000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2011,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,6139000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2012,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5730000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2012,2012,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,9088000000.0,data/raw/cima_report_2012.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2011,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11838000000.0,data/raw/cima_report_2013.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,14044000000.0,data/raw/cima_report_2013.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,17179000000.0,data/raw/cima_report_2013.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2486000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11856000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2399000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,13590000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1839000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,15451000000.0,data/raw/cima_report_2013.pdf,21,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,53000000.0,data/raw/cima_report_2013.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,40000000.0,data/raw/cima_report_2013.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,112000000.0,data/raw/cima_report_2013.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 6,nl_total,commission,1181000000.0,data/raw/cima_report_2013.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 6,nl_total,commission,1328000000.0,data/raw/cima_report_2013.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 6,nl_total,commission,1282000000.0,data/raw/cima_report_2013.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2521000000.0,data/raw/cima_report_2013.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2986000000.0,data/raw/cima_report_2013.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2958000000.0,data/raw/cima_report_2013.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1664000000.0,data/raw/cima_report_2013.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1767000000.0,data/raw/cima_report_2013.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2397000000.0,data/raw/cima_report_2013.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4795000000.0,data/raw/cima_report_2013.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4710000000.0,data/raw/cima_report_2013.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4316000000.0,data/raw/cima_report_2013.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,816000000.0,data/raw/cima_report_2013.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1351000000.0,data/raw/cima_report_2013.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1845000000.0,data/raw/cima_report_2013.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,441000000.0,data/raw/cima_report_2013.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,580000000.0,data/raw/cima_report_2013.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,639000000.0,data/raw/cima_report_2013.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,2622000000.0,data/raw/cima_report_2013.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,264000000.0,data/raw/cima_report_2013.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3463000000.0,data/raw/cima_report_2013.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1501000000.0,data/raw/cima_report_2013.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2013,2012,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,5372000000.0,data/raw/cima_report_2013.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2013,2013,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4519000000.0,data/raw/cima_report_2013.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2013,2011,4,life,_market,,Tableau n° 38,individual_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA
+2013,2012,4,life,_market,,Tableau n° 38,individual_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA
+2013,2013,4,life,_market,,Tableau n° 38,individual_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,60,Tableau n° 38 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances individuelles par marché- zone CIMA
+2013,2011,4,life,_market,,Tableau n° 40,group_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2011,4,life,_market,,Tableau n° 40,group_death,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2012,4,life,_market,,Tableau n° 40,group_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2012,4,life,_market,,Tableau n° 40,group_death,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2013,4,life,_market,,Tableau n° 40,group_life,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2013,4,life,_market,,Tableau n° 40,group_death,gross_premium,0.0,data/raw/cima_report_2013.pdf,62,Tableau n° 40 : Evolution des primes émises de la branche ''Contrat en cas de décès'' par marché-zone CIMA
+2013,2011,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5724000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2011,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,6139000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2012,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5730000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2012,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,9088000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2013,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8695000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2013,2013,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12744000000.0,data/raw/cima_report_2013.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2012,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,14044000000.0,data/raw/cima_report_2014.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,17179000000.0,data/raw/cima_report_2014.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,16349000000.0,data/raw/cima_report_2014.pdf,19,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,2399000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,13590000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1839000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,15451000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1905000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16411000000.0,data/raw/cima_report_2014.pdf,22,Tableau n° 4 : Evolution des charges de sinistres15 en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,40000000.0,data/raw/cima_report_2014.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,112000000.0,data/raw/cima_report_2014.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,65000000.0,data/raw/cima_report_2014.pdf,23,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 6,nl_total,commission,1328000000.0,data/raw/cima_report_2014.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 6,nl_total,commission,1282000000.0,data/raw/cima_report_2014.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 6,nl_total,commission,1733000000.0,data/raw/cima_report_2014.pdf,25,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2986000000.0,data/raw/cima_report_2014.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2958000000.0,data/raw/cima_report_2014.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2900000000.0,data/raw/cima_report_2014.pdf,26,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1767000000.0,data/raw/cima_report_2014.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2397000000.0,data/raw/cima_report_2014.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2636000000.0,data/raw/cima_report_2014.pdf,30,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4710000000.0,data/raw/cima_report_2014.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4316000000.0,data/raw/cima_report_2014.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4072000000.0,data/raw/cima_report_2014.pdf,32,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1351000000.0,data/raw/cima_report_2014.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1845000000.0,data/raw/cima_report_2014.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,444000000.0,data/raw/cima_report_2014.pdf,34,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,580000000.0,data/raw/cima_report_2014.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,639000000.0,data/raw/cima_report_2014.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,1063000000.0,data/raw/cima_report_2014.pdf,36,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,264000000.0,data/raw/cima_report_2014.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3463000000.0,data/raw/cima_report_2014.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3341000000.0,data/raw/cima_report_2014.pdf,38,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,5372000000.0,data/raw/cima_report_2014.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2014,2013,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4519000000.0,data/raw/cima_report_2014.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2014,2014,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4792000000.0,data/raw/cima_report_2014.pdf,40,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2014,2012,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,5730000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2012,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,9088000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2013,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8695000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2013,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12744000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2014,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8905000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2014,2014,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11326000000.0,data/raw/cima_report_2014.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2013,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,17179000000.0,data/raw/cima_report_2015.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,16349000000.0,data/raw/cima_report_2015.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,15570000000.0,data/raw/cima_report_2015.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1839000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,15451000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1905000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16411000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,5010000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16600000000.0,data/raw/cima_report_2015.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,112000000.0,data/raw/cima_report_2015.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,65000000.0,data/raw/cima_report_2015.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,267000000.0,data/raw/cima_report_2015.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 6,nl_total,commission,1282000000.0,data/raw/cima_report_2015.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 6,nl_total,commission,1733000000.0,data/raw/cima_report_2015.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 6,nl_total,commission,1769000000.0,data/raw/cima_report_2015.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2958000000.0,data/raw/cima_report_2015.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2900000000.0,data/raw/cima_report_2015.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2952000000.0,data/raw/cima_report_2015.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2397000000.0,data/raw/cima_report_2015.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2636000000.0,data/raw/cima_report_2015.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3126000000.0,data/raw/cima_report_2015.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4316000000.0,data/raw/cima_report_2015.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4072000000.0,data/raw/cima_report_2015.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3387000000.0,data/raw/cima_report_2015.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1845000000.0,data/raw/cima_report_2015.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,444000000.0,data/raw/cima_report_2015.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1625000000.0,data/raw/cima_report_2015.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,639000000.0,data/raw/cima_report_2015.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,1063000000.0,data/raw/cima_report_2015.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2156000000.0,data/raw/cima_report_2015.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3463000000.0,data/raw/cima_report_2015.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3341000000.0,data/raw/cima_report_2015.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3409000000.0,data/raw/cima_report_2015.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4519000000.0,data/raw/cima_report_2015.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2015,2014,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4792000000.0,data/raw/cima_report_2015.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2015,2015,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1866000000.0,data/raw/cima_report_2015.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA
+2015,2013,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8695000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2013,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12744000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2014,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8905000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2014,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11326000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2015,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9343000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2015,2015,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11423000000.0,data/raw/cima_report_2015.pdf,104,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2014,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,16349000000.0,data/raw/cima_report_2016.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,15570000000.0,data/raw/cima_report_2016.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11319000000.0,data/raw/cima_report_2016.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1905000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16411000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,5010000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16600000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1132000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11830000000.0,data/raw/cima_report_2016.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,65000000.0,data/raw/cima_report_2016.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,267000000.0,data/raw/cima_report_2016.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,197000000.0,data/raw/cima_report_2016.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 6,nl_total,commission,1733000000.0,data/raw/cima_report_2016.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 6,nl_total,commission,1769000000.0,data/raw/cima_report_2016.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 6,nl_total,commission,1313000000.0,data/raw/cima_report_2016.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2900000000.0,data/raw/cima_report_2016.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2952000000.0,data/raw/cima_report_2016.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2844000000.0,data/raw/cima_report_2016.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,2636000000.0,data/raw/cima_report_2016.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3126000000.0,data/raw/cima_report_2016.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3404000000.0,data/raw/cima_report_2016.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,4072000000.0,data/raw/cima_report_2016.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3387000000.0,data/raw/cima_report_2016.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,2755000000.0,data/raw/cima_report_2016.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,444000000.0,data/raw/cima_report_2016.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1625000000.0,data/raw/cima_report_2016.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,2146000000.0,data/raw/cima_report_2016.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,1063000000.0,data/raw/cima_report_2016.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2156000000.0,data/raw/cima_report_2016.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,758000000.0,data/raw/cima_report_2016.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3341000000.0,data/raw/cima_report_2016.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2016,2015,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3409000000.0,data/raw/cima_report_2016.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2016,2016,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,537000000.0,data/raw/cima_report_2016.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2016,2014,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,4792000000.0,data/raw/cima_report_2016.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2016,2015,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1866000000.0,data/raw/cima_report_2016.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2016,2016,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1718000000.0,data/raw/cima_report_2016.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2016,2014,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8905000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2014,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11326000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2015,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9343000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2015,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11423000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2016,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8852000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2016,2016,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11805000000.0,data/raw/cima_report_2016.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2015,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,15570000000.0,data/raw/cima_report_2017.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11319000000.0,data/raw/cima_report_2017.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11894000000.0,data/raw/cima_report_2017.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,5010000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16600000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1132000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11830000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1003000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11488000000.0,data/raw/cima_report_2017.pdf,21,Tableau n° 4 : Evolution des charges de sinistres13 en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,267000000.0,data/raw/cima_report_2017.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,197000000.0,data/raw/cima_report_2017.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2017.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 6,nl_total,commission,1769000000.0,data/raw/cima_report_2017.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 6,nl_total,commission,1313000000.0,data/raw/cima_report_2017.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 6,nl_total,commission,1287000000.0,data/raw/cima_report_2017.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2952000000.0,data/raw/cima_report_2017.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2844000000.0,data/raw/cima_report_2017.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3354000000.0,data/raw/cima_report_2017.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3126000000.0,data/raw/cima_report_2017.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3404000000.0,data/raw/cima_report_2017.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3985000000.0,data/raw/cima_report_2017.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,3387000000.0,data/raw/cima_report_2017.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,2755000000.0,data/raw/cima_report_2017.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1542000000.0,data/raw/cima_report_2017.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1625000000.0,data/raw/cima_report_2017.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,2146000000.0,data/raw/cima_report_2017.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,5072000000.0,data/raw/cima_report_2017.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2156000000.0,data/raw/cima_report_2017.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,758000000.0,data/raw/cima_report_2017.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,609000000.0,data/raw/cima_report_2017.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,3409000000.0,data/raw/cima_report_2017.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2017,2016,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,537000000.0,data/raw/cima_report_2017.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2017,2017,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,331000000.0,data/raw/cima_report_2017.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2017,2015,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1866000000.0,data/raw/cima_report_2017.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2017,2016,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1718000000.0,data/raw/cima_report_2017.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2017,2017,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,355000000.0,data/raw/cima_report_2017.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2017,2015,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9343000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2015,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11423000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2016,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8852000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2016,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11805000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2017,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8937000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2017,2017,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,10529000000.0,data/raw/cima_report_2017.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2016,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11319000000.0,data/raw/cima_report_2018.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11894000000.0,data/raw/cima_report_2018.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,7398000000.0,data/raw/cima_report_2018.pdf,20,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1132000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11830000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1003000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11488000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,939000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,7946000000.0,data/raw/cima_report_2018.pdf,23,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,197000000.0,data/raw/cima_report_2018.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2018.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2018.pdf,24,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 6,nl_total,commission,1313000000.0,data/raw/cima_report_2018.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 6,nl_total,commission,1287000000.0,data/raw/cima_report_2018.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 6,nl_total,commission,872000000.0,data/raw/cima_report_2018.pdf,26,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2844000000.0,data/raw/cima_report_2018.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3354000000.0,data/raw/cima_report_2018.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2738000000.0,data/raw/cima_report_2018.pdf,27,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3404000000.0,data/raw/cima_report_2018.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3985000000.0,data/raw/cima_report_2018.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,121000000.0,data/raw/cima_report_2018.pdf,31,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,2755000000.0,data/raw/cima_report_2018.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1542000000.0,data/raw/cima_report_2018.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,877000000.0,data/raw/cima_report_2018.pdf,33,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,2146000000.0,data/raw/cima_report_2018.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,5072000000.0,data/raw/cima_report_2018.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,3300000000.0,data/raw/cima_report_2018.pdf,35,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,758000000.0,data/raw/cima_report_2018.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,609000000.0,data/raw/cima_report_2018.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2827000000.0,data/raw/cima_report_2018.pdf,37,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,537000000.0,data/raw/cima_report_2018.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2018,2017,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,331000000.0,data/raw/cima_report_2018.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2018,2018,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,95000000.0,data/raw/cima_report_2018.pdf,39,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2018,2016,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,1718000000.0,data/raw/cima_report_2018.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2018,2017,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,355000000.0,data/raw/cima_report_2018.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2018,2018,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,177000000.0,data/raw/cima_report_2018.pdf,41,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2018,2016,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8852000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2016,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11805000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2017,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8937000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2017,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,10529000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2018,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9529000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2018,2018,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11400000000.0,data/raw/cima_report_2018.pdf,103,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2017,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,11894000000.0,data/raw/cima_report_2019.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,7398000000.0,data/raw/cima_report_2019.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,18267000000.0,data/raw/cima_report_2019.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1003000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,11488000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,939000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,7946000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,730000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,17039000000.0,data/raw/cima_report_2019.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2019.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2019.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,265000000.0,data/raw/cima_report_2019.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 6,nl_total,commission,1287000000.0,data/raw/cima_report_2019.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 6,nl_total,commission,872000000.0,data/raw/cima_report_2019.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 6,nl_total,commission,698000000.0,data/raw/cima_report_2019.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3354000000.0,data/raw/cima_report_2019.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2738000000.0,data/raw/cima_report_2019.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3906000000.0,data/raw/cima_report_2019.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,3985000000.0,data/raw/cima_report_2019.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,121000000.0,data/raw/cima_report_2019.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1649000000.0,data/raw/cima_report_2019.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1542000000.0,data/raw/cima_report_2019.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,877000000.0,data/raw/cima_report_2019.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1135000000.0,data/raw/cima_report_2019.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,5072000000.0,data/raw/cima_report_2019.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,3300000000.0,data/raw/cima_report_2019.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1155000000.0,data/raw/cima_report_2019.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,609000000.0,data/raw/cima_report_2019.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2827000000.0,data/raw/cima_report_2019.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3047000000.0,data/raw/cima_report_2019.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,331000000.0,data/raw/cima_report_2019.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2019,2018,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,95000000.0,data/raw/cima_report_2019.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2019,2019,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1264000000.0,data/raw/cima_report_2019.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2019,2017,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,355000000.0,data/raw/cima_report_2019.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2019,2018,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,177000000.0,data/raw/cima_report_2019.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2019,2019,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,10017000000.0,data/raw/cima_report_2019.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2019,2017,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,8937000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2017,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,10529000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2018,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9529000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2018,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11400000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2019,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9351000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2019,2019,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12181000000.0,data/raw/cima_report_2019.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2018,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,7398000000.0,data/raw/cima_report_2020.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,18267000000.0,data/raw/cima_report_2020.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,19842000000.0,data/raw/cima_report_2020.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,939000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,7946000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,730000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,17039000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1344000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,19288000000.0,data/raw/cima_report_2020.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,208000000.0,data/raw/cima_report_2020.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,265000000.0,data/raw/cima_report_2020.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,337000000.0,data/raw/cima_report_2020.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 6,nl_total,commission,872000000.0,data/raw/cima_report_2020.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 6,nl_total,commission,698000000.0,data/raw/cima_report_2020.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 6,nl_total,commission,638000000.0,data/raw/cima_report_2020.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,2738000000.0,data/raw/cima_report_2020.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3906000000.0,data/raw/cima_report_2020.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3745000000.0,data/raw/cima_report_2020.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,121000000.0,data/raw/cima_report_2020.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1649000000.0,data/raw/cima_report_2020.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1222000000.0,data/raw/cima_report_2020.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,877000000.0,data/raw/cima_report_2020.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1135000000.0,data/raw/cima_report_2020.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1263000000.0,data/raw/cima_report_2020.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,3300000000.0,data/raw/cima_report_2020.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1155000000.0,data/raw/cima_report_2020.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1192000000.0,data/raw/cima_report_2020.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2827000000.0,data/raw/cima_report_2020.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3047000000.0,data/raw/cima_report_2020.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3020000000.0,data/raw/cima_report_2020.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,95000000.0,data/raw/cima_report_2020.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2020,2019,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1264000000.0,data/raw/cima_report_2020.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2020,2020,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1251000000.0,data/raw/cima_report_2020.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2020,2018,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,177000000.0,data/raw/cima_report_2020.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2020,2019,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,10017000000.0,data/raw/cima_report_2020.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2020,2020,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,11894000000.0,data/raw/cima_report_2020.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2020,2018,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9529000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2018,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,11400000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2019,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9351000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2019,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12181000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2020,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,10091000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2020,2020,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,15941000000.0,data/raw/cima_report_2020.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2019,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,18267000000.0,data/raw/cima_report_2021.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,19842000000.0,data/raw/cima_report_2021.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,17803000000.0,data/raw/cima_report_2021.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,730000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,17039000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1344000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,19288000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,680000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16929000000.0,data/raw/cima_report_2021.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,265000000.0,data/raw/cima_report_2021.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,337000000.0,data/raw/cima_report_2021.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,453000000.0,data/raw/cima_report_2021.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 6,nl_total,commission,54000000.0,data/raw/cima_report_2021.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 6,nl_total,commission,25000000.0,data/raw/cima_report_2021.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 6,nl_total,commission,70000000.0,data/raw/cima_report_2021.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3906000000.0,data/raw/cima_report_2021.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3745000000.0,data/raw/cima_report_2021.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3665000000.0,data/raw/cima_report_2021.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1649000000.0,data/raw/cima_report_2021.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1222000000.0,data/raw/cima_report_2021.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1208000000.0,data/raw/cima_report_2021.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1135000000.0,data/raw/cima_report_2021.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1263000000.0,data/raw/cima_report_2021.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1781000000.0,data/raw/cima_report_2021.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1155000000.0,data/raw/cima_report_2021.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1192000000.0,data/raw/cima_report_2021.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1355000000.0,data/raw/cima_report_2021.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3047000000.0,data/raw/cima_report_2021.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3020000000.0,data/raw/cima_report_2021.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,1645000000.0,data/raw/cima_report_2021.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1264000000.0,data/raw/cima_report_2021.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2021,2020,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1251000000.0,data/raw/cima_report_2021.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2021,2021,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,166000000.0,data/raw/cima_report_2021.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,10017000000.0,data/raw/cima_report_2021.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2021,2020,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,11894000000.0,data/raw/cima_report_2021.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2021,2021,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,11647000000.0,data/raw/cima_report_2021.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2021,2021,4,life,_market,,Tableau n° 52,group_life,gross_premium,0.0,data/raw/cima_report_2021.pdf,73,Tableau n° 52 : Evolution des primes émises de la branche ''Contrat en cas de vie'' en assurances collectives par marché- Zone CIMA
+2021,2019,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,9351000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2019,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,12181000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2020,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,10091000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2020,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,15941000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2021,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,10695000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2021,2021,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,15691000000.0,data/raw/cima_report_2021.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2020,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,19842000000.0,data/raw/cima_report_2022.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,17803000000.0,data/raw/cima_report_2022.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 2,nl_total,gross_premium,20662000000.0,data/raw/cima_report_2022.pdf,18,Tableau n° 2 : Evolution des primes émises en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1344000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,19288000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,680000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,16929000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 4,nl_total,gross_claims,1139000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 4,nl_total,gross_earned_premium,18509000000.0,data/raw/cima_report_2022.pdf,21,Tableau n° 4 : Evolution des charges de sinistres14 en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,337000000.0,data/raw/cima_report_2022.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,453000000.0,data/raw/cima_report_2022.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 5,nl_total,investment_income,553000000.0,data/raw/cima_report_2022.pdf,22,Tableau n° 5 : Evolution des produits financiers nets en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 6,nl_total,commission,25000000.0,data/raw/cima_report_2022.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 6,nl_total,commission,70000000.0,data/raw/cima_report_2022.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 6,nl_total,commission,60000000.0,data/raw/cima_report_2022.pdf,24,Tableau n° 6 : Evolution des commissions en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3745000000.0,data/raw/cima_report_2022.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,3665000000.0,data/raw/cima_report_2022.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 7,nl_total,management_expenses,4156000000.0,data/raw/cima_report_2022.pdf,25,Tableau n° 7 : Evolution des autres charges nettes en assurances non vie par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1222000000.0,data/raw/cima_report_2022.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1208000000.0,data/raw/cima_report_2022.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 10,nl_accident_health,gross_premium,1581000000.0,data/raw/cima_report_2022.pdf,29,Tableau n° 10 : Evolution du chiffre d'affaires de la branche ''Accidents corporels et maladie'' par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1263000000.0,data/raw/cima_report_2022.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1781000000.0,data/raw/cima_report_2022.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 12,nl_motor,gross_premium,1209000000.0,data/raw/cima_report_2022.pdf,31,Tableau n° 12 : Evolution du chiffre d'affaires de la branche ''Automobile'' par marché-zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1192000000.0,data/raw/cima_report_2022.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1355000000.0,data/raw/cima_report_2022.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 14,nl_property,gross_premium,1593000000.0,data/raw/cima_report_2022.pdf,33,Tableau n° 14 : Evolution du chiffre d'affaires de la branche ''Incendie et autres dommages aux biens'' par marché- zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,3020000000.0,data/raw/cima_report_2022.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,1645000000.0,data/raw/cima_report_2022.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 16,nl_liability,gross_premium,2503000000.0,data/raw/cima_report_2022.pdf,35,Tableau n° 16 : Evolution du chiffre d'affaires de la branche ''Responsabilité civile générale'' par marché- zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,1251000000.0,data/raw/cima_report_2022.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2022,2021,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,166000000.0,data/raw/cima_report_2022.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2022,2022,4,non_life,_market,,Tableau n° 18,nl_marine_aviation,gross_premium,169000000.0,data/raw/cima_report_2022.pdf,37,Tableau n° 18 : Evolution du chiffre d'affaires de la branche ''Transport'' par marché- zone CIMA
+2022,2020,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,11894000000.0,data/raw/cima_report_2022.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2022,2021,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,11647000000.0,data/raw/cima_report_2022.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2022,2022,4,non_life,_market,,Tableau n° 20,nl_other,gross_premium,13607000000.0,data/raw/cima_report_2022.pdf,39,Tableau n° 20 : Evolution du chiffre d'affaires de la branche ''Autres risques directs dommages'' par marché- zone CIMA and 1 other table(s)
+2022,2020,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,10091000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2020,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,15941000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2021,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,10695000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2021,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,15691000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2022,4,non_life,_market,,Tableau n° 82,nl_total,regulated_liabilities,11073000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures
+2022,2022,4,non_life,_market,,Tableau n° 82,nl_total,admitted_assets,16880000000.0,data/raw/cima_report_2022.pdf,101,Tableau n° 82 : Evolution des engagements réglementés et de leurs couvertures

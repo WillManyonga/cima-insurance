@@ -1,0 +1,9 @@
+company_id,display_name,stream_id,segment,group,status,notes
+cnav_life_ner,Compagnie Nouvelle d'Assurances Vie,cnav_life_ner,life,,,
+sunu_life_ner,Sunu Vie (formerly UGAN Vie),sunu_life_ner,life,Sunu,,
+snar_nl_ner,SNAR Leyma,snar_nl_ner,non_life,,,
+sanlamallianz_nl_ner,"SanlamAllianz (formerly Colina, Saham, Sanlam)",sanlamallianz_nl_ner,non_life,SanlamAllianz,,
+caren_nl_ner,CAREN,caren_nl_ner,non_life,,,
+nia_nl_ner,La Nigerienne (NIA),nia_nl_ner,non_life,,,
+mba_nl_ner,Mutual Benefits,mba_nl_ner,non_life,,,
+sunu_nl_ner,Sunu (formerly UGAN),sunu_nl_ner,non_life,Sunu,,

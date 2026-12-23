@@ -1,0 +1,17 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^ALLIANZ LIFE BFA$,allianz_life_bfa,,,ids are resolved in tools/build_figures.py
+20,^SONAR LIFE BFA$,sonar_life_bfa,,,ids are resolved in tools/build_figures.py
+30,^CIF LIFE BFA$,cif_life_bfa,,,ids are resolved in tools/build_figures.py
+40,^CORIS LIFE BFA$,coris_life_bfa,,,ids are resolved in tools/build_figures.py
+50,^GENERALE LIFE BFA$,generale_life_bfa,,,ids are resolved in tools/build_figures.py
+60,^SANLAMALLIANZ LIFE BFA$,sanlamallianz_life_bfa,,,ids are resolved in tools/build_figures.py
+70,^SUNU LIFE BFA$,sunu_life_bfa,,,ids are resolved in tools/build_figures.py
+80,^UAB LIFE BFA$,uab_life_bfa,,,ids are resolved in tools/build_figures.py
+90,^SONAR NL BFA$,sonar_nl_bfa,,,ids are resolved in tools/build_figures.py
+100,^SUNU NL BFA$,sunu_nl_bfa,,,ids are resolved in tools/build_figures.py
+110,^SANLAMALLIANZ NL BFA$,sanlamallianz_nl_bfa,,,ids are resolved in tools/build_figures.py
+120,^CORIS NL BFA$,coris_nl_bfa,,,ids are resolved in tools/build_figures.py
+130,^GENERALE NL BFA$,generale_nl_bfa,,,ids are resolved in tools/build_figures.py
+140,^JACKSON NL BFA$,jackson_nl_bfa,,,ids are resolved in tools/build_figures.py
+150,^RAYNAL NL BFA$,raynal_nl_bfa,,,ids are resolved in tools/build_figures.py
+160,^UAB NL BFA$,uab_nl_bfa,,,ids are resolved in tools/build_figures.py

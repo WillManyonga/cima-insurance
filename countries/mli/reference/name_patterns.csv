@@ -1,0 +1,15 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^CIF LIFE MLI$,cif_life_mli,,,ids are resolved in tools/build_figures.py
+20,^NSIA LIFE MLI$,nsia_life_mli,,,ids are resolved in tools/build_figures.py
+30,^SANLAMALLIANZ LIFE MLI$,sanlamallianz_life_mli,,,ids are resolved in tools/build_figures.py
+40,^SONAVIE LIFE MLI$,sonavie_life_mli,,,ids are resolved in tools/build_figures.py
+50,^SABUNYUMAN NL MLI$,sabunyuman_nl_mli,,,ids are resolved in tools/build_figures.py
+60,^AFG NL MLI$,afg_nl_mli,,,ids are resolved in tools/build_figures.py
+70,^ALLIANZ NL MLI$,allianz_nl_mli,,,ids are resolved in tools/build_figures.py
+80,^LAFIA NL MLI$,lafia_nl_mli,,,ids are resolved in tools/build_figures.py
+90,^CNAR NL MLI$,cnar_nl_mli,,,ids are resolved in tools/build_figures.py
+100,^SANLAMALLIANZ NL MLI$,sanlamallianz_nl_mli,,,ids are resolved in tools/build_figures.py
+110,^NALLAS NL MLI$,nallas_nl_mli,,,ids are resolved in tools/build_figures.py
+120,^NSIA NL MLI$,nsia_nl_mli,,,ids are resolved in tools/build_figures.py
+130,^SUNU NL MLI$,sunu_nl_mli,,,ids are resolved in tools/build_figures.py
+140,^TAKAFUL NL MLI$,takaful_nl_mli,,,ids are resolved in tools/build_figures.py

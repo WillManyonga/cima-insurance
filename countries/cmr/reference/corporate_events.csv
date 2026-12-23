@@ -1,0 +1,3 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2024,merger,allianz_life_cmr,sanlamallianz_life_cmr,sanlamallianz_life_cmr,Allianz Vie and Sanlam All Life become SanlamAllianz Vie,FANAF yearbooks
+2024,merger,allianz_nl_cmr,sanlamallianz_nl_cmr,sanlamallianz_nl_cmr,Allianz and Sanlam become SanlamAllianz,FANAF yearbooks

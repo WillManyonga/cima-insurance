@@ -1,0 +1,17 @@
+raw_name,company_id,first_year,last_year,values
+ALLIANZ LIFE BFA,allianz_life_bfa,2006,2018,339
+CIF LIFE BFA,cif_life_bfa,2014,2024,190
+CORIS LIFE BFA,coris_life_bfa,2015,2024,153
+CORIS NL BFA,coris_nl_bfa,2011,2024,517
+GENERALE LIFE BFA,generale_life_bfa,2007,2024,486
+GENERALE NL BFA,generale_nl_bfa,2006,2024,727
+JACKSON NL BFA,jackson_nl_bfa,2013,2024,365
+RAYNAL NL BFA,raynal_nl_bfa,2006,2024,765
+SANLAMALLIANZ LIFE BFA,sanlamallianz_life_bfa,2017,2024,192
+SANLAMALLIANZ NL BFA,sanlamallianz_nl_bfa,2006,2024,724
+SONAR LIFE BFA,sonar_life_bfa,2006,2024,524
+SONAR NL BFA,sonar_nl_bfa,2006,2024,796
+SUNU LIFE BFA,sunu_life_bfa,2015,2024,261
+SUNU NL BFA,sunu_nl_bfa,2006,2024,738
+UAB LIFE BFA,uab_life_bfa,2006,2024,426
+UAB NL BFA,uab_nl_bfa,2006,2024,696

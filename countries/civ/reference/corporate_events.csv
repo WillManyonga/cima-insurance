@@ -1,0 +1,15 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2008,rename,allianz_life_civ,allianz_life_civ,allianz_life_civ,AGF Vie appears as Allianz Vie from the 2009 yearbook,FANAF yearbooks
+2008,rename,allianz_nl_civ,allianz_nl_civ,allianz_nl_civ,AGF appears as Allianz from the 2009 yearbook,FANAF yearbooks
+2013,rename,sanlamallianz_life_civ,sanlamallianz_life_civ,sanlamallianz_life_civ,Colina Vie becomes Saham Assurance Vie; its 2012 premium is printed under both names,FANAF yearbooks
+2013,rename,sanlamallianz_nl_civ,sanlamallianz_nl_civ,sanlamallianz_nl_civ,Colina becomes Saham Assurance; its 2012 premium is printed under both names,FANAF yearbooks
+2020,rename,sanlamallianz_nl_civ,sanlamallianz_nl_civ,sanlamallianz_nl_civ,Saham becomes Sanlam between the 2018 and 2021 yearbooks,FANAF yearbooks
+2020,rename,sanlamallianz_life_civ,sanlamallianz_life_civ,sanlamallianz_life_civ,Saham Vie becomes Sanlam Vie between the 2018 and 2021 yearbooks,FANAF yearbooks
+2024,merger,allianz_life_civ,sanlamallianz_life_civ,sanlamallianz_life_civ,The 2024 yearbook prints SanlamAllianz Vie's 2023 premium as exactly Sanlam Vie plus Allianz Vie,FANAF yearbooks
+2024,merger,allianz_nl_civ,sanlamallianz_nl_civ,sanlamallianz_nl_civ,The 2024 yearbook prints SanlamAllianz's 2023 premium as exactly Sanlam plus Allianz,FANAF yearbooks
+2014,rename,sunu_life_civ,sunu_life_civ,sunu_life_civ,UA Vie becomes Sunu Assurances Vie; its 2013 premium is printed under both names,FANAF yearbooks
+2014,rename,sunu_nl_civ,sunu_nl_civ,sunu_nl_civ,LMAI IARD becomes Sunu Assurances IARD; its 2013 premium is printed under both names,FANAF yearbooks
+2015,merger,lmai_life_civ,sunu_life_civ,sunu_life_civ,LMAI Vie stops in 2014 (CFAF 14.1bn) and Sunu Vie rises from 24.6bn to 39.5bn in 2015: probably absorbed (to confirm),FANAF yearbooks
+2014,rename,atlantique_life_civ,atlantique_life_civ,atlantique_life_civ,STAM Vie becomes Atlantique Assurances Vie; its 2013 premium is printed under both names,FANAF yearbooks
+2012,rename,tsa_nl_civ,tsa_nl_civ,tsa_nl_civ,SONAR-CI becomes Tropical Societe d'Assurances (TSA); its 2011 premium is printed under both names,FANAF yearbooks
+2018,rename,prudential_belife_life_civ,prudential_belife_life_civ,prudential_belife_life_civ,Belife becomes Prudential Belife; its 2017 premium is printed under both names,FANAF yearbooks
