@@ -179,7 +179,7 @@ function notes() {
   $("nCov").innerHTML = `<ul class="notes"><li>Source: <a href="${esc(D.regulator_url)}">${esc(D.regulator)}</a>. Years ${AN()[0]} to ${AN().at(-1)}. Segments: ${D.segments.map(s => D.segment_labels[s]).join(", ")}.</li>` +
     [...D.coverage, ...D.notes].map(n => `<li>${esc(n)}</li>`).join("") + `<li>Data built ${D.built}. Source files, extraction and checks are in the GitHub repository.</li></ul>`;
 }
-const DRAW = { overview, lines, share, profile, income, notes };
+const DRAW = { overview, country, lines, share, profile, income, notes };
 
 // ---------- controls ----------
 function setup() {
@@ -196,10 +196,10 @@ function setup() {
   document.querySelectorAll(".pname").forEach(e => e.textContent = plabel(per())); document.querySelectorAll(".rname").forEach(e => e.textContent = RN[$("rat").value]);
 }
 function go(t) { tab = t; document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t)); document.querySelectorAll("section[id^=tab-]").forEach(s => s.hidden = s.id !== "tab-" + t) }
-function render() { setup(); DRAW[tab](); reword() }
+function render() { document.querySelector("[data-tab=country]").textContent = D.member_states ? "Zone profile" : "Country profile"; setup(); document.querySelector("#tabs + .bar").classList.toggle("pf", tab === "country"); DRAW[tab](); reword() }
 const PAGE = document.querySelector(".viz-root").innerHTML; let CTRY;
 const words = t => D.member_states ? t.replace(/\bInsurers\b/g, "Countries").replace(/\binsurers\b/g, "countries").replace(/\bInsurer\b/g, "Country").replace(/\binsurer\b/g, "country") : t;
-function reword() { if (!D.member_states) return; const w = document.createTreeWalker(ROOT, NodeFilter.SHOW_TEXT, n => n.parentElement.closest("#tab-notes,#ctry,#sub") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT); while (w.nextNode()) { const n = w.currentNode, t = words(n.data); if (t !== n.data) n.data = t } }
+function reword() { if (!D.member_states) return; const w = document.createTreeWalker(ROOT, NodeFilter.SHOW_TEXT, n => n.parentElement.closest("#tab-notes,#tab-country,[data-tab=country],#ctry,#sub") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT); while (w.nextNode()) { const n = w.currentNode, t = words(n.data); if (t !== n.data) n.data = t } }
 function load(code) { fetch(`data/${code}.json`).then(r => r.json()).then(d => {
   D = d; V = new Map(); ROOT = document.querySelector(".viz-root"); ROOT.innerHTML = PAGE;
   for (const [g, c, p, l, m, v] of d.rows) V.set(key(d.segments[g], d.companies[c], d.periods[p], d.lines[l], d.measures[m]), v);

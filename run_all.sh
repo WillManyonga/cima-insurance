@@ -11,3 +11,4 @@ for d in ${*:-$(ls countries)}; do
   mkdir -p site/data && mv "countries/$d/site/data/explorer.json" "site/data/$d.json" && rm -r "countries/$d/site"
 done
 python tools/stack.py
+python tools/country_profile.py

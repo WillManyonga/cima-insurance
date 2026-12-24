@@ -4,6 +4,8 @@ Life and non-life insurance in the 14 member states of CIMA (the regional insura
 
 **Explorer:** https://claude.ai/artifact/7NYSza6x5BpqTwG9btPAeM
 
+**Country profiles:** [profiles/](profiles/README.md) has a page for the zone and for each country with the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is here
 
 72,286 values on standard lines, 204 insurers, 2006 to 2024.
