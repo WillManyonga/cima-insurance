@@ -12,3 +12,4 @@ for d in ${*:-$(ls countries)}; do
 done
 python tools/stack.py
 python tools/country_profile.py
+python tools/register.py
